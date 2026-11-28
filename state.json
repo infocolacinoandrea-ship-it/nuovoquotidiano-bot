@@ -161,109 +161,17 @@
    "date": "2026-11-28T21:46+01:00"
   }
  ],
- "pending": {
-  "20261128-2146488214": {
-   "message_id": 262,
-   "caption": "Due tecnici italiani uccisi in Kuwait da un drone, l'Iran nega ogni responsabilità.\n\nAntonio Saccoccio, 65 anni, ed Emanuele Lo Russo, 36, lavoravano per un'azienda europea della difesa. Facevano manutenzione a un sistema di difesa aerea in un sito militare colpito giovedì. Secondo il ministro Tajani, li hanno uccisi le schegge di un drone intercettato. Italia e Kuwait indicano un drone iraniano. Teheran, secondo quanto riporta Al Jazeera, parla invece di un'operazione «false flag». All'ANSA Tajani ha detto che non sono previste evacuazioni dal Medio Oriente, ma ha raccomandato la massima prudenza.\n\nSecondo voi l'Italia deve rivedere la protezione dei suoi tecnici nelle basi all'estero?\n\nFonti: Al Jazeera, ANSA.\nFoto: copertina AP Photo] via Al Jazeera.\n\nSegui @nuovoquotidiano per scoprire il mondo in un minuto.\n\n#iran #kuwait #tajani #esteri #nuovoquotidiano",
-   "n": 8,
-   "uids": [
-    "f7807102ea00",
-    "9dfd546d2f8c"
-   ],
-   "topic": "Italiani uccisi in attacco in Kuwait, Iran chiama in causa l'Europa",
-   "draft": {
-    "c": {
-     "categoria": "GUERRA",
-     "titolo_copertina": "Due tecnici italiani uccisi da un drone in Kuwait, l'Iran nega e parla di false flag",
-     "parole_evidenziate": [
-      "uccisi",
-      "Kuwait",
-      "nega"
-     ],
-     "slide": [
-      {
-       "layout": "testo",
-       "occhiello": "COSA È SUCCESSO",
-       "titolo": "Attacco con droni a un sito militare",
-       "testo": "Giovedì un attacco con droni ha colpito un sito militare in Kuwait. Sono morti due italiani. Secondo il ministro degli Esteri Antonio Tajani, li hanno uccisi le schegge di un drone intercettato. Italia e Kuwait sostengono che il drone fosse iraniano."
-      },
-      {
-       "layout": "testo",
-       "occhiello": "LE VITTIME",
-       "titolo": "Antonio Saccoccio ed Emanuele Lo Russo",
-       "testo": "Avevano 65 e 36 anni. Lavoravano in Kuwait per un'azienda europea della difesa. Secondo Tajani facevano manutenzione alle antenne di rilevamento di un sistema di difesa aerea Skyguard. Riccardo Alcaro (IAI) li indica come dipendenti Rheinmetall."
-      },
-      {
-       "layout": "citazione",
-       "occhiello": "LA RISPOSTA DI TEHERAN",
-       "titolo": "L'Iran respinge ogni responsabilità",
-       "testo": "L'episodio è sospetto e sembra una ricetta già pronta per la guerra.",
-       "autore": "Abbas Araghchi, ministro degli Esteri iraniano, su X"
-      },
-      {
-       "layout": "testo",
-       "occhiello": "LE DUE VERSIONI",
-       "titolo": "Roma accusa, Teheran parla di false flag",
-       "testo": "Roma attribuisce l'attacco a droni di origine iraniana. Tajani però ammette che potrebbero averli lanciati milizie filo-iraniane di altri Paesi. Teheran parla di un'operazione «false flag» di Stati Uniti e Israele. Alcuni media iraniani accusano l'Ucraina."
-      },
-      {
-       "layout": "dato",
-       "occhiello": "IL RUOLO DELL'ITALIA",
-       "titolo": "Voli militari USA partiti da basi italiane",
-       "numero": "500 voli",
-       "testo": "Secondo il segretario generale della NATO Mark Rutte, circa 500 voli militari USA a sostegno dell'operazione contro l'Iran sono partiti dall'Italia. Il ministero della Difesa italiano dice di aver autorizzato solo operazioni logistiche e tecniche di routine, e nessuna missione di combattimento."
-      },
-      {
-       "layout": "foto",
-       "occhiello": "COSA SUCCEDE ORA",
-       "titolo": "Niente evacuazioni dal Medio Oriente, ma prudenza",
-       "testo": "Tajani: «Non abbiamo pensato affatto di evacuare». Il governo non ha annunciato ritorsioni né nuove sanzioni. Von der Leyen chiede all'UE di aumentare la pressione sull'Iran. Secondo Alcaro, le aziende dovranno rivedere la sicurezza del personale.",
-       "foto_ricerca": "Antonio Tajani",
-       "foto_tipo": "soggetto"
-      }
-     ],
-     "perche_ti_riguarda": "Tecnici italiani lavorano nelle basi del Golfo e i voli USA partono anche dall'Italia: il nostro Paese è esposto alla guerra anche senza esserci entrato. In più, il conflitto ha già fatto salire i prezzi di gas e carburanti.",
-     "caption": "Due tecnici italiani uccisi in Kuwait da un drone, l'Iran nega ogni responsabilità.\n\nAntonio Saccoccio, 65 anni, ed Emanuele Lo Russo, 36, lavoravano per un'azienda europea della difesa. Facevano manutenzione a un sistema di difesa aerea in un sito militare colpito giovedì. Secondo il ministro Tajani, li hanno uccisi le schegge di un drone intercettato. Italia e Kuwait indicano un drone iraniano. Teheran, secondo quanto riporta Al Jazeera, parla invece di un'operazione «false flag». All'ANSA Tajani ha detto che non sono previste evacuazioni dal Medio Oriente, ma ha raccomandato la massima prudenza.\n\nSecondo voi l'Italia deve rivedere la protezione dei suoi tecnici nelle basi all'estero?",
-     "hashtag": [
-      "iran",
-      "kuwait",
-      "tajani",
-      "esteri"
-     ]
-    },
-    "sources": [
-     {
-      "source": "Al Jazeera",
-      "title": "Iran points to Europe’s war role after Italians killed in Kuwait strike",
-      "link": "https://www.aljazeera.com/news/2026/11/28/iran-points-to-europes-war-role-after-italians-killed-in-kuwait-strike?traffic_source=rss",
-      "text": "Iran points to Europe’s war role after Italians killed in Kuwait strike\nItaly and Kuwait say an Iranian drone was involved, but Tehran says the US and Israel may be looking to escalate the war.\nTehran, Iran – The deaths of two Italians in Kuwait in an alleged Iranian attack could worsen relations between Iran and the European Union, warn experts.\nAntonio Saccoccio, 65, and Emanuele Lo Russo, 36, were working for a European defence company in Kuwait when they were killed in a drone attack on a military site on Thursday.\nIran has officially denied any role in their deaths, calling it a “false flag” operation intended to draw European countries, which have not officially joined the United States and Israel in strikes on Iran, deeper into the conflict.\nRiccardo Alcaro, research coordinator and head of the global competition and political risk programme at the Rome-based Istituto Affari Internazionali (IAI), said the reasons why Iran might deny any responsibility for the attack remain unclear.\n“Assuming that the drone was launched by an Iraqi pro-Iranian group, the intention would be to degrade Kuwait’s defence capabilities ahead of a possible new confrontation with the US, which Tehran considers very much possible if not likely and hopes it can deter through such actions,” he told Al Jazeera.\n“Their insistence on denying responsibility would reflect a dual objective: avoiding being seen as the aggressor while reinforcing the false flag operation narrative, thereby making it easier to challenge the rationale for a possible future US-Israeli attack.”\nDivisions\nPolitically, the deaths could become a sensitive issue in Europe if public opinion starts associating such incidents with the unpopular war launched by the United States and Israel on February 28, crippling energy supplies and driving up prices of gas and petrol worldwide.\nAlcaro believes the response from Italy and Europe will be to continue condemning attacks against countries in the region. Countries whose companies operate as contractors at military bases in Kuwait, which has suffered a series of Iranian attacks in recent weeks, will also have to review security protocols for personnel working at sensitive sites, he added.\n“Weapon systems, such as the radar that the two Italian nationals were servicing, are highly complex and require continuous technical support, which can probably only be provided by specialised personnel as the case with the Italian Rheinmetall workers shows. This exposes their personnel to these kinds of risks,” he said.\nA second narrative coming from state-aligned circles and media in Tehran specifically implicates Ukraine and redirects attention towards Europe’s role in the war – even as Italy and Kuwait accuse Iran.\nThe deaths follow an attack by Ukraine on two Russian vessels in Libya on Sunday, prompting widespread anger at Kyiv for appearing to drag its war with Moscow into the Middle East theatre.\nFoad Izadi, another Tehran-based conservative political commentator, told Al Jazeera that he believes Ukraine was the culprit in a false flag operation.\nIzadi, who is an associate professor at the faculty of world studies at the University of Tehran, said European leaders had “the blood of the Iranian people on their hands” for playing a supporting role for US aircraft and operations.\nHe pointed to statements made by NATO Secretary General Mark Rutte that confirmed up to 5,000 US military sorties originated from European bases in support of Operation Epic Fury between February 28 and mid-April.\nApproximately 500 US military flights had taken off from bases in Italy in support of the operation, Rutte said in late June. Italy’s Defence Ministry insisted that it had authorised only routine logistical and technical operations, not combat missions.\nRelations between Iran and the EU have nosedived in recent years over a range of issues, including Iran’s contentious nuclear programme and regional influence. The bloc has imposed many sanctions on Iran and considers the Islamic Revolutionary Guard Corps (IRGC), a major faction in the Iranian political and military establishment, a “terrorist” organisation.\nIzadi said he does not expect relations to improve over the coming years, but said the lingering conflict would only hurt European consumers who are now contending with considerably higher gas and other energy prices for winter.\n“It is not to Europe’s benefit to be entangled in prolonged energy wars with Russia or Iran,” he said.\nOfficial response\nItaly’s Foreign Minister Antonio Tajani said military installations were targeted in Kuwait and that the deaths of “technicians” maintaining detection antennae for a Skyguard air defence system were caused by intercepted drone shrapnel.\nThe official response from Iranian authorities has shifted between blame on other actors and denial. Iran’s Ministry of Foreign Affairs was quick to reject responsibility.\n“The incident is suspicious and looks like a precooked recipe for war,” wrote Iran’s chief diplomat Abbas Araghchi on X, adding that he called his Italian and Kuwaiti counterparts to offer condolences.\nBrigadier General Abolfazl Shekarchi, Iran’s armed forces spokesman, also issued a stern rejection and said the US and Israel have a history of launching false flag operations to advance their objectives involving Iran. He described the latest accusations against Iran as “a cover for maintaining hostilities and an attempt to increase insecurity in the region”.\nState-linked media in Iran also largely reproduced official narratives, including claims of a nefarious covert operation by outside actors.\n“False flag during situation of no war, no peace,” wrote the reformist Mardom Salari (rule of the people) newspaper, framing the Kuwait incident within the current precarious status quo.\nBut some also warned hardline factions in Tehran about the risk of such incidents escalating into all-out war. The state-linked Jomhouri-e Eslami (Islamic Republic) newspaper claimed that the US and Is"
-     },
-     {
-      "source": "ANSA",
-      "title": "Tajani, 'non pensiamo a evacuazioni dal Medio Oriente, ma massima prudenza'",
-      "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/11/28/tajani-non-pensiamo-a-evacuazioni-dal-medio-oriente-ma-massima-prudenza_6d98b4bd-c4f2-4444-9d02-b0b99c335493.html",
-      "text": "Se hai scelto di non accettare i cookie di profilazione e tracciamento, puoi aderire all’abbonamento \"Consentless\" a un costo molto accessibile, oppure scegliere un altro abbonamento per accedere ad ANSA.it.\nPuoi leggere tutti i titoli di ANSA.it e 10 contenuti ogni 30 giorni a €16,99/anno\n- Servizio equivalente a quello accessibile prestando il consenso ai cookie di profilazione pubblicitaria e tracciamento\n- Durata annuale (senza rinnovo automatico)\n- Un pop-up ti avvertirà che hai raggiunto i contenuti consentiti in 30 giorni (potrai continuare a vedere tutti i titoli del sito, ma per aprire altri contenuti dovrai attendere il successivo periodo di 30 giorni)\n- Pubblicità presente ma non profilata o gestibile mediante il pannello delle preferenze\n- Iscrizione alle Newsletter tematiche curate dalle redazioni ANSA.\nTajani, 'non pensiamo a evacuazioni dal Medio Oriente, ma massima prudenza'\nMinistro cita attacco a base Kuwait, 'lavoriamo per de-escalation'\nNAPOLI,\n28 novembre 2026, 16:56\nRedazione ANSA\nCondividi\n- Link copiato\n- RIPRODUZIONE RISERVATA\nSulle aree a rischio in Medio\nOriente \"non abbiamo pensato affatto di evacuare, però abbiamo\nsempre consigliato a tutti prudenza\". Lo ha dichiarato il\nministro degli Esteri, Antonio Tajani, ricordando l'episodio\navvenuto nei giorni scorsi dell'attacco con droni in Kuwait che\nha ucciso due tecnici italiani. \"Certamente si tratta di aree\ndove ci sono più rischi di quanti ce ne siano in Italia - ha\naggiunto il titolare della Farnesina - ma noi lavoriamo perché\npossa esserci una de-escalation. Per questo abbiamo anche\ninsistito affinché nel Mediterraneo occidentale non si allarghi\nil conflitto russo-ucraino\"."
-     }
-    ],
-    "cover": {
-     "url": "https://www.aljazeera.com/wp-content/uploads/2026/11/ap_6b0855ffcdbc7-1795708415.jpg?resize=2048%2C1440",
-     "credit": "AP Photo] via Al Jazeera"
-    },
-    "photos": {}
-   },
-   "chat": "1286321102",
-   "created": "2026-11-28T20:47:04.890748+00:00"
-  }
- },
+ "pending": {},
  "published": {
   "20261116-144455": "18110135360227059",
   "20261116-172755": "17990605335084874",
   "20261117-073210218f": "18014337299998587",
   "20261119-1052438f73": "18191076814418392",
   "20261119-21364970f2": "18128416549906007",
-  "20261120-065327bb39": "18159276703475348"
+  "20261120-065327bb39": "18159276703475348",
+  "20261128-2146488214": "18026243216938269"
  },
- "tg_offset": 146859025,
+ "tg_offset": 146859026,
  "daily": {
   "2026-11-16": 6,
   "2026-11-17": 6,
