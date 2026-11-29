@@ -193,7 +193,9 @@
    "18:00",
    "21:00"
   ],
-  "2026-11-29": []
+  "2026-11-29": [
+   "07:30"
+  ]
  },
  "last_refresh": "",
  "paused": false,
@@ -204,5 +206,55 @@
   "135194270"
  ],
  "awaiting_fix": {},
- "proposals": {}
+ "proposals": {
+  "073051a18c": {
+   "main": {
+    "title": "Spain votes in election that could see far-right Vox enter government",
+    "summary": "Spaniards are voting Sunday in a closely watched election that looks likely to bring a coalition of conservatives and the country's rising far right to power. But Socialist Prime Minister Pedro Sanchez has said his party's internal polling still gives it a clear pathway to forming government.",
+    "link": "https://www.france24.com/en/europe/20261129-spain-votes-in-election-that-could-see-far-right-vox-act-as-kingmakers",
+    "source": "France 24",
+    "weight": 2,
+    "published": "2026-11-29T06:14:36+00:00",
+    "image": "https://s.france24.com/media/display/4f9f20ae-ebb8-11f1-a2c8-1991d4929b54/w:1024/p:16x9/2026-11-28T203834Z-1525824542-RC24XOAQTLVU-RTRMADP-3-SPAIN-ELECTION.jpg",
+    "uid": "db04ac4af68a"
+   },
+   "related": [
+    {
+     "title": "Spain’s Far Right Could Break Through in Elections on Sunday: What to Know",
+     "summary": "After eight years in power, Pedro Sánchez, Spain’s left-wing prime minister, faces a strong challenge from a conservative and far-right bloc.",
+     "link": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-what-to-know.html",
+     "source": "New York Times",
+     "weight": 3,
+     "published": "2026-11-29T05:01:05+00:00",
+     "image": "https://static01.nyt.com/images/2026/11/29/multimedia/29int-spain-election-wtk-1-cmfz/29int-spain-election-wtk-1-cmfz-mediumSquareAt3X.jpg",
+     "uid": "4b8d5045df4f"
+    },
+    {
+     "title": "Spain votes as far right eyes first government role in half a century",
+     "summary": "Socialist PM seeks new term, but polls suggest victory for conservative party, which needs far-right party to govern.",
+     "link": "https://www.aljazeera.com/news/2026/11/29/spain-votes-as-far-right-eyes-first-government-role-in-half-a-century?traffic_source=rss",
+     "source": "Al Jazeera",
+     "weight": 2,
+     "published": "2026-11-29T04:50:30+00:00",
+     "image": "",
+     "uid": "7d4a1e46286f"
+    },
+    {
+     "title": "Will Spain vote in the right wing for the first time in 50 years?",
+     "summary": "Snap elections held in one of the last bastions of left-wing politics in Europe.",
+     "link": "https://www.aljazeera.com/video/inside-story/2026/11/28/will-spain-vote-in-the-right-wing-for-the-first-time-in-50-years?traffic_source=rss",
+     "source": "Al Jazeera",
+     "weight": 2,
+     "published": "2026-11-28T20:47:34+00:00",
+     "image": "",
+     "uid": "7305467ee015"
+    }
+   ],
+   "topic": "Elezioni Spagna novembre 2026, Vox verso il governo",
+   "reason": "Oggi si vota in un grande Paese UE vicino all'Italia: dopo otto anni di Sánchez, i sondaggi danno vincente il blocco conservatore, che avrebbe bisogno di Vox. Sarebbe la prima volta in mezzo secolo che l'estrema destra entra al governo, e ne parlano diverse testate autorevoli.",
+   "message_id": 264,
+   "chat": "1286321102",
+   "created": "2026-11-29T06:30:52.377275+00:00"
+  }
+ }
 }
