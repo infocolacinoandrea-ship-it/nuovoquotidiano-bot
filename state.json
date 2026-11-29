@@ -214,7 +214,8 @@
   ],
   "2026-11-29": [
    "07:30",
-   "12:30"
+   "12:30",
+   "18:00"
   ]
  },
  "last_refresh": "",
@@ -226,5 +227,65 @@
   "135194270"
  ],
  "awaiting_fix": {},
- "proposals": {}
+ "proposals": {
+  "180215f502": {
+   "main": {
+    "title": "Spain election live: Mass turnout in pivotal vote with far right in sight of power",
+    "summary": "Spanish voters deliver their verdict on Prime Minister Pedro Sanchez on Sunday in a general election that could topple one of Europe’s last left-wing leaders and usher in Spain’s first government of the right and the far right since Franco’s dictatorship. Follow our blog for live results and full coverage of Spain’s election night.",
+    "link": "https://www.france24.com/en/europe/20261129-live-results-spain-snap-election-mass-turnout-far-right-sight-power-sanchez",
+    "source": "France 24",
+    "weight": 2,
+    "published": "2026-11-29T16:40:41+00:00",
+    "image": "https://s.france24.com/media/display/93324898-ec10-11f1-9b30-81bc2b1dcd65/w:1024/p:16x9/AP26333294092327.jpg",
+    "uid": "dec205c28471"
+   },
+   "related": [
+    {
+     "title": "Spanish election turnout hits record high — live updates",
+     "summary": "The center-right People's Party is out to dethrone Socialist Prime Minister Pedro Sánchez, but may well need to form a coalition with the far right.",
+     "link": "https://www.politico.eu/article/spanish-election-2026-live-updates-spain-goes-to-polls/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+     "source": "Politico Europe",
+     "weight": 2,
+     "published": "2026-11-29T15:18:33+00:00",
+     "image": "",
+     "uid": "772b23940a7b"
+    },
+    {
+     "title": "Spain’s far right edges towards power as voters go to the polls",
+     "summary": "Vox party likely to emerge as the junior partner in a People’s Party-led government",
+     "link": "https://www.ft.com/content/f795cbde-b564-4956-a537-cbef747bd0e8?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "weight": 3,
+     "published": "2026-11-29T13:09:03+00:00",
+     "image": "",
+     "uid": "dab4ecc7625d"
+    },
+    {
+     "title": "Spain’s Far Right Could Break Through in Elections on Sunday: What to Know",
+     "summary": "After eight years in power, Pedro Sánchez, Spain’s left-wing prime minister, faces a strong challenge from a conservative and far-right bloc.",
+     "link": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-what-to-know.html",
+     "source": "New York Times",
+     "weight": 3,
+     "published": "2026-11-29T15:47:28+00:00",
+     "image": "https://static01.nyt.com/images/2026/11/29/multimedia/29int-spain-election-wtk-1-cmfz/29int-spain-election-wtk-1-cmfz-mediumSquareAt3X.jpg",
+     "uid": "4b8d5045df4f"
+    },
+    {
+     "title": "Affluenza in Spagna al 45,5% alle 14, oltre 5 punti in più rispetto al 2023",
+     "summary": "Secondo i dati diffusi dal ministero dell'Interno",
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/11/29/affluenza-in-spagna-al-455-alle-14-oltre-5-punti-in-piu-rispetto-al-2023_24abaf63-9d8c-4607-b290-e51f52616617.html",
+     "source": "ANSA",
+     "weight": 2,
+     "published": "2026-11-29T13:21:17+00:00",
+     "image": "",
+     "uid": "c8afa51fe521"
+    }
+   ],
+   "topic": "Elezioni Spagna 2026: affluenza record, destra e Vox verso il governo",
+   "reason": "È la notizia europea del giorno: tutte le principali testate seguono il voto, l'affluenza è da record e Sánchez rischia di perdere il governo a favore di Pp e Vox. Per la prima volta dalla fine della dittatura l'estrema destra potrebbe entrare nel governo di un grande Paese UE.",
+   "message_id": 278,
+   "chat": "1286321102",
+   "created": "2026-11-29T17:02:16.117465+00:00"
+  }
+ }
 }
