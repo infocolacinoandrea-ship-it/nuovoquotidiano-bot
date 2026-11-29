@@ -178,135 +178,7 @@
    "date": "2026-11-29T13:43+01:00"
   }
  ],
- "pending": {
-  "20261129-134313a98a": {
-   "message_id": 276,
-   "caption": "Netanyahu ed Eisenkot trattano un governo di unità con premier a rotazione in Israele.\n\nSecondo la BBC, Netanyahu ha proposto che Eisenkot guidi per primo il governo, mentre lui sarebbe premier alternato. Alle elezioni di ottobre il suo blocco ha ottenuto 53 seggi, quello di Eisenkot 48: nessuno ha la maggioranza nella Knesset da 120 seggi. I due si sono incontrati domenica mattina. Secondo France 24 i colloqui si sono conclusi, ma l'esito non è ancora noto. Il mandato di Eisenkot scade il 6 dicembre.\n\nUn governo con due premier a rotazione può dare stabilità a Israele?\n\nFonti: Bloomberg, France 24, BBC News.\nFoto: copertina BBC News (foto dell'articolo); slide 2 US Department of State / Wikimedia Commons, Public domain; slide 6 יהב טרודלר (Yahav Trudler - Yahav Studio‬‏) / Wikimedia Commons, CC BY-SA 3.0.\n\nSegui @nuovoquotidiano per scoprire il mondo in un minuto.\n\n#israele #netanyahu #eisenkot #esteri #nuovoquotidiano",
-   "n": 8,
-   "uids": [
-    "3f450c1793ee",
-    "96fd8331d715",
-    "4650087d834b",
-    "b90554438315",
-    "4fca3b66a276"
-   ],
-   "topic": "Israele, colloqui Netanyahu-Eisenkot su governo di unità",
-   "draft": {
-    "c": {
-     "categoria": "GEOPOLITICA",
-     "titolo_copertina": "Israele, Netanyahu offre a Eisenkot un governo di unità con premier a rotazione",
-     "parole_evidenziate": [
-      "governo di unità",
-      "rotazione"
-     ],
-     "slide": [
-      {
-       "layout": "foto",
-       "occhiello": "COSA È SUCCESSO",
-       "titolo": "I due rivali seduti allo stesso tavolo",
-       "testo": "Domenica mattina il premier ad interim Benjamin Netanyahu e il leader dell'opposizione Gadi Eisenkot si sono incontrati per discutere un governo di unità nazionale. Secondo France 24 i colloqui si sono conclusi. L'esito non è ancora noto.",
-       "foto_ricerca": "Benjamin Netanyahu",
-       "foto_tipo": "soggetto"
-      },
-      {
-       "layout": "citazione",
-       "occhiello": "LA PROPOSTA",
-       "titolo": "Netanyahu cede il primo turno da premier",
-       "testo": "La mia responsabilità di leader mi obbliga a mettere tutto da parte, compreso il principio del partito più grande.",
-       "autore": "Benjamin Netanyahu, premier ad interim, su X. Propone che Eisenkot sia premier per primo e lui premier alternato"
-      },
-      {
-       "layout": "dato",
-       "occhiello": "IL NODO DEI NUMERI",
-       "titolo": "Nessuno ha la maggioranza",
-       "numero": "53 seggi",
-       "testo": "Tanti ne ha ottenuti il blocco di Netanyahu alle elezioni del 27 ottobre. Il blocco di quattro partiti di Eisenkot si è fermato a 48. La Knesset ha 120 seggi.",
-       "foto_tipo": "concetto"
-      },
-      {
-       "layout": "dato",
-       "occhiello": "L'AGO DELLA BILANCIA",
-       "titolo": "I partiti arabi, voto record",
-       "numero": "19 seggi",
-       "testo": "Lista Araba Unita e Lista Comune insieme, risultato senza precedenti grazie all'aumento dell'affluenza araba. Potrebbero essere decisivi, ma prima del voto tutti i partiti ebraici tranne uno hanno escluso di governare con loro."
-      },
-      {
-       "layout": "foto",
-       "occhiello": "LA RISPOSTA",
-       "titolo": "Eisenkot: «Valuterò la serietà in 24 ore»",
-       "testo": "L'ex capo dell'esercito ha invitato Netanyahu a negoziati «veri e accelerati». Venerdì aveva accusato il Likud di rallentare le trattative per arrivare a nuove elezioni. Dice di non aver ricevuto risposta alla sua proposta dettagliata.",
-       "foto_ricerca": "Gadi Eisenkot",
-       "foto_tipo": "soggetto"
-      },
-      {
-       "layout": "testo",
-       "occhiello": "COSA SUCCEDE ORA",
-       "titolo": "Scadenza il 6 dicembre",
-       "testo": "Il presidente Herzog ha dato a Eisenkot 28 giorni. Finora ha chiuso accordi con due partiti, ma pesano il rifiuto dei partiti arabi e lo stallo con gli ultraortodossi. Tra il 2019 e il 2022 Israele ha votato cinque volte."
-      }
-     ],
-     "perche_ti_riguarda": "Non c'è un effetto immediato per l'Italia. Ma la stabilità del governo israeliano pesa sugli equilibri del Medio Oriente e del Mediterraneo. Senza accordo entro il 6 dicembre, Israele rischia un nuovo stallo e altre elezioni.",
-     "caption": "Netanyahu ed Eisenkot trattano un governo di unità con premier a rotazione in Israele.\n\nSecondo la BBC, Netanyahu ha proposto che Eisenkot guidi per primo il governo, mentre lui sarebbe premier alternato. Alle elezioni di ottobre il suo blocco ha ottenuto 53 seggi, quello di Eisenkot 48: nessuno ha la maggioranza nella Knesset da 120 seggi. I due si sono incontrati domenica mattina. Secondo France 24 i colloqui si sono conclusi, ma l'esito non è ancora noto. Il mandato di Eisenkot scade il 6 dicembre.\n\nUn governo con due premier a rotazione può dare stabilità a Israele?",
-     "hashtag": [
-      "israele",
-      "netanyahu",
-      "eisenkot",
-      "esteri"
-     ]
-    },
-    "sources": [
-     {
-      "source": "Bloomberg",
-      "title": "Eisenkot and Netanyahu Hold Talks as Coalition Deadline Nears",
-      "link": "https://www.bloomberg.com/news/articles/2026-11-29/eisenkot-and-netanyahu-hold-talks-as-coalition-deadline-nears",
-      "text": "To continue, please click the box below to let us know you're not a robot.\nPlease make sure your browser supports JavaScript and cookies and that you are not blocking them from loading. For more information you can review our Terms of Service and Cookie Policy.\nFor inquiries related to this message please contact our support team and provide the reference ID below.\nGet the most important global markets news at your fingertips with a Bloomberg.com subscription.\nSUBSCRIBE NOW"
-     },
-     {
-      "source": "France 24",
-      "title": "Israel's Netanyahu and Eisenkot meet to discuss forming unity government",
-      "link": "https://www.france24.com/en/israel-s-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government",
-      "text": "Israel's Netanyahu and Eisenkot meet to discuss forming unity government. Israel's Prime Minister Benjamin Netanyahu and opposition leader Gadi Eisenkot met to discuss forming a unity government on Sunday morning — three weeks to the day after Israel's president tasked Eisenkot with trying to form a government for the deeply divided country after inconclusive national elections. You don't have permission to access the page you requested. What is this page? The website you are visiting is protected. For security reasons this page cannot be displayed."
-     },
-     {
-      "source": "BBC News",
-      "title": "Israeli leadership rivals hold talks to break election deadlock",
-      "link": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
-      "text": "Israeli leadership rivals hold talks to break election deadlock\n- Published\nIsrael's caretaker Prime Minister Benjamin Netanyahu and opposition leader Gadi Eisenkot have held talks to try to break the deadlock created by last month's election.\nNetanyahu's bloc won 53 seats in October's election, while Eisenkot's bloc of four parties won 48, leaving both short of a majority in the 120-seat Knesset.\nOn Saturday, Netanyahu proposed a national unity government with a rotating premiership and said he would agree to Eisenkot becoming prime minister first.\nEisenkot has a week before a deadline to form an administration elapses on 6 December.\nIn an X post on Saturday, Netanyahu said \"my responsibility as a leader obligates me to put everything aside, including the principle of the largest party\".\nHe added that he would agree to Eisenkot serving \"first as prime minister, while I will serve as alternate prime minister at the beginning of the term\".\nFormer army chief Eisenkot responded by inviting Netanyahu to \"genuine and accelerated negotiations\".\nIt comes after Eisenkot accused Netanyahu's right-wing Likud party on Friday of stalling coalition talks in a bid to bring about new elections.\nIsrael's President Isaac Herzog said he consulted all parties during the week after the election on 27 October, but he tasked Eisenkot with forming a government within 28 days.\nHe has been trying to put together a coalition to oust Netanyahu and has made some progress towards achieving the majority he needs, agreeing coalition deals with two parties.\nBut opposition to working with Arab parties, and difficulties reaching a deal with ultra-Orthodox parties, have so far hampered efforts.\nIn the election, two Arab-led alliances, the United Arab List and the Joint List, together won an unprecedented 19 seats following a surge in turnout among Arab voters.\nThat means they could potentially have decisive influence over who gains power, but all but one of the Jewish parties pledged before the polls not to work with them to form a government.\nIn his post on Saturday, Netanyahu said he was proposing a unity government because of \"the magnitude of the existential danger and the possibility that a government will be formed that does not have the capacity to deal with this danger\".\nIn response, Eisenkot said: \"If Likud is ready for genuine unity, I am ready to assess the seriousness of its intentions over the next 24 hours.\"\nEisenkot, who leads the centrist Yashar party, said negotations would be on a \"detailed proposal\" sent to Netanyahu last Sunday, which he said the party had so far received no response to.\nNo political party in Israel has ever won an outright majority, meaning all governments have been coalitions.\nIn the period 2019 to 2022, one of the most politically fractured in Israeli politics, there were five separate elections as Netanyahu and his rivals struggled time and again to co-operate.\nRelated topics\n  - Published5 hours ago\n  - Published10 November\n  - Published4 November"
-     },
-     {
-      "source": "France 24",
-      "title": "Israel leadership rivals Netanyahu and Eisenkot meet for coalition talks",
-      "link": "https://www.france24.com/en/middle-east/20261129-israel-leadership-rivals-netanyahu-and-eisenkot-meet-for-coalition-talks",
-      "text": "Israel leadership rivals Netanyahu and Eisenkot meet for coalition talks. Israeli political rivals Benjamin Netanyahu and Gadi Eisenkot met Sunday morning for talks on forming a potential coalition that could see the two men alternate stints as prime minister. Neither man's political bloc won a clear majority in the October parliamentary elections. You don't have permission to access the page you requested. What is this page? The website you are visiting is protected. For security reasons this page cannot be displayed."
-     },
-     {
-      "source": "France 24",
-      "title": "Israel: Netanyahu-Einsenkot coalition talks have ended",
-      "link": "https://www.france24.com/en/israel-netanyahu-einsenkot-coalition-talks-have-ended",
-      "text": "Israel: Netanyahu-Einsenkot coalition talks have ended. Noga Tarnopolsky is live from Jerusalem. You don't have permission to access the page you requested. What is this page? The website you are visiting is protected. For security reasons this page cannot be displayed."
-     }
-    ],
-    "cover": {
-     "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7477/live/bada5500-eb5e-11f1-9cf7-135cfa88f02c.png",
-     "credit": "BBC News (foto dell'articolo)"
-    },
-    "photos": {
-     "0": {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Benjamin_Netanyahu_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "credit": "US Department of State / Wikimedia Commons, Public domain",
-      "query": "Benjamin Netanyahu"
-     },
-     "4": {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Gadi_Eisenkot_2.jpg/1920px-Gadi_Eisenkot_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "credit": "יהב טרודלר (Yahav Trudler - Yahav Studio‬‏) / Wikimedia Commons, CC BY-SA 3.0",
-      "query": "Gadi Eisenkot"
-     }
-    }
-   },
-   "chat": "1286321102",
-   "created": "2026-11-29T12:43:28.385487+00:00"
-  }
- },
+ "pending": {},
  "published": {
   "20261116-144455": "18110135360227059",
   "20261116-172755": "17990605335084874",
@@ -314,9 +186,10 @@
   "20261119-1052438f73": "18191076814418392",
   "20261119-21364970f2": "18128416549906007",
   "20261120-065327bb39": "18159276703475348",
-  "20261128-2146488214": "18026243216938269"
+  "20261128-2146488214": "18026243216938269",
+  "20261129-134313a98a": "18117300995334883"
  },
- "tg_offset": 146859028,
+ "tg_offset": 146859029,
  "daily": {
   "2026-11-16": 6,
   "2026-11-17": 6,
