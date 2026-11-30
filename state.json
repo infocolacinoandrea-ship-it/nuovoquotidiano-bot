@@ -227,65 +227,6 @@
  ],
  "awaiting_fix": {},
  "proposals": {
-  "0731390ed3": {
-   "main": {
-    "title": "Spain’s right hails ‘sweeping change’ as Sanchez’s eight-year rule ends",
-    "summary": "Spain’s conservative leader Alberto Nunez Feijoo hailed “sweeping change” on Sunday after his Popular Party and the far right won a clear parliamentary majority in a snap election, ending Socialist Prime Minister Pedro Sanchez’s eight-year rule. Anger over the cost of living had eroded support for Sanchez ahead of voting.",
-    "link": "https://www.france24.com/en/europe/20261130-spain-snap-election-right-wing-win-pedro-sanchez",
-    "source": "France 24",
-    "weight": 2,
-    "published": "2026-11-30T02:13:04+00:00",
-    "image": "https://s.france24.com/media/display/f65addf4-ec4c-11f1-8eb4-81bc2b1dcd65/w:1024/p:16x9/2026-11-29T223330Z-1288032229-RC2YXOA5PHUD-RTRMADP-3-SPAIN-ELECTION.jpg",
-    "uid": "eee3a5e05b20"
-   },
-   "related": [
-    {
-     "title": "Trump, Meloni hail Sánchez defeat as Spain's conservative party wins election",
-     "summary": "Spain’s election toppled Sánchez, a leading leftist and vocal Trump critic, drawing cheers from right-wing leaders including Trump.",
-     "link": "https://www.cnbc.com/2026/11/30/spain-election-feijoo-sanchez.html",
-     "source": "CNBC",
-     "weight": 2,
-     "published": "2026-11-30T04:12:00+00:00",
-     "image": "",
-     "uid": "a4ed9db25d24"
-    },
-    {
-     "title": "Pedro Sánchez Loses Re-Election in Spain to Conservatives",
-     "summary": "The loss by Prime Minister Pedro Sánchez on Sunday may let far-right politicians into the Spanish government for the first time in decades.",
-     "link": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-sanchez-vox-feijoo.html",
-     "source": "New York Times",
-     "weight": 3,
-     "published": "2026-11-30T00:35:26+00:00",
-     "image": "https://static01.nyt.com/images/2026/11/29/multimedia/29int-spain-election-ledeall-photo2-pfqk/29int-spain-election-ledeall-photo2-pfqk-mediumSquareAt3X.jpg",
-     "uid": "b28b30087f76"
-    },
-    {
-     "title": "Spain swings to the right, handing Vox kingmaker role",
-     "summary": "The far-right party could enter national government for the first time since Spain returned to democracy in 1975.",
-     "link": "https://www.aljazeera.com/news/2026/11/30/spain-swings-right-as-vox-comes-within-reach-of-power?traffic_source=rss",
-     "source": "Al Jazeera",
-     "weight": 2,
-     "published": "2026-11-30T04:34:32+00:00",
-     "image": "",
-     "uid": "e3c753ae6b0e"
-    },
-    {
-     "title": "Spain's far right eyeing role in power for first time in 51 years",
-     "summary": "Spain's People's Party and the far-right Vox party are on track to hold a majority of seats if they agree to a coalition.",
-     "link": "https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "weight": 3,
-     "published": "2026-11-30T06:03:19+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/02ff/live/5516aa30-ec7a-11f1-a094-5fdc692f3e33.jpg",
-     "uid": "441a328aeac3"
-    }
-   ],
-   "topic": "Spagna, Sánchez sconfitto: PP e Vox verso la maggioranza",
-   "reason": "Svolta storica in un grande Paese UE: finisce il governo Sánchez dopo otto anni e l'estrema destra può entrare nel governo nazionale per la prima volta dal ritorno della democrazia. La notizia è ripresa da tutte le principali testate e Meloni ha commentato il risultato.",
-   "message_id": 280,
-   "chat": "1286321102",
-   "created": "2026-11-30T06:31:39.674832+00:00"
-  },
   "1231364a77": {
    "main": {
     "title": "Trump’s Nvidia intervention puts Jensen Huang under scrutiny",
