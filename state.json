@@ -228,55 +228,6 @@
  ],
  "awaiting_fix": {},
  "proposals": {
-  "1231364a77": {
-   "main": {
-    "title": "Trump’s Nvidia intervention puts Jensen Huang under scrutiny",
-    "summary": "US lawmakers are seeking answers over the president's role in Huang’s return as CEO, as well as allegations that advanced Nvidia chips were diverted to China for military use.",
-    "link": "https://www.euronews.com/2026/11/30/trumps-nvidia-intervention-puts-jensen-huang-under-scrutiny",
-    "source": "Euronews",
-    "weight": 2,
-    "published": "2026-11-30T10:07:12+00:00",
-    "image": "",
-    "uid": "1c2c2cd45b36"
-   },
-   "related": [
-    {
-     "title": "Nvidia’s Huang heads to Washington facing tough questions",
-     "summary": "Chief executive will be grilled by Congress about alleged affair with Chinese spy and China obtaining company’s advanced AI chips",
-     "link": "https://www.ft.com/content/ceb9b791-b771-44d5-9b79-39f11c67af47?syn-25a6b1a6=1",
-     "source": "Financial Times",
-     "weight": 3,
-     "published": "2026-11-30T11:00:04+00:00",
-     "image": "",
-     "uid": "d3c14e6327bd"
-    },
-    {
-     "title": "Jensen Huang faces Congress this week. The embattled CEO is in for a rough ride",
-     "summary": "Now that Jensen Huang has been reinstated as Nvidia CEO at President Donald Trump's urging, he likely faces an even more hostile Congress.",
-     "link": "https://www.cnbc.com/2026/11/30/jensen-huang-congress-hearings-nvidia-china.html",
-     "source": "CNBC",
-     "weight": 2,
-     "published": "2026-11-30T10:30:01+00:00",
-     "image": "",
-     "uid": "dc2ee63d6156"
-    },
-    {
-     "title": "Did Nvidia's boss threaten national security? Questions Jensen Huang must answer",
-     "summary": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors.",
-     "link": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "weight": 3,
-     "published": "2026-11-30T10:17:10+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c0e8/live/1e985050-ecaa-11f1-99b6-a35a62fa4264.jpg",
-     "uid": "90880279be81"
-    }
-   ],
-   "topic": "Nvidia, Huang reintegrato CEO su spinta di Trump davanti al Congresso",
-   "reason": "",
-   "message_id": 281,
-   "chat": "1286321102",
-   "created": "2026-11-30T11:31:37.030908+00:00"
-  },
   "1800522eb4": {
    "main": {
     "title": "Spain’s Far Right Weighs Joining Coalition, and Sánchez Quits as Socialist Chief",
