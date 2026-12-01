@@ -212,7 +212,9 @@
    "18:00",
    "21:00"
   ],
-  "2026-12-01": []
+  "2026-12-01": [
+   "07:30"
+  ]
  },
  "last_refresh": "",
  "paused": false,
@@ -223,5 +225,65 @@
   "135194270"
  ],
  "awaiting_fix": {},
- "proposals": {}
+ "proposals": {
+  "073017e7ec": {
+   "main": {
+    "title": "Spain’s Far Right Weighs Joining Coalition, and Sánchez Quits as Socialist Chief",
+    "summary": "Vox, a far-right party, made large gains in the general election, helping to defeat Prime Minister Pedro Sánchez, who resigned as leader of the left-wing Socialist Party.",
+    "link": "https://www.nytimes.com/2026/11/30/world/europe/spain-election-results-vox-feijoo.html",
+    "source": "New York Times",
+    "weight": 3,
+    "published": "2026-12-01T02:55:10+00:00",
+    "image": "https://static01.nyt.com/images/2026/11/30/multimedia/30int-spain-feijoo-bvwp/30int-spain-feijoo-bvwp-mediumSquareAt3X.jpg",
+    "uid": "6942c7e309fd"
+   },
+   "related": [
+    {
+     "title": "Far Right’s Rise Reflects a Changed Spain. How Much Power Will It Wield?",
+     "summary": "Vox, a far-right party, is riding higher than any nationalist force since the end of Spain’s dictatorship, but the extent of its influence has yet to be decided.",
+     "link": "https://www.nytimes.com/2026/12/01/world/europe/spain-vox-far-right.html",
+     "source": "New York Times",
+     "weight": 3,
+     "published": "2026-12-01T05:01:09+00:00",
+     "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01int-spain-assess-01-htlk/01int-spain-assess-01-htlk-mediumSquareAt3X.jpg",
+     "uid": "aac4683b05c6"
+    },
+    {
+     "title": "Another Step Toward a Changed Europe?",
+     "summary": "A strong showing by the far right in Spain this weekend could be the first in a wave of elections that ultimately remakes the E.U.",
+     "link": "https://www.nytimes.com/2026/11/30/world/spain-election-europe-right.html",
+     "source": "New York Times",
+     "weight": 3,
+     "published": "2026-12-01T05:46:40+00:00",
+     "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01int-theworld-eu-far-right-01-lmkw-promo/01int-theworld-eu-far-right-01-lmkw-promo-mediumSquareAt3X.jpg",
+     "uid": "3c9fee682a46"
+    },
+    {
+     "title": "Life after Sánchez: Spain’s right loses its unifying bogeyman",
+     "summary": "Spain's right was united in wanting to ditch the Socialist prime minister, but will be less aligned on a common agenda once in power.",
+     "link": "https://www.politico.eu/article/life-after-pedro-sanchez-spains-right-loses-its-unifying-bogeyman/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+     "source": "Politico Europe",
+     "weight": 2,
+     "published": "2026-12-01T03:00:00+00:00",
+     "image": "",
+     "uid": "a0ce8d91473f"
+    },
+    {
+     "title": "From the Arctic to the Med, Europe’s center-left has collapsed",
+     "summary": "Spain’s Pedro Sánchez and Sweden’s Magdalena Andersson are the latest social democrats to fail. Can anyone turn the tide?",
+     "link": "https://www.politico.eu/article/from-the-arctic-to-the-med-europes-center-left-has-collapsed/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+     "source": "Politico Europe",
+     "weight": 2,
+     "published": "2026-12-01T03:00:00+00:00",
+     "image": "",
+     "uid": "5120658c5e76"
+    }
+   ],
+   "topic": "Spagna, Sánchez sconfitto e dimesso da leader PSOE, Vox verso il governo",
+   "reason": "Svolta politica in un grande Paese UE: Sánchez sconfitto lascia la guida del PSOE e Vox valuta di entrare al governo, un voto che può essere il primo di un'ondata elettorale capace di cambiare l'UE.",
+   "message_id": 284,
+   "chat": "1286321102",
+   "created": "2026-12-01T06:30:17.414249+00:00"
+  }
+ }
 }
