@@ -213,7 +213,8 @@
    "21:00"
   ],
   "2026-12-01": [
-   "07:30"
+   "07:30",
+   "12:30"
   ]
  },
  "last_refresh": "",
@@ -284,6 +285,65 @@
    "message_id": 284,
    "chat": "1286321102",
    "created": "2026-12-01T06:30:17.414249+00:00"
+  },
+  "12324234ce": {
+   "main": {
+    "title": "Eurozone inflation drops to 3.7%: Where did inflation ease most?",
+    "summary": "Eurozone inflation fell to 3.7% in November as fuel got cheaper. Greece and Luxembourg saw the biggest drops, while Italy stayed stuck at 5.6%.",
+    "link": "https://www.euronews.com/2026/12/01/eurozone-inflation-drops-to-37-where-did-inflation-ease-most",
+    "source": "Euronews",
+    "weight": 2,
+    "published": "2026-12-01T11:12:43+00:00",
+    "image": "",
+    "uid": "95ec8d3e2bbb"
+   },
+   "related": [
+    {
+     "title": "Euro zone inflation eases from three-year high — but rate hike still looms",
+     "summary": "Europe has been hit hard by an energy price shock tied to the Iran war and the ongoing Russia-Ukraine war.",
+     "link": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html",
+     "source": "CNBC",
+     "weight": 2,
+     "published": "2026-12-01T11:23:18+00:00",
+     "image": "",
+     "uid": "c41db6b5722f"
+    },
+    {
+     "title": "Eurozone inflation eases to 3.7% in November",
+     "summary": "Consumer price growth remains far above the ECB’s 2% target",
+     "link": "https://www.ft.com/content/70330e23-e499-40bc-abcd-ab54a93b3128?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "weight": 3,
+     "published": "2026-12-01T10:43:20+00:00",
+     "image": "",
+     "uid": "5183a754f567"
+    },
+    {
+     "title": "Borsa: l'Europa resta vivace dopo l'inflazione Ue, Milano +1% e spread a quota 99",
+     "summary": "Accelerano anche i future Usa, deboli i titoli di Stato, corre il petrolio",
+     "link": "https://www.ansa.it/sito/notizie/economia/2026/12/01/borsa-leuropa-resta-vivace-dopo-linflazione-ue-milano-1-e-spread-a-quota-99_2c65ed16-2b85-419c-9e6a-3bbdb86ebe91.html",
+     "source": "ANSA",
+     "weight": 2,
+     "published": "2026-12-01T11:07:55+00:00",
+     "image": "",
+     "uid": "7d02d0dfc1f5"
+    },
+    {
+     "title": "Inflation and interest rates tracker: see how your country compares",
+     "summary": "Explore the latest data through interactive charts",
+     "link": "https://www.ft.com/content/088d3368-bb8b-4ff3-9df7-a7680d4d81b2?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "weight": 3,
+     "published": "2026-12-01T10:22:04+00:00",
+     "image": "",
+     "uid": "b8c4260386d7"
+    }
+   ],
+   "topic": "Inflazione eurozona novembre 2026 al 3,7%, Italia ferma al 5,6%",
+   "reason": "Dato appena uscito e ripreso da più testate: l'inflazione nell'eurozona scende, ma l'Italia resta ferma al 5,6% e incombe un rialzo dei tassi BCE, con effetti diretti su mutui e potere d'acquisto.",
+   "message_id": 285,
+   "chat": "1286321102",
+   "created": "2026-12-01T11:32:42.962784+00:00"
   }
  }
 }
