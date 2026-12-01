@@ -214,7 +214,8 @@
   ],
   "2026-12-01": [
    "07:30",
-   "12:30"
+   "12:30",
+   "18:00"
   ]
  },
  "last_refresh": "",
@@ -285,6 +286,55 @@
    "message_id": 285,
    "chat": "1286321102",
    "created": "2026-12-01T11:32:42.962784+00:00"
+  },
+  "180018137c": {
+   "main": {
+    "title": "Israel’s Eisenkot Poised to Form New Government Without Netanyahu",
+    "summary": "Gadi Eisenkot said he had struck coalition agreements with parties opposed to Prime Minister Benjamin Netanyahu. A vote and a transition of power could come within days.",
+    "link": "https://www.nytimes.com/2026/12/01/world/middleeast/eisenkot-coalition-forming-new-government.html",
+    "source": "New York Times",
+    "weight": 3,
+    "published": "2026-12-01T16:55:04+00:00",
+    "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01int-israel-government-0001-bwhc/01int-israel-government-0001-bwhc-mediumSquareAt3X.jpg",
+    "uid": "3ac670102d00"
+   },
+   "related": [
+    {
+     "title": "Israele, Eisenkot chiude l’accordo con Bennett: si avvicina la fine dell’era Netanyahu",
+     "summary": "Il leader di Yashar ha firmato l’intesa con B’Yachad, ma i quattro partiti del «blocco del cambiamento» si fermano a 48 seggi su 120. Per ottenere la fiducia serve il...",
+     "link": "https://www.ilsole24ore.com/art/israele-eisenkot-chiude-l-accordo-bennett-si-avvicina-fine-dell-era-netanyahu-AJ1xCVYC",
+     "source": "Il Sole 24 Ore",
+     "weight": 2,
+     "published": "2026-12-01T14:39:00+00:00",
+     "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/02/Immagini/Ritagli/b2853899f627c86c2f32cb64a7a67516-U18406465856QkG-1440x752@IlSole24Ore-Web.jpg",
+     "uid": "0b181bbd243a"
+    },
+    {
+     "title": "Eisenkot moves closer to forming government after coalition deals",
+     "summary": "Yashar party leader aims to ‘move quickly to present a government to Knesset for its approval’",
+     "link": "https://www.ft.com/content/56bce659-c810-49de-ad06-dd5ea245cd5c?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "weight": 3,
+     "published": "2026-12-01T14:33:17+00:00",
+     "image": "",
+     "uid": "f9217e606fc2"
+    },
+    {
+     "title": "Pizzaballa al nuovo governo: 'Porti i violenti davanti alla legge'",
+     "summary": "'Serve una visione politica che restituisca serenità ma prima la giustizia. La Cisgiordania è ormai un territorio senza legge'",
+     "link": "https://www.ansa.it/sito/notizie/mondo/africa/2026/12/01/pizzaballa-al-nuovo-governo-porti-i-violenti-davanti-alla-legge_81b10255-6ad9-4585-908d-4d9c883210d9.html",
+     "source": "ANSA",
+     "weight": 2,
+     "published": "2026-12-01T16:23:15+00:00",
+     "image": "",
+     "uid": "087a2590a792"
+    }
+   ],
+   "topic": "Israele, Eisenkot verso governo senza Netanyahu",
+   "reason": "Rispetto ai colloqui già trattati c'è un fatto nuovo: Eisenkot ha chiuso accordi di coalizione per un governo senza Netanyahu, con voto possibile entro pochi giorni, ma secondo Il Sole 24 Ore i quattro partiti contano solo 48 seggi su 120 e la maggioranza non è ancora garantita.",
+   "message_id": 286,
+   "chat": "1286321102",
+   "created": "2026-12-01T17:00:19.006646+00:00"
   }
  }
 }
