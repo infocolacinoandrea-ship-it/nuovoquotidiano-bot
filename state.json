@@ -228,35 +228,6 @@
  ],
  "awaiting_fix": {},
  "proposals": {
-  "12314670d7": {
-   "main": {
-    "title": "L'Antitrust autorizza con condizioni Intesa all'acquisizione di Mps",
-    "summary": "Ulteriore cessione residuale di filiali e misure per l'autonomia competitiva di Generali",
-    "link": "https://www.ansa.it/sito/notizie/economia/2026/12/02/lantitrust-autorizza-con-condizioni-intesa-allacquisizione-di-mps_9fc12486-c7d2-4eeb-8879-1e5e554d673e.html",
-    "source": "ANSA",
-    "weight": 2,
-    "published": "2026-12-02T10:37:33+00:00",
-    "image": "",
-    "uid": "21fef61be3e2"
-   },
-   "related": [
-    {
-     "title": "Italian antitrust clears Intesa Sanpaolo's takeover of Monte dei Paschi with strict conditions",
-     "summary": "Intesa Sanpaolo will have to sell numerous MPS bank branches to third parties and adopt detailed measures to preserve Generali's competitive autonomy and prevent the flow of commercially sensitive information between the two groups.",
-     "link": "https://www.euronews.com/2026/12/02/italian-antitrust-clears-intesa-sanpaolos-takeover-of-monte-dei-paschi-with-strict-conditi",
-     "source": "Euronews",
-     "weight": 2,
-     "published": "2026-12-02T10:38:20+00:00",
-     "image": "",
-     "uid": "c63c17ae5179"
-    }
-   ],
-   "topic": "Antitrust autorizza con condizioni Intesa Sanpaolo su MPS",
-   "reason": "Via libera con condizioni a una grande operazione bancaria italiana: cessione di filiali MPS e misure per tutelare l'autonomia di Generali, con effetti diretti su clienti e mercato del credito.",
-   "message_id": 289,
-   "chat": "1286321102",
-   "created": "2026-12-02T11:31:47.118063+00:00"
-  },
   "1801474edd": {
    "main": {
     "title": "Warren Buffett, Billionaire Investor of Berkshire Hathaway, Dies at 96",
