@@ -227,65 +227,6 @@
  ],
  "awaiting_fix": {},
  "proposals": {
-  "073154a02b": {
-   "main": {
-    "title": "E' morto Warren Buffett, il guru degli investimenti",
-    "summary": "Ha accumulato una fortuna personale di 160 miliardi di dollari",
-    "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/02/e-morto-warren-buffett-aveva-96-anni_7458ae8d-11b2-415d-a92a-fccb6fd17b0b.html",
-    "source": "ANSA",
-    "weight": 2,
-    "published": "2026-12-02T06:18:08+00:00",
-    "image": "",
-    "uid": "908e71df6413"
-   },
-   "related": [
-    {
-     "title": "Warren Buffett, Billionaire Investor of Berkshire Hathaway, Dies at 96",
-     "summary": "One of the richest men in the world, Mr. Buffett was admired by Main Street and Wall Street alike for his financial acumen and practical investment philosophies.",
-     "link": "https://www.nytimes.com/2026/12/01/business/warren-buffett-dead.html",
-     "source": "New York Times",
-     "weight": 3,
-     "published": "2026-12-02T05:13:07+00:00",
-     "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01obit_buffett_warren-FINAL-fztw/01obit_buffett_warren-FINAL-fztw-mediumSquareAt3X.jpg",
-     "uid": "0a81bf0ee6f0"
-    },
-    {
-     "title": "Warren Buffet dies at 96",
-     "summary": "Death of former Berkshire Hathaway chief and legendary investor marks end of an era for the conglomerate",
-     "link": "https://www.ft.com/content/f46c6435-365c-41e3-866e-84f205931184?syn-25a6b1a6=1",
-     "source": "Financial Times",
-     "weight": 3,
-     "published": "2026-12-02T05:00:00+00:00",
-     "image": "",
-     "uid": "2da0b1c9245a"
-    },
-    {
-     "title": "Investing legend and billionaire philantropist Warren Buffett dies at age 96",
-     "summary": "Known as the \"Oracle of Omaha,\" Buffett spent more than six decades building Berkshire Hathaway into a sprawling conglomerate worth about $1 trillion. Forbes estimated his personal fortune at $157.5 billion as of Tuesday.",
-     "link": "https://www.euronews.com/2026/12/02/investing-legend-and-billionaire-philantropist-warren-buffett-dies-at-age-96",
-     "source": "Euronews",
-     "weight": 2,
-     "published": "2026-12-02T04:06:01+00:00",
-     "image": "",
-     "uid": "13466b61a35f"
-    },
-    {
-     "title": "From Omaha to ukuleles: What set billionaire Buffett apart from the super-rich",
-     "summary": "Buffett's plainspoken approach to life and business set him apart from his peers - both in the world of finance and among the super-rich.",
-     "link": "https://www.bbc.co.uk/news/articles/c5y4jxy0lj0jo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "weight": 3,
-     "published": "2026-12-02T05:55:50+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d2d8/live/c6c3f480-ee19-11f1-83d7-ad6ae28802fd.jpg",
-     "uid": "61c6395f9e08"
-    }
-   ],
-   "topic": "Morte di Warren Buffett a 96 anni",
-   "reason": "È morto l'investitore più famoso al mondo. Ne parlano tutte le principali testate e la notizia avrà effetti su Berkshire Hathaway e sui mercati.",
-   "message_id": 288,
-   "chat": "1286321102",
-   "created": "2026-12-02T06:31:54.949353+00:00"
-  },
   "12314670d7": {
    "main": {
     "title": "L'Antitrust autorizza con condizioni Intesa all'acquisizione di Mps",
