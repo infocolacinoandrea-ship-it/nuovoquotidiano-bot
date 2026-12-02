@@ -223,35 +223,5 @@
   "135194270"
  ],
  "awaiting_fix": {},
- "proposals": {
-  "21021849dd": {
-   "main": {
-    "title": "'Like the Berlin Wall': Estonia closes its border with Russia amid sabotage fears",
-    "summary": "Estonia's border with Russia was closed Tuesday following acts of sabotage targeting the defence sector that the country's domestic intelligence service blamed on Russia, part of a wider campaign by Moscow across Europe.",
-    "link": "https://www.france24.com/en/video/20261201-like-the-berlin-wall-estonia-closes-its-border-with-russia-amid-sabotage-fears",
-    "source": "France 24",
-    "weight": 2,
-    "published": "2026-12-01T16:55:34+00:00",
-    "image": "https://s.france24.com/media/display/16cddfb0-eda5-11f1-a3ee-7f8fe5b7a3f8/w:1024/p:16x9/miniestonia.jpg",
-    "uid": "14fa76231210"
-   },
-   "related": [
-    {
-     "title": "Europe Tonight: NATO warns Moscow ‘you cannot defeat our militaries’ as Estonia seals border",
-     "summary": "NATO warns Moscow \"you cannot defeat our militaries\" ahead of Brussels talks, as Estonia shuts its Russian border, Cyprus is cleared for Schengen, Spain prepares for a new PM, Christine Lagarde eyes Davos, and global leaders mark World Aids Day.",
-     "link": "https://www.euronews.com/2026/12/01/europe-tonight-nato-warns-moscow-you-cannot-defeat-our-militaries-as-estonia-seals-border",
-     "source": "Euronews",
-     "weight": 2,
-     "published": "2026-12-01T17:01:03+00:00",
-     "image": "",
-     "uid": "ccde8f5da223"
-    }
-   ],
-   "topic": "Estonia chiude il confine con la Russia dopo sabotaggi",
-   "reason": "Un Paese UE e NATO chiude il confine con la Russia dopo sabotaggi al settore della difesa attribuiti a Mosca: è un'escalation diretta sul fianco orientale che riguarda la sicurezza europea.",
-   "message_id": 287,
-   "chat": "1286321102",
-   "created": "2026-12-01T20:02:19.129239+00:00"
-  }
- }
+ "proposals": {}
 }
