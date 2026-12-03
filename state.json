@@ -212,7 +212,9 @@
    "18:00",
    "21:00"
   ],
-  "2026-12-03": []
+  "2026-12-03": [
+   "07:30"
+  ]
  },
  "last_refresh": "",
  "paused": false,
@@ -223,5 +225,65 @@
   "135194270"
  ],
  "awaiting_fix": {},
- "proposals": {}
+ "proposals": {
+  "073111be8f": {
+   "main": {
+    "title": "Rubio warns Ukraine war risks spreading into other countries",
+    "summary": "The US secretary of state was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory.",
+    "link": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "weight": 3,
+    "published": "2026-12-02T23:41:16+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/79a5/live/689335c0-ee6d-11f1-b90e-97940d1d4fba.jpg",
+    "uid": "fdb657f394d4"
+   },
+   "related": [
+    {
+     "title": "As Rubio warns Ukraine war could spread, how could NATO be drawn in?",
+     "summary": "Poland urges missile interceptions over Ukraine, as Italy warns against escalation beyond NATO's southern flank.",
+     "link": "https://www.aljazeera.com/news/2026/12/3/as-rubio-warns-ukraine-war-could-spread-how-could-nato-be-drawn-in?traffic_source=rss",
+     "source": "Al Jazeera",
+     "weight": 2,
+     "published": "2026-12-03T00:55:43+00:00",
+     "image": "",
+     "uid": "dfdd74777b0d"
+    },
+    {
+     "title": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
+     "summary": "Ukraine's President Volodymyr Zelensky describes drone strikes as \"absolutely deliberate, brazen and vile Russian terror\".",
+     "link": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "weight": 3,
+     "published": "2026-12-03T00:15:42+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f34/live/e7fb0d90-ee6a-11f1-99b6-a35a62fa4264.jpg",
+     "uid": "96325691b3d6"
+    },
+    {
+     "title": "Russia’s daytime strikes threaten to become a grim new normal in Kyiv",
+     "summary": "Also in this newsletter: Estonia criticises Brussels’ proposed social media ban for children",
+     "link": "https://www.ft.com/content/da9dfe61-705c-400f-8105-eea82e8f4a9c?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "weight": 3,
+     "published": "2026-12-03T06:00:05+00:00",
+     "image": "",
+     "uid": "9e8989309437"
+    },
+    {
+     "title": "Moment missile hits central Kyiv",
+     "summary": "Dashcam footage captures a missile striking central Kyiv during a Russian attack.",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/3/moment-missile-hits-central-kyiv?traffic_source=rss",
+     "source": "Al Jazeera",
+     "weight": 2,
+     "published": "2026-12-03T02:24:57+00:00",
+     "image": "",
+     "uid": "a298bf4c66b6"
+    }
+   ],
+   "topic": "Rubio al vertice NATO: la guerra in Ucraina rischia di allargarsi. Raid russi, 25 morti e colpita l'ambasciata tedesca a Kiev",
+   "reason": "",
+   "message_id": 292,
+   "chat": "1286321102",
+   "created": "2026-12-03T06:31:12.289608+00:00"
+  }
+ }
 }
