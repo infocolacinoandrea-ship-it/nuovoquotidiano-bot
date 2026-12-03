@@ -224,65 +224,6 @@
  ],
  "awaiting_fix": {},
  "proposals": {
-  "1801474edd": {
-   "main": {
-    "title": "Warren Buffett, Billionaire Investor of Berkshire Hathaway, Dies at 96",
-    "summary": "One of the richest men in the world, Mr. Buffett was admired by Main Street and Wall Street alike for his financial acumen and practical investment philosophies.",
-    "link": "https://www.nytimes.com/2026/12/01/business/warren-buffett-dead.html",
-    "source": "New York Times",
-    "weight": 3,
-    "published": "2026-12-02T15:28:26+00:00",
-    "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01obit_buffett_warren-FINAL-fztw/01obit_buffett_warren-FINAL-fztw-mediumSquareAt3X.jpg",
-    "uid": "0a81bf0ee6f0"
-   },
-   "related": [
-    {
-     "title": "Warren Buffet:The billionaire investor has died at the age of 96",
-     "summary": "Nicknamed the \"Oracle of Omaha,\" Buffett was one of the planet's richest people, worth more than $100bn when he retired earlier this year from his role as chairman of Berkshire Hathaway, according to the US magazine Forbes.",
-     "link": "https://www.france24.com/en/video/20261202-warren-buffet-the-billionaire-investor-has-died-at-the-age-of-96",
-     "source": "France 24",
-     "weight": 2,
-     "published": "2026-12-02T16:10:59+00:00",
-     "image": "https://s.france24.com/media/display/2fb8b464-ee6d-11f1-8c4e-1991d4929b54/w:1024/p:16x9/Warren-Buffet.jpg",
-     "uid": "921be97bfa43"
-    },
-    {
-     "title": "Inside billionaire Buffett's frugal lifestyle - from McDonald's breakfasts to modest cars",
-     "summary": "Buffett's plainspoken approach to life and business set him apart from his peers - both in the world of finance and among the super-rich.",
-     "link": "https://www.bbc.co.uk/news/articles/c5y4jxy0lj0jo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "weight": 3,
-     "published": "2026-12-02T15:15:51+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d2d8/live/c6c3f480-ee19-11f1-83d7-ad6ae28802fd.jpg",
-     "uid": "61c6395f9e08"
-    },
-    {
-     "title": "Buffett had Strong Guardrails, Ability to 'Sit Through Market Noise,' Says Abby Joseph Cohen",
-     "summary": "Warren Buffett influenced titans of industry, heads of state and thousands of adoring fans during his long career as one of the world’s most successful investors. Tributes to the stock-picking legend, who died on Tuesday at the age of 96, poured in from all corners of the business and political worlds. Abby Joseph Cohen, Professor at Columbia Business School, recounts Buffett's life and legacy. (Source: Bloomberg)",
-     "link": "https://www.bloomberg.com/news/videos/2026-12-02/buffett-had-guardrails-patience-says-abby-joseph-cohen-video",
-     "source": "Bloomberg",
-     "weight": 3,
-     "published": "2026-12-02T16:26:00+00:00",
-     "image": "",
-     "uid": "4c7afb06d599"
-    },
-    {
-     "title": "Warren Buffett’s unrepeatable success",
-     "summary": "The Omaha investor shared his ideas openly, but only he had the skills to grasp a historic opportunity",
-     "link": "https://www.ft.com/content/ddffc468-18e6-4aa9-823c-3d0db64bb97a?syn-25a6b1a6=1",
-     "source": "Financial Times",
-     "weight": 3,
-     "published": "2026-12-02T14:38:04+00:00",
-     "image": "",
-     "uid": "76768294c9ee"
-    }
-   ],
-   "topic": "Morte di Warren Buffett a 96 anni",
-   "reason": "La morte dell'investitore più famoso al mondo è ripresa da tutte le principali testate. Non l'abbiamo ancora trattata e si presta a un carosello chiaro su vita, metodo ed eredità per i mercati.",
-   "message_id": 290,
-   "chat": "1286321102",
-   "created": "2026-12-02T17:01:47.744378+00:00"
-  },
   "210028cc83": {
    "main": {
     "title": "Rubio alla Nato: 'La Polonia può intercettare i missili russi sull'Ucraina'",
