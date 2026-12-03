@@ -228,65 +228,6 @@
  ],
  "awaiting_fix": {},
  "proposals": {
-  "12304135be": {
-   "main": {
-    "title": "Tech firms and US warn of urgent encryption threat",
-    "summary": "National Security Agency says discoveries by AI companies show ‘significant’ risk to cryptographic systems",
-    "link": "https://www.ft.com/content/d88ba7c1-c028-4be9-81ce-d76c88d70ffc?syn-25a6b1a6=1",
-    "source": "Financial Times",
-    "weight": 3,
-    "published": "2026-12-03T10:16:12+00:00",
-    "image": "",
-    "uid": "c6fff7b5e6b3"
-   },
-   "related": [
-    {
-     "title": "Big Tech backs US call for post-quantum cryptography ‘as soon as possible’ amid AI-driven cyber threat",
-     "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle are backing a US government-led effort to accelerate the transition to post-quantum cryptography, amid concerns that increasingly capable AI models could undermine existing encryption systems.",
-     "link": "https://www.euronews.com/2026/12/03/big-tech-backs-us-call-for-post-quantum-cryptography-as-soon-as-possible-amid-ai-driven-cy",
-     "source": "Euronews",
-     "weight": 2,
-     "published": "2026-12-03T08:44:34+00:00",
-     "image": "",
-     "uid": "4b340d7f0bcd"
-    },
-    {
-     "title": "Tech companies issue urgent call for advanced security over AI threat",
-     "summary": "OpenAI, Anthropic, Microsoft and Google are among a group of tech giants calling for organisations to strengthen encryption standards.",
-     "link": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "weight": 3,
-     "published": "2026-12-03T10:52:23+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fa0e/live/f731d640-eef6-11f1-a5b4-fff2d6983830.jpg",
-     "uid": "67ba908493e0"
-    },
-    {
-     "title": "Tonfo del Bitcoin (-10%) sui timori per la crittografia",
-     "summary": "Ai minimi da oltre due anni. Sell-off sulle cripto dopo l'allarme dell'Nsa sull'AI",
-     "link": "https://www.ansa.it/sito/notizie/economia/2026/12/03/tonfo-del-bitcoin-10-sui-timori-per-la-crittografia_2ecd4d70-9843-44b6-86a9-38c6e7608502.html",
-     "source": "ANSA",
-     "weight": 2,
-     "published": "2026-12-03T10:56:37+00:00",
-     "image": "",
-     "uid": "b64223efe980"
-    },
-    {
-     "title": "Bitcoin plunges 11% as quantum security worries grow",
-     "summary": "Cryptocurrencies are built on cryptography. The industry has been concerned about advancements in AI or quantum computing that could undermine that.",
-     "link": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html",
-     "source": "CNBC",
-     "weight": 2,
-     "published": "2026-12-03T11:00:20+00:00",
-     "image": "",
-     "uid": "4e6aa87cac4a"
-    }
-   ],
-   "topic": "NSA e Big Tech: allarme AI sulla crittografia, Bitcoin crolla",
-   "reason": "Ne parlano molte testate autorevoli. L'allarme della NSA e l'appello delle Big Tech toccano la sicurezza di banche, email e messaggi, e hanno già fatto crollare il Bitcoin di circa il 10-11%.",
-   "message_id": 293,
-   "chat": "1286321102",
-   "created": "2026-12-03T11:30:41.762515+00:00"
-  },
   "180111af3f": {
    "main": {
     "title": "4 killed as Kyiv mall takes direct Russian hit in third straight day of strikes",
