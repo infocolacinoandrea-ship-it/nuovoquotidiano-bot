@@ -215,7 +215,8 @@
   "2026-12-03": [
    "07:30",
    "12:30",
-   "18:00"
+   "18:00",
+   "21:00"
   ]
  },
  "last_refresh": "",
@@ -286,6 +287,65 @@
    "message_id": 294,
    "chat": "1286321102",
    "created": "2026-12-03T17:01:12.193473+00:00"
+  },
+  "2101590857": {
+   "main": {
+    "title": "Bitcoin Plunges on Fears of A.I. Attacks on Foundations of Encryption",
+    "summary": "The cryptocurrency fell at one point on Thursday to its lowest level in more than two years after federal agencies warned that A.I. could threaten the systems that digital assets rely on.",
+    "link": "https://www.nytimes.com/2026/12/03/business/bitcoin-price-crypto-stocks-crash.html",
+    "source": "New York Times",
+    "weight": 3,
+    "published": "2026-12-03T19:23:05+00:00",
+    "image": "https://static01.nyt.com/images/2026/12/03/multimedia/2026-nov-biz-promos-bitcoin/2026-nov-biz-promos-bitcoin-mediumSquareAt3X.png",
+    "uid": "5b9381f6845f"
+   },
+   "related": [
+    {
+     "title": "Bitcoin drops 13% as quantum security worries grow",
+     "summary": "Cryptocurrencies are built on cryptography. The industry has been concerned about advancements in AI or quantum computing that could undermine that.",
+     "link": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html",
+     "source": "CNBC",
+     "weight": 2,
+     "published": "2026-12-03T19:20:48+00:00",
+     "image": "",
+     "uid": "4e6aa87cac4a"
+    },
+    {
+     "title": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
+     "summary": "Gold rallied Thursday as bitcoin slid with investors weighing fresh warnings regarding security risks surrounding encryption systems.",
+     "link": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html",
+     "source": "CNBC",
+     "weight": 2,
+     "published": "2026-12-03T18:15:25+00:00",
+     "image": "",
+     "uid": "a614f5746f2e"
+    },
+    {
+     "title": "Banks brace for multibillion-dollar bill to accelerate cyber security overhaul",
+     "summary": "Regulators have urged lenders to move faster on encryption technology before it is undermined by rapid advances in AI",
+     "link": "https://www.ft.com/content/be0d5e23-34eb-475b-aa24-fe9092d4145b?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "weight": 3,
+     "published": "2026-12-03T18:08:36+00:00",
+     "image": "",
+     "uid": "8ce529bf0447"
+    },
+    {
+     "title": "Michael Saylor’s Strategy plummets as security scare sends bitcoin far below company's purchase levels",
+     "summary": "The latest bitcoin rout has investors on high alert that Strategy's financing cycle could soon enter a danger zone.",
+     "link": "https://www.cnbc.com/2026/12/03/strategy-bitcoin-quantum-security.html",
+     "source": "CNBC",
+     "weight": 2,
+     "published": "2026-12-03T19:22:42+00:00",
+     "image": "",
+     "uid": "08ae5f4ac936"
+    }
+   ],
+   "topic": "Bitcoin crolla per timori AI sulla crittografia, oro su",
+   "reason": "Ne parlano più testate. Bitcoin è ai minimi da oltre due anni dopo l'allarme delle agenzie federali USA sull'AI che minaccia la crittografia, l'oro sale e le banche si preparano a spese miliardarie: conseguenze concrete per risparmiatori e sistema finanziario.",
+   "message_id": 295,
+   "chat": "1286321102",
+   "created": "2026-12-03T20:01:59.795509+00:00"
   }
  }
 }
