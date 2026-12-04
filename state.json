@@ -213,7 +213,8 @@
    "21:00"
   ],
   "2026-12-04": [
-   "07:30"
+   "07:30",
+   "12:30"
   ]
  },
  "last_refresh": "",
@@ -284,6 +285,65 @@
    "message_id": 296,
    "chat": "1286321102",
    "created": "2026-12-04T06:32:17.259291+00:00"
+  },
+  "1232127824": {
+   "main": {
+    "title": "Le autorità russe: 'Incidente al centro nucleare di Sarov, 5 morti nello staff. Nessun rischio per la popolazione'",
+    "summary": "Durante un intervento di manutenzione, il sito di produzione non nucleare. Il Cremlino: 'Situazione sotto controllo'",
+    "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/04/le-autorita-russe-incidente-al-centro-nucleare-di-sarov-5-morti-nello-staff.-nessun_82847e36-d60e-4565-af03-2e7f164ea46c.html",
+    "source": "ANSA",
+    "weight": 2,
+    "published": "2026-12-04T11:24:03+00:00",
+    "image": "",
+    "uid": "4ccfe60e6e5e"
+   },
+   "related": [
+    {
+     "title": "Five die in ‘serious incident’ at Russia’s secretive nuclear weapons centre",
+     "summary": "Fire breaks out at Soviet-era atomic research facility, though Russian authorities say no fissile materials were affected",
+     "link": "https://www.ft.com/content/6629b2a3-b696-4435-a61c-5ac3d256dca1?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "weight": 3,
+     "published": "2026-12-04T11:13:30+00:00",
+     "image": "",
+     "uid": "d9d1241bbf97"
+    },
+    {
+     "title": "Five dead in serious incident at Russian nuclear centre, officials say",
+     "summary": "A key research facility in the closed town of Sarov has reported an emergency, but local officials say there is no cause for concern.",
+     "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "weight": 3,
+     "published": "2026-12-04T09:21:24+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c33a/live/3f4229a0-efd1-11f1-a094-5fdc692f3e33.jpg",
+     "uid": "ba199b538068"
+    },
+    {
+     "title": "Fire kills five at Russia's main nuclear weapons research centre",
+     "summary": "The site in Sarov develops warheads for Moscow's strategic missiles, but officials there insist the blaze poses no wider danger.",
+     "link": "https://www.euronews.com/2026/12/04/five-dead-in-russian-nuclear-centre-incident-with-casualties-among-staff",
+     "source": "Euronews",
+     "weight": 2,
+     "published": "2026-12-04T09:16:00+00:00",
+     "image": "",
+     "uid": "1c035023301d"
+    },
+    {
+     "title": "Fire at Russian nuclear research center kills 5 employees",
+     "summary": "Details are scarce, but the incident reportedly occurred during routine work. The Russian nuclear research center in Sarov said there was no danger to the environment or public.",
+     "link": "https://www.dw.com/en/fire-at-russian-nuclear-research-center-kills-5-employees/a-80138476?maca=en-rss-en-all-1573-rdf",
+     "source": "Deutsche Welle",
+     "weight": 2,
+     "published": "2026-12-04T10:48:00+00:00",
+     "image": "",
+     "uid": "a934b9c2ee83"
+    }
+   ],
+   "topic": "Incidente al centro nucleare russo di Sarov, 5 morti",
+   "reason": "Incidente mortale nel principale centro russo di ricerca sulle armi nucleari, ripreso da tutte le maggiori testate, con forte rilievo geopolitico e dettagli ancora scarsi da spiegare con cautela.",
+   "message_id": 297,
+   "chat": "1286321102",
+   "created": "2026-12-04T11:32:12.511274+00:00"
   }
  }
 }
