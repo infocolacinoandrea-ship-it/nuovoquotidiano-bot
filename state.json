@@ -212,7 +212,9 @@
    "18:00",
    "21:00"
   ],
-  "2026-12-04": []
+  "2026-12-04": [
+   "07:30"
+  ]
  },
  "last_refresh": "",
  "paused": false,
@@ -223,5 +225,65 @@
   "135194270"
  ],
  "awaiting_fix": {},
- "proposals": {}
+ "proposals": {
+  "0732165c9e": {
+   "main": {
+    "title": "Exiled opposition leader Edmundo González returns to Venezuela",
+    "summary": "He is seen by many as the rightful winner of disputed 2024 elections, which were claimed by Nicolás Maduro.",
+    "link": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "weight": 3,
+    "published": "2026-12-04T04:22:31+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3b65/live/158f41d0-ef9d-11f1-9475-63e4841fc6c1.jpg",
+    "uid": "c6a4c315e99e"
+   },
+   "related": [
+    {
+     "title": "Winner of Venezuela’s 2024 Presidential Vote, Edmundo González, Returns Home",
+     "summary": "His return follows that of his ally, María Corina Machado, the country’s most popular opposition leader.",
+     "link": "https://www.nytimes.com/2026/12/03/world/americas/edmundo-gonzalez-venezuela-return.html",
+     "source": "New York Times",
+     "weight": 3,
+     "published": "2026-12-04T02:36:54+00:00",
+     "image": "https://static01.nyt.com/images/2026/01/02/multimedia/03int-venezuela-gonzalez-1/02int-veenzuela-1-gmjv-mediumSquareAt3X.jpg",
+     "uid": "8a7f8ac5a009"
+    },
+    {
+     "title": "Edmundo González è atterrato a Caracas, 'Resta ancora molto da fare'",
+     "summary": "Abbraccio con Machado in aeroporto, la fase 'esige particolare prudenza'",
+     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/04/edmundo-gonzalez-e-atterrato-a-caracas-resta-ancora-molto-da-fare_1de94019-7f75-429d-b33b-dcee1fdcc2ab.html",
+     "source": "ANSA",
+     "weight": 2,
+     "published": "2026-12-04T03:58:56+00:00",
+     "image": "",
+     "uid": "5b384062591d"
+    },
+    {
+     "title": "Venezuela opposition figure González Urrutia returns home from exile",
+     "summary": "Former Venezuelan presidential candidate Edmundo González Urrutia returned home on Thursday after two years in exile, receiving a hero's welcome from supporters who see him as the rightful winner of the 2024 election. His return comes as the country navigates a political transition following the US overthrow of Nicolás Maduro in January.",
+     "link": "https://www.france24.com/en/americas/20261204-venezuela-opposition-figure-gonz%C3%A1lez-returns-home-after-two-years-in-exile",
+     "source": "France 24",
+     "weight": 2,
+     "published": "2026-12-04T03:49:54+00:00",
+     "image": "https://s.france24.com/media/display/9b2d3246-ed7a-11f0-90b0-005056a97e36/w:1024/p:16x9/AP25029696674356.jpg",
+     "uid": "2643a66f8788"
+    },
+    {
+     "title": "Venezuela’s Rodriguez asks for unity as Edmundo returns from exile",
+     "summary": "Venezuelan opposition leader Edmundo Gonzalez received a hero’s welcome after two years in exile.",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/venezuelas-rodriguez-asks-for-unity-as-edmundo-returns-from-exile?traffic_source=rss",
+     "source": "Al Jazeera",
+     "weight": 2,
+     "published": "2026-12-04T05:12:21+00:00",
+     "image": "",
+     "uid": "392723229a73"
+    }
+   ],
+   "topic": "Venezuela, Edmundo González torna dall'esilio",
+   "reason": "Ne parlano tutte le principali testate. Il leader dell'opposizione, considerato da molti il vero vincitore del voto 2024, torna in un Venezuela senza Maduro e ancora senza una data per le elezioni: è una svolta geopolitica che riguarda da vicino anche la grande comunità italo-venezuelana.",
+   "message_id": 296,
+   "chat": "1286321102",
+   "created": "2026-12-04T06:32:17.259291+00:00"
+  }
+ }
 }
