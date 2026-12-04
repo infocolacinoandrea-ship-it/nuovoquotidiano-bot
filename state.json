@@ -224,65 +224,6 @@
  ],
  "awaiting_fix": {},
  "proposals": {
-  "180111af3f": {
-   "main": {
-    "title": "4 killed as Kyiv mall takes direct Russian hit in third straight day of strikes",
-    "summary": "A third straight day of daytime Russian aerial attacks on Ukraine killed four people in a direct hit on a Kyiv shopping mall on Thursday, authorities said, after strikes the previous day killed 24 civilians. Russia has stepped up its drone and missile attacks on Ukraine almost five years after invading its neighbor, aiming to torment civilians and wear down the country’s resistance even as Moscow says it remains engaged in US-led talks on how to end the fighting. Those talks have delivered no br",
-    "link": "https://www.france24.com/en/video/20261203-4-killed-as-kyiv-mall-takes-direct-russian-hit-in-third-straight-day-of-strikes",
-    "source": "France 24",
-    "weight": 2,
-    "published": "2026-12-03T16:17:33+00:00",
-    "image": "https://s.france24.com/media/display/7cc58210-ef2a-11f1-9be7-3d6b480227b1/w:1024/p:16x9/EN-20261203-150159-150354-CS-01.jpg",
-    "uid": "7fc65e1f561e"
-   },
-   "related": [
-    {
-     "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
-     "summary": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
-     "link": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "weight": 3,
-     "published": "2026-12-03T16:49:43+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/635a/live/60a3e8c0-eefc-11f1-a5b4-fff2d6983830.jpg",
-     "uid": "1f6cf7f92016"
-    },
-    {
-     "title": "Russian Strikes, Including on Opera House, Kill Civilians in Kyiv",
-     "summary": "Firefighters were almost done at the opera house in Kyiv when a building nearby was gutted. A day of relentless attacks on the Ukrainian capital was not over.",
-     "link": "https://www.nytimes.com/2026/12/02/world/europe/kyiv-russian-strikes-civilians.html",
-     "source": "New York Times",
-     "weight": 3,
-     "published": "2026-12-03T14:43:54+00:00",
-     "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02int-ukraine-attack-new-zlgv/02int-ukraine-attack-new-zlgv-mediumSquareAt3X.jpg",
-     "uid": "e300d518a9a2"
-    },
-    {
-     "title": "Ukraine: CCTV captures moment Russian strike hits Kyiv shopping mall",
-     "summary": "At least four people were killed and seven injured in a Russian strike on a shopping mall in Kyiv. CCTV footage captures the explosion shattering windows and damaging a shop.",
-     "link": "https://www.euronews.com/video/2026/12/03/ukraine-cctv-captures-moment-russian-strike-hits-kyiv-shopping-mall",
-     "source": "Euronews",
-     "weight": 2,
-     "published": "2026-12-03T15:03:50+00:00",
-     "image": "",
-     "uid": "4123224c2ef0"
-    },
-    {
-     "title": "German defence minister warns Putin after drone strike near Kyiv embassy",
-     "summary": "German Defence Minister Boris Pistorius addressed Russian President Vladimir Putin directly in Russian following the drone strike near the German embassy in Kyiv.",
-     "link": "https://www.euronews.com/2026/12/03/german-defence-minister-warns-putin-after-drone-strike-near-kyiv-embassy",
-     "source": "Euronews",
-     "weight": 2,
-     "published": "2026-12-03T14:39:06+00:00",
-     "image": "",
-     "uid": "a397e6f6b259"
-    }
-   ],
-   "topic": "Russia, terzo giorno di attacchi diurni su Kiev: colpito centro commerciale",
-   "reason": "",
-   "message_id": 294,
-   "chat": "1286321102",
-   "created": "2026-12-03T17:01:12.193473+00:00"
-  },
   "2101590857": {
    "main": {
     "title": "Bitcoin Plunges on Fears of A.I. Attacks on Foundations of Encryption",
