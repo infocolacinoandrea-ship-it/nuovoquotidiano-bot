@@ -215,7 +215,8 @@
   "2026-12-04": [
    "07:30",
    "12:30",
-   "18:00"
+   "18:00",
+   "21:00"
   ]
  },
  "last_refresh": "",
@@ -286,6 +287,65 @@
    "message_id": 298,
    "chat": "1286321102",
    "created": "2026-12-04T17:02:29.445458+00:00"
+  },
+  "2102016ed0": {
+   "main": {
+    "title": "Five killed in explosion at Russian nuclear centre, officials say",
+    "summary": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility.",
+    "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "weight": 3,
+    "published": "2026-12-04T18:19:52+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7e8a/live/ca0dab10-eff7-11f1-99b6-a35a62fa4264.jpg",
+    "uid": "ba199b538068"
+   },
+   "related": [
+    {
+     "title": "Esplosione nel cuore del nucleare di Putin, cinque morti",
+     "summary": "La Russia rassicura: 'Non coinvolte armi atomiche, nessun pericolo'",
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/04/incidente-al-centro-nucleare-di-sarov-almeno-5-morti-nello-staff.-lue-monitoriamo_82847e36-d60e-4565-af03-2e7f164ea46c.html",
+     "source": "ANSA",
+     "weight": 2,
+     "published": "2026-12-04T19:23:12+00:00",
+     "image": "",
+     "uid": "83478648f6bc"
+    },
+    {
+     "title": "Blast at a Top Russian Nuclear Weapons Center Kills 5, Officials Say",
+     "summary": "The authorities said that the situation was under control.",
+     "link": "https://www.nytimes.com/2026/12/04/world/europe/russia-sarov-nuclear.html",
+     "source": "New York Times",
+     "weight": 3,
+     "published": "2026-12-04T18:14:41+00:00",
+     "image": "",
+     "uid": "8195d70d5d02"
+    },
+    {
+     "title": "Kremlin says everything is ‘under control’ after 5 die at major Russian nuclear facility",
+     "summary": "Authorities said the incident took place at a non-nuclear production site within the atomic research center.",
+     "link": "https://www.politico.eu/article/emergency-at-russian-biggest-nuclear-facility-kills-5/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+     "source": "Politico Europe",
+     "weight": 2,
+     "published": "2026-12-04T18:13:57+00:00",
+     "image": "",
+     "uid": "aaf0dddc7f8f"
+    },
+    {
+     "title": "What is Sarov, and why is it central to Russia’s nuclear weapons programme?",
+     "summary": "Sarov, a closed Russian city, remains shrouded in secrecy following a deadly blast at its nuclear research facility.",
+     "link": "https://www.aljazeera.com/news/2026/12/4/what-is-sarov-and-why-is-it-central-to-russias-nuclear-weapons-programme?traffic_source=rss",
+     "source": "Al Jazeera",
+     "weight": 2,
+     "published": "2026-12-04T18:47:22+00:00",
+     "image": "",
+     "uid": "e24485e9fe9f"
+    }
+   ],
+   "topic": "Esplosione al centro nucleare russo di Sarov, 5 morti",
+   "reason": "Cinque morti nel centro di ricerca sulle armi nucleari russe di Sarov, in un momento di forte tensione tra Russia e NATO. La notizia è ripresa da BBC, NYT, ANSA, Politico e Al Jazeera, e Mosca assicura che non c'è alcun pericolo.",
+   "message_id": 299,
+   "chat": "1286321102",
+   "created": "2026-12-04T20:02:02.027019+00:00"
   }
  }
 }
