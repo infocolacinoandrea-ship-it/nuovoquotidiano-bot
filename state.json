@@ -227,65 +227,6 @@
  ],
  "awaiting_fix": {},
  "proposals": {
-  "073202b47c": {
-   "main": {
-    "title": "Nvidia finds ‘material weaknesses’ in controls over financial reporting",
-    "summary": "Chip giant says it is ‘unable to file’ quarterly report as board’s probe into chief executive Jensen Huang widens",
-    "link": "https://www.ft.com/content/5b6c122b-1b13-4d06-8f4e-b43705b68803?syn-25a6b1a6=1",
-    "source": "Financial Times",
-    "weight": 3,
-    "published": "2026-12-04T23:08:10+00:00",
-    "image": "",
-    "uid": "196f2bd062b5"
-   },
-   "related": [
-    {
-     "title": "Nvidia Delays SEC Report, Adding New Dimension to Huang Scandal",
-     "summary": "Nvidia Corp. delayed a long-awaited quarterly filing over concerns about “material weaknesses” in its internal controls, widening the crisis surrounding embattled Chief Executive Officer Jensen Huang.",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-to-delay-sec-report-in-wake-of-jensen-huang-scandal",
-     "source": "Bloomberg",
-     "weight": 3,
-     "published": "2026-12-04T21:54:49+00:00",
-     "image": "",
-     "uid": "9588e3032d8b"
-    },
-    {
-     "title": "Nvidia delays 10-Q report, investigates ex-sales chief for relationship with customer",
-     "summary": "Nvidia said in a filing that it won’t be able to submit its quarterly earnings statement on time with the SEC.",
-     "link": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
-     "source": "CNBC",
-     "weight": 2,
-     "published": "2026-12-05T00:09:30+00:00",
-     "image": "",
-     "uid": "f96aa24f5a7e"
-    },
-    {
-     "title": "Nvidia filing delay raises new questions for chip group",
-     "summary": "Improper ‘tone at the top’ casts doubt over quality of financial reporting",
-     "link": "https://www.ft.com/content/a29e107f-268c-42ce-a8bb-24c6dea1d0cf?syn-25a6b1a6=1",
-     "source": "Financial Times",
-     "weight": 3,
-     "published": "2026-12-05T02:50:21+00:00",
-     "image": "",
-     "uid": "34756709733f"
-    },
-    {
-     "title": "Nvidia stock tumbles as new AI concerns spook investors",
-     "summary": "Two-year Treasuries rally following weak US payrolls data",
-     "link": "https://www.ft.com/content/d4683754-27ca-4f4a-af3c-665924c0580f?syn-25a6b1a6=1",
-     "source": "Financial Times",
-     "weight": 3,
-     "published": "2026-12-04T21:51:25+00:00",
-     "image": "",
-     "uid": "331adcb39cf1"
-    }
-   ],
-   "topic": "Nvidia rinvia la trimestrale SEC per 'carenze rilevanti' nei controlli contabili",
-   "reason": "Sviluppo nuovo e serio: lo scandalo Huang passa dalla governance ai conti del colosso dei chip, con il titolo in calo e possibili ricadute su mercati e titoli AI globali.",
-   "message_id": 300,
-   "chat": "1286321102",
-   "created": "2026-12-05T06:32:02.577579+00:00"
-  },
   "123129eed3": {
    "main": {
     "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
