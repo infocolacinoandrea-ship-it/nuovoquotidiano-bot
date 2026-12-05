@@ -214,7 +214,8 @@
   ],
   "2026-12-05": [
    "07:30",
-   "12:30"
+   "12:30",
+   "18:00"
   ]
  },
  "last_refresh": "",
@@ -285,6 +286,55 @@
    "message_id": 301,
    "chat": "1286321102",
    "created": "2026-12-05T11:31:29.607246+00:00"
+  },
+  "180038a9bd": {
+   "main": {
+    "title": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
+    "summary": "Bitcoin appears to be facing an existential crisis from the threat of artificial intelligence cracking its encryption and it's not letting up over the weekend.",
+    "link": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html",
+    "source": "CNBC",
+    "weight": 2,
+    "published": "2026-12-05T15:23:35+00:00",
+    "image": "",
+    "uid": "b61a4d35d9dd"
+   },
+   "related": [
+    {
+     "title": "Bitcoin plunges below $42,000 on fears AI could crack its security",
+     "summary": "World’s largest crypto token is viewed as uniquely vulnerable because no single person or group holds decision-making power",
+     "link": "https://www.ft.com/content/3e510b20-6ac5-4051-878b-f6c85515e5ac?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "weight": 3,
+     "published": "2026-12-05T13:51:56+00:00",
+     "image": "",
+     "uid": "b1116d0f833c"
+    },
+    {
+     "title": "Bitcoin ancora in calo, scende sotto i 42.000 dollari",
+     "summary": "Per la prima volta in quasi tre anni",
+     "link": "https://www.ansa.it/sito/notizie/economia/2026/12/05/bitcoin-ancora-in-calo-scende-sotto-i-42.000-dollari_4a95ba2d-a1d4-4701-9e8f-6cfb3a8d5b73.html",
+     "source": "ANSA",
+     "weight": 2,
+     "published": "2026-12-05T14:07:44+00:00",
+     "image": "",
+     "uid": "fb129557fbfb"
+    },
+    {
+     "title": "Old Bitcoin Wallets Move $1.2 Billion, Rattling Crypto Market",
+     "summary": "Sudden movement in some of the oldest Bitcoin in existence is stirring fears over the cryptocurrency’s long-term security, rattling a market already walloped by newfound artificial intelligence threats.",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-05/old-bitcoin-wallets-move-1-2-billion-rattling-crypto-market",
+     "source": "Bloomberg",
+     "weight": 3,
+     "published": "2026-12-05T16:00:06+00:00",
+     "image": "",
+     "uid": "5f0511a53069"
+    }
+   ],
+   "topic": "Bitcoin sotto i 41.000 dollari, dimezzato in un mese per timori AI sulla crittografia",
+   "reason": "",
+   "message_id": 302,
+   "chat": "1286321102",
+   "created": "2026-12-05T17:00:38.979768+00:00"
   }
  }
 }
