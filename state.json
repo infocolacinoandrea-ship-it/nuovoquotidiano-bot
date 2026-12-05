@@ -228,65 +228,6 @@
  ],
  "awaiting_fix": {},
  "proposals": {
-  "123129eed3": {
-   "main": {
-    "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-    "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
-    "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "weight": 3,
-    "published": "2026-12-05T11:20:56+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a48e/live/d8a47b20-f03f-11f1-a03b-e1b9e12fea38.jpg",
-    "uid": "3f9d7fb8df02"
-   },
-   "related": [
-    {
-     "title": "Esercito Iran, 'l'F-16 Usa è stato abbattuto da fuoco amico, da un altro F-16'",
-     "summary": "Dopo che il Pentagono aveva parlato di probabile abbattimento da parte di Teheran",
-     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/05/esercito-iran-lf-16-usa-e-stato-abbattuto-da-fuoco-amico-da-un-altro-f-16_08543863-cae5-4c5c-a421-4a36167b16ca.html",
-     "source": "ANSA",
-     "weight": 2,
-     "published": "2026-12-05T07:41:28+00:00",
-     "image": "",
-     "uid": "f1508f120bdb"
-    },
-    {
-     "title": "Live: US fighter jet downed over the Strait of Hormuz",
-     "summary": "Iran's Mehr news agency on Saturday retracted its claim that Iran had downed a US fighter jet over the Strait of Hormuz. An official said an earlier operational error had misidentified the incident. US President Donald Trump confirmed that the pilot was rescued near Oman and remains in good condition. Follow our Liveblog for the latest updates.",
-     "link": "https://www.france24.com/en/live/20261205-live-us-fighter-jet-downed-over-the-strait-of-hormuz",
-     "source": "France 24",
-     "weight": 2,
-     "published": "2026-12-05T07:34:54+00:00",
-     "image": "https://s.france24.com/media/display/df3b4ee0-f07c-11f1-8618-3d6b480227b1/w:1024/p:16x9/AP23139803217652.jpg",
-     "uid": "92323995ab98"
-    },
-    {
-     "title": "Drone boat rescues pilot after F-16 goes down near Iran",
-     "summary": "US President Donald Trump said that the pilot of an F-16 was recovered and is in 'great shape' after the warplane was lost near Iran. The reason for the crash is still unclear.",
-     "link": "https://www.euronews.com/2026/12/05/drone-boat-rescues-pilot-after-f-16-goes-down-near-iran",
-     "source": "Euronews",
-     "weight": 2,
-     "published": "2026-12-05T06:35:29+00:00",
-     "image": "",
-     "uid": "ca70399010a1"
-    },
-    {
-     "title": "🔴 US fighter jet downed over the Strait of Hormuz, uncertainty around cause",
-     "summary": "",
-     "link": "http://france24.com/en/live/20261205-live-us-fighter-jet-downed-over-the-strait-of-hormuz",
-     "source": "France 24",
-     "weight": 2,
-     "published": "2026-12-05T07:38:10+00:00",
-     "image": "",
-     "uid": "938c9769db1a"
-    }
-   ],
-   "topic": "F-16 USA abbattuto a Hormuz, pilota salvo, cause incerte",
-   "reason": "Nuovo sviluppo concreto nella crisi USA-Iran, ripreso da più testate: un caccia americano è stato abbattuto a Hormuz e le versioni sulle cause sono in contrasto (Pentagono, Teheran, ritrattazione di Mehr).",
-   "message_id": 301,
-   "chat": "1286321102",
-   "created": "2026-12-05T11:31:29.607246+00:00"
-  },
   "180038a9bd": {
    "main": {
     "title": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
