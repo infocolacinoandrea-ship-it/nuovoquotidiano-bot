@@ -224,65 +224,6 @@
  ],
  "awaiting_fix": {},
  "proposals": {
-  "18022867c6": {
-   "main": {
-    "title": "Russia summons UK and French ambassadors over alleged Macron-Burnham transcript branded as fake",
-    "summary": "Russia's Foreign Ministry on Friday summoned the ambassadors of the U.K. and France over what Moscow claims is a transcript — branded as bogus by Western officials — of a compromising conversation between the countries' leaders about prolonging the war in Ukraine. The British and French governments dismissed the supposed transcript as fake, “absurd” and “transparent nonsense.”",
-    "link": "https://www.france24.com/en/video/20261204-russia-summons-uk-and-french-ambassadors-over-alleged-macron-burnham-transcript-branded-as-fake",
-    "source": "France 24",
-    "weight": 2,
-    "published": "2026-12-04T16:30:03+00:00",
-    "image": "https://s.france24.com/media/display/0b4a88ea-effe-11f1-9922-7347ce762d59/w:1024/p:16x9/EN-20261204-170455-170643-CS.jpg",
-    "uid": "096d0b644a6a"
-   },
-   "related": [
-    {
-     "title": "Russia says hard to imagine negotiating with Europe as 'transcript' dispute escalates",
-     "summary": "Russia said on Friday it was hard to imagine negotiating with Europe over a Ukraine peace deal in light of an alleged phone call between the French and British leaders about the need to keep the war going — a conversation that London and Paris denied had taken place. France 24's Benedicte Paviot reports from London.",
-     "link": "https://www.france24.com/en/video/20261204-russia-says-hard-to-imagine-negotiating-with-europe-as-transcript-dispute-escalates",
-     "source": "France 24",
-     "weight": 2,
-     "published": "2026-12-04T16:25:01+00:00",
-     "image": "https://s.france24.com/media/display/a57db5ee-effa-11f1-bf08-6f4f4903fd92/w:1024/p:16x9/EN-20261204-143355-144018-CS.jpg",
-     "uid": "1016e2655287"
-    },
-    {
-     "title": "Gb e Francia contro Mosca, 'telefonata falsa è rozza disinformazione'",
-     "summary": "Una nota congiunta: 'Nuova bassezza del Cremlino'",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/04/gb-e-francia-contro-mosca-telefonata-falsa-e-rozza-disinformazione_18285021-7e16-4782-a4f5-a764e6366edc.html",
-     "source": "ANSA",
-     "weight": 2,
-     "published": "2026-12-04T16:31:21+00:00",
-     "image": "",
-     "uid": "97018e40d9ad"
-    },
-    {
-     "title": "Kremlin Seizes on Implausible ‘Transcript’ to Block Europe From Ukraine Talks",
-     "summary": "A supposed conversation between the leaders of France and Britain is widely considered bogus. Moscow says it is proof of anti-Russia scheming.",
-     "link": "https://www.nytimes.com/2026/12/04/world/europe/russia-macron-burnham-disinformation.html",
-     "source": "New York Times",
-     "weight": 3,
-     "published": "2026-12-04T16:33:03+00:00",
-     "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04-int-UK-RUSSIA-DIPLO-1-cvfk/04-int-UK-RUSSIA-DIPLO-1-cvfk-mediumSquareAt3X-v2.jpg",
-     "uid": "8b1364b334e6"
-    },
-    {
-     "title": "Why is Russia digging in over 'fake' Burnham-Macron call transcript?",
-     "summary": "An extraordinary diplomatic row between Russia, France and the United Kingdom deepened Friday, as Moscow dug in on assertions that the transcript of a purported call between the French and British leaders -- ridiculed by both countries as forged \"nonsense\" -- was real. France 24's Philip Turle takes a closer look.",
-     "link": "https://www.france24.com/en/video/20261204-why-is-russia-digging-in-over-fake-burnham-macron-call-transcript",
-     "source": "France 24",
-     "weight": 2,
-     "published": "2026-12-04T15:10:59+00:00",
-     "image": "https://s.france24.com/media/display/7570e2cc-eff0-11f1-875f-bb901a9e300d/w:1024/p:16x9/EN-20261204-134542-135022-CS.jpg",
-     "uid": "06996787a3da"
-    }
-   ],
-   "topic": "Mosca convoca ambasciatori UK e Francia per la presunta telefonata falsa Macron-Burnham",
-   "reason": "Ne parlano più testate autorevoli. Lo scontro diplomatico sale: la Russia usa una trascrizione che Parigi e Londra definiscono falsa per tenere l'Europa fuori dai negoziati di pace sull'Ucraina.",
-   "message_id": 298,
-   "chat": "1286321102",
-   "created": "2026-12-04T17:02:29.445458+00:00"
-  },
   "2102016ed0": {
    "main": {
     "title": "Five killed in explosion at Russian nuclear centre, officials say",
