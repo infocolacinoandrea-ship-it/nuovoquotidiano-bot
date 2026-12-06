@@ -223,45 +223,5 @@
   "135194270"
  ],
  "awaiting_fix": {},
- "proposals": {
-  "2101548d4d": {
-   "main": {
-    "title": "Al Kaabi, 'il Qatar potrebbe estendere di 3 anni la forza maggiore sul Gnl'",
-    "summary": "Lo riferisce il ministro dell'energia, che parla di miliardi di dollari persi",
-    "link": "https://www.ansa.it/sito/notizie/economia/2026/12/05/al-kaabi-il-qatar-potrebbe-estendere-di-3-anni-la-forza-maggiore-sul-gnl_4e189fcc-9f8b-4e89-a392-6e3e109accb9.html",
-    "source": "ANSA",
-    "weight": 2,
-    "published": "2026-12-05T14:08:17+00:00",
-    "image": "",
-    "uid": "b8e2a3ce06f2"
-   },
-   "related": [
-    {
-     "title": ">>>ANSA/ Cala la domanda di gas in Asia e il prezzo scende in Europa",
-     "summary": "Il Qatar mette le mani avanti, forza maggiore sul Gnl per 3 anni",
-     "link": "https://www.ansa.it/sito/notizie/economia/2026/12/05/ansa-cala-la-domanda-di-gas-in-asia-e-il-prezzo-scende-in-europa_f9ffa0c5-61e5-4fc2-b3b8-e1d2bb82dfea.html",
-     "source": "ANSA",
-     "weight": 2,
-     "published": "2026-12-05T17:14:02+00:00",
-     "image": "",
-     "uid": "b05d83a7e9b3"
-    },
-    {
-     "title": "Qatar Energy minister wishes he could erase 2026 from his memory as 'billions and billions' lost",
-     "summary": "Qatar's energy minister has outlined the financial cost of the Hormuz crisis and confirmed delays to major LNG projects. He also warned against treating the current situation as the new normal and called for better relations with Iran.",
-     "link": "https://www.euronews.com/2026/12/05/qatar-energy-minister-wishes-he-could-erase-2026-from-his-memory-as-billions-and-billions-",
-     "source": "Euronews",
-     "weight": 2,
-     "published": "2026-12-05T12:20:54+00:00",
-     "image": "",
-     "uid": "74ab3f313e33"
-    }
-   ],
-   "topic": "Qatar, possibile forza maggiore sul GNL per 3 anni",
-   "reason": "Il ministro dell'energia del Qatar dice che la forza maggiore sul GNL potrebbe durare 3 anni: per l'Italia significa rischi su gas e bollette, anche se in Europa il prezzo del gas per ora scende.",
-   "message_id": 303,
-   "chat": "1286321102",
-   "created": "2026-12-05T20:01:55.283564+00:00"
-  }
- }
+ "proposals": {}
 }
