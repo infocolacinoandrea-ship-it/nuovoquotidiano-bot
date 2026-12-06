@@ -214,7 +214,8 @@
   ],
   "2026-12-06": [
    "07:30",
-   "12:30"
+   "12:30",
+   "18:00"
   ]
  },
  "last_refresh": "",
@@ -285,6 +286,45 @@
    "message_id": 305,
    "chat": "1286321102",
    "created": "2026-12-06T11:32:33.761923+00:00"
+  },
+  "1801195000": {
+   "main": {
+    "title": "U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market",
+    "summary": "Nasdaq and NYSE Arca start 23/5 trading Sunday at 9 p.m. ET, adding overnight exchange sessions as competition for liquidity grows.",
+    "link": "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html",
+    "source": "CNBC",
+    "weight": 2,
+    "published": "2026-12-06T14:19:33+00:00",
+    "image": "",
+    "uid": "e7fa9159d35b"
+   },
+   "related": [
+    {
+     "title": "Rivoluzione a Wall Street, da oggi i listini aperti tutta la notte",
+     "summary": "Preparativi di due anni. Contrattazioni 23 ore al giorno per 5 giorni",
+     "link": "https://www.ansa.it/sito/notizie/economia/2026/12/06/rivoluzione-a-wall-street-da-oggi-i-listini-aperti-tutta-la-notte_4094a76e-8e61-4151-a379-dabda113f289.html",
+     "source": "ANSA",
+     "weight": 2,
+     "published": "2026-12-06T14:18:37+00:00",
+     "image": "",
+     "uid": "b607d947fd08"
+    },
+    {
+     "title": "Wall Street Moves to 23-Hour Trading",
+     "summary": "Bloomberg News equities reporter Yiqin Shen joins hosts Christina Ruffini and Tim Stenovec on Bloomberg This Weekend to explain the planned expansion of US stock trading to 23 hours a day, five days a week, giving international and retail investors greater access to American markets. She also examines concerns about thin overnight liquidity, potentially sharper price swings and whether exchanges, regulators and companies are prepared for an almost continuous trading day. (Source: Bloomberg)",
+     "link": "https://www.bloomberg.com/news/videos/2026-12-06/wall-street-moves-to-23-hour-trading-video",
+     "source": "Bloomberg",
+     "weight": 3,
+     "published": "2026-12-06T15:49:15+00:00",
+     "image": "",
+     "uid": "529df91fe5a5"
+    }
+   ],
+   "topic": "Wall Street passa alle contrattazioni 23 ore su 24, 5 giorni su 7",
+   "reason": "Svolta storica per i mercati che parte stasera, ripresa da CNBC, ANSA e Bloomberg: cambia gli orari in cui anche gli investitori italiani ed europei possono comprare e vendere azioni USA.",
+   "message_id": 306,
+   "chat": "1286321102",
+   "created": "2026-12-06T17:01:19.863243+00:00"
   }
  }
 }
