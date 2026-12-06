@@ -212,7 +212,9 @@
    "18:00",
    "21:00"
   ],
-  "2026-12-06": []
+  "2026-12-06": [
+   "07:30"
+  ]
  },
  "last_refresh": "",
  "paused": false,
@@ -223,5 +225,35 @@
   "135194270"
  ],
  "awaiting_fix": {},
- "proposals": {}
+ "proposals": {
+  "07303695cd": {
+   "main": {
+    "title": "Israele, 'abbiamo ucciso il capo militare di Hamas a Gaza'",
+    "summary": "Operazione notturna Idf. Ufficio Netanyahu: 'Sabih è quinto capo conlpito dal 7 ottobre'",
+    "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/06/israele-abbiamo-ucciso-il-capo-militare-di-hamas-a-gaza_27e8c738-6ffb-40a2-b610-12e565886ee3.html",
+    "source": "ANSA",
+    "weight": 2,
+    "published": "2026-12-06T06:26:39+00:00",
+    "image": "",
+    "uid": "9af8e5a8102c"
+   },
+   "related": [
+    {
+     "title": "Middle East live: Israel says it killed Hamas military chief in Gaza strike",
+     "summary": "The Israeli army killed Nafez Sabih, the commander of Hamas's military wing, in an overnight strike in Gaza, Israel's Prime Minister Benjamin Netanyahu said Sunday. It comes as the US military is investigating whether ​friendly fire led to the downing of an F-16 fighter jet near the ​Strait ‌of Hormuz, multiple ⁠media outlets report. Follow our live coverage for the latest updates from the Middle East.",
+     "link": "https://www.france24.com/en/live/20261206-middle-east-live-israel-says-it-killed-hamas-military-chief-in-gaza-strike",
+     "source": "France 24",
+     "weight": 2,
+     "published": "2026-12-06T06:15:29+00:00",
+     "image": "https://s.france24.com/media/display/0583da90-f13b-11f1-b330-7347ce762d59/w:1024/p:16x9/2026-12-05T094538Z-433647022-RC2I1PAZSKWW-RTRMADP-3-ISRAEL-PALESTINIANS-GAZA.jpg",
+     "uid": "0d3f620f408e"
+    }
+   ],
+   "topic": "Israele uccide Nafez Sabih, capo militare di Hamas a Gaza",
+   "reason": "È appena successo, lo riportano più testate. Il comandante dell'ala militare di Hamas è stato ucciso in un raid notturno, con effetti diretti sul fronte di Gaza mentre Israele tratta per un nuovo governo.",
+   "message_id": 304,
+   "chat": "1286321102",
+   "created": "2026-12-06T06:30:36.476913+00:00"
+  }
+ }
 }
