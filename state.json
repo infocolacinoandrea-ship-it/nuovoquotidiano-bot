@@ -215,7 +215,8 @@
   "2026-12-06": [
    "07:30",
    "12:30",
-   "18:00"
+   "18:00",
+   "21:00"
   ]
  },
  "last_refresh": "",
@@ -266,6 +267,65 @@
    "message_id": 306,
    "chat": "1286321102",
    "created": "2026-12-06T17:01:19.863243+00:00"
+  },
+  "2102350624": {
+   "main": {
+    "title": "Israeli opposition leader Gadi Eisenkot says he has formed a minority government",
+    "summary": "Eisenkot told Israel's president on Sunday evening that he has enough votes to form a government, which he is set to present to parliament for approval.",
+    "link": "https://www.euronews.com/2026/12/06/israeli-opposition-leader-gadi-eisenkot-says-he-has-formed-a-minority-government",
+    "source": "Euronews",
+    "weight": 2,
+    "published": "2026-12-06T19:55:45+00:00",
+    "image": "",
+    "uid": "6b95881614a8"
+   },
+   "related": [
+    {
+     "title": "Eisenkot annuncia a Herzog il nuovo governo",
+     "summary": "'Ra'am voterà sì, la Lista Araba Unita si asterrà'",
+     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/06/israele-i-6-deputati-ribelli-di-bennett-aderiranno-a-yashar_10122c4d-4d7a-4d6a-87c0-85fa67a8b8e5.html",
+     "source": "ANSA",
+     "weight": 2,
+     "published": "2026-12-06T19:48:10+00:00",
+     "image": "",
+     "uid": "08fd28a1a554"
+    },
+    {
+     "title": "Israel coalition live: Eisenkot reaches agreement to form new government",
+     "summary": "Gadi Eisenkot, leader of the centrist Yashar party, will now seek parliament's approval to unseat Benjamin Netanyahu.",
+     "link": "https://www.aljazeera.com/news/liveblog/2026/12/6/israel-coalition-live-eisenkot-reaches-agreement-to-form-new-government?traffic_source=rss",
+     "source": "Al Jazeera",
+     "weight": 2,
+     "published": "2026-12-06T19:37:35+00:00",
+     "image": "",
+     "uid": "34cbce8a73d8"
+    },
+    {
+     "title": "Eisenkot says he has formed a new emergency government in Israel",
+     "summary": "Gadi Eisenkot had been tasked by Israel's president to form a new government after election in October.",
+     "link": "https://www.aljazeera.com/news/2026/12/6/eisenkot-secures-agreement-to-form-government-in-israel?traffic_source=rss",
+     "source": "Al Jazeera",
+     "weight": 2,
+     "published": "2026-12-06T19:28:45+00:00",
+     "image": "",
+     "uid": "2c5c374b1735"
+    },
+    {
+     "title": "🔴 Israel's Eisenkot announces he has enough votes to form a government",
+     "summary": "",
+     "link": "https://www.france24.com/en/middle-east/20261206-israel-eisenkot-races-to-form-government-sunday-deadline-looms-netanyahu",
+     "source": "France 24",
+     "weight": 2,
+     "published": "2026-12-06T19:28:32+00:00",
+     "image": "",
+     "uid": "e41b9b1ad457"
+    }
+   ],
+   "topic": "Eisenkot annuncia governo di minoranza in Israele, Netanyahu verso l'uscita",
+   "reason": "È uno sviluppo nuovo e decisivo rispetto ai colloqui già trattati: Eisenkot dice a Herzog di avere i voti per un governo che sostituirebbe Netanyahu, ma serve ancora l'approvazione della Knesset. La notizia è ripresa da molte testate autorevoli e pesa molto sul Medio Oriente.",
+   "message_id": 309,
+   "chat": "1286321102",
+   "created": "2026-12-06T20:02:36.325287+00:00"
   }
  }
 }
