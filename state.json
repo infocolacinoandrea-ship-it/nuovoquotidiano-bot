@@ -213,7 +213,8 @@
    "21:00"
   ],
   "2026-12-07": [
-   "07:30"
+   "07:30",
+   "12:30"
   ]
  },
  "last_refresh": "",
@@ -284,6 +285,65 @@
    "message_id": 310,
    "chat": "1286321102",
    "created": "2026-12-07T06:31:27.033281+00:00"
+  },
+  "123031b88a": {
+   "main": {
+    "title": "Wall Street begins 23-hour trading",
+    "summary": "Start of US stock exchange activity moves up to Asia morning",
+    "link": "https://www.ft.com/content/091cb611-555f-4ff0-b295-cfec7b645651?syn-25a6b1a6=1",
+    "source": "Financial Times",
+    "weight": 3,
+    "published": "2026-12-07T11:22:45+00:00",
+    "image": "",
+    "uid": "fa3e7eebc564"
+   },
+   "related": [
+    {
+     "title": "Wall Street’s Biggest Stock Markets Introduce Round-the-Clock Trading",
+     "summary": "The New York Stock Exchange and the Nasdaq have enabled investors to trade for 23 hours a day, five days a week, a momentous shift in how the venues work.",
+     "link": "https://www.nytimes.com/2026/12/06/business/stock-market-iround-the-clock-trading.html",
+     "source": "New York Times",
+     "weight": 3,
+     "published": "2026-12-07T09:19:20+00:00",
+     "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06biz-overnight-trading-zhtp/06biz-overnight-trading-zhtp-mediumSquareAt3X.jpg",
+     "uid": "f50f1afa8429"
+    },
+    {
+     "title": "Wall Street Enters a New Sleepless Era",
+     "summary": "The first overnight session finished without a hitch.",
+     "link": "https://www.bloomberg.com/news/newsletters/2026-12-07/wall-street-enters-a-new-sleepless-era",
+     "source": "Bloomberg",
+     "weight": 3,
+     "published": "2026-12-07T11:27:13+00:00",
+     "image": "",
+     "uid": "e6bb9d498b90"
+    },
+    {
+     "title": "Wall Street is no longer going to sleep. What does that mean for global investors?",
+     "summary": "The battle for global capital is not confined to traditional market hours anymore, as U.S. stock exchanges extend trading to reach investors across time zones.",
+     "link": "https://www.cnbc.com/2026/12/07/nasdaq-nyse-arca-23-5-trading-impact.html",
+     "source": "CNBC",
+     "weight": 2,
+     "published": "2026-12-07T11:12:41+00:00",
+     "image": "",
+     "uid": "020326a8ab91"
+    },
+    {
+     "title": "FirstFT: Israel’s Eisenkot says he can form government",
+     "summary": "Also in today’s newsletter: Fed rate rises expected and 23-hour-a-day trading begins in New York",
+     "link": "https://www.ft.com/content/b7001b43-398b-4bd7-adae-32b99d210fec?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "weight": 3,
+     "published": "2026-12-07T10:52:20+00:00",
+     "image": "",
+     "uid": "0bd195699d68"
+    }
+   ],
+   "topic": "Wall Street apre al trading 23 ore su 24",
+   "reason": "NYSE e Nasdaq passano a 23 ore di contrattazioni al giorno, un cambiamento storico per i mercati mondiali che tocca anche gli investitori italiani, ora in grado di operare sulle azioni USA in pieno orario europeo, ed è ripreso da cinque testate autorevoli.",
+   "message_id": 311,
+   "chat": "1286321102",
+   "created": "2026-12-07T11:30:31.416474+00:00"
   }
  }
 }
