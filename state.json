@@ -212,7 +212,9 @@
    "18:00",
    "21:00"
   ],
-  "2026-12-07": []
+  "2026-12-07": [
+   "07:30"
+  ]
  },
  "last_refresh": "",
  "paused": false,
@@ -223,5 +225,65 @@
   "135194270"
  ],
  "awaiting_fix": {},
- "proposals": {}
+ "proposals": {
+  "07312689bd": {
+   "main": {
+    "title": "Eisenkot says he is ready to form Israeli government",
+    "summary": "His declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government.",
+    "link": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "weight": 3,
+    "published": "2026-12-07T01:32:32+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f375/live/92dff5e0-f1bd-11f1-9630-09b3bd638639.jpg",
+    "uid": "c59296b5e11a"
+   },
+   "related": [
+    {
+     "title": "Eisenkot Says He Can Form Coalition to Topple Netanyahu",
+     "summary": "Israel’s Gadi Eisenkot says he’s secured enough coalition partners to form a new administration, though efforts to strengthen his mandate fell short and he may have to rely on outside support from Arab parties to govern. Bloomberg's Dan Williams says an investiture vote is expected in the coming seven days, and if carried, it would end Prime Minister Benjamin Netanyahu’s record-long reign. (Source: Bloomberg)",
+     "link": "https://www.bloomberg.com/news/videos/2026-12-07/eisenkot-says-he-can-form-coalition-to-topple-netanyahu-video",
+     "source": "Bloomberg",
+     "weight": 3,
+     "published": "2026-12-07T05:51:42+00:00",
+     "image": "",
+     "uid": "e8175a58b1ce"
+    },
+    {
+     "title": "Gadi Eisenkot says he’s formed a new Israeli government",
+     "summary": "Israel’s opposition pulls off tough coalition talks",
+     "link": "https://www.ft.com/content/9cf34871-3b7b-448b-a044-91ad3858f542?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "weight": 3,
+     "published": "2026-12-07T05:00:00+00:00",
+     "image": "",
+     "uid": "7125aa7aab03"
+    },
+    {
+     "title": "Gadi Eisenkot Says He Is Ready to Form New Government in Israel",
+     "summary": "The opposition leader could replace Prime Minister Benjamin Netanyahu within days if he can keep a fragile coalition together for a parliamentary vote.",
+     "link": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-government-gadi-eisenkot-prime-minister-netanyahu.html",
+     "source": "New York Times",
+     "weight": 3,
+     "published": "2026-12-06T23:34:57+00:00",
+     "image": "https://static01.nyt.com/images/2026/12/01/multimedia/06int-eisenkot-ledeall/06int-eisenkot-ledeall-mediumSquareAt3X-v2.jpg",
+     "uid": "3d141fd984a5"
+    },
+    {
+     "title": "Ex-general Eisenkot forms Israeli government. What’s next?",
+     "summary": "The Knesset meets this week to vote on Eisenkot's government, which could mark the end of Netanyahu's rule.",
+     "link": "https://www.aljazeera.com/news/2026/12/7/israeli-opposition-leader-eisenkot-forms-a-government-whats-next?traffic_source=rss",
+     "source": "Al Jazeera",
+     "weight": 2,
+     "published": "2026-12-07T01:14:39+00:00",
+     "image": "",
+     "uid": "d99692c2bfb0"
+    }
+   ],
+   "topic": "Eisenkot pronto a formare governo in Israele, possibile fine dell'era Netanyahu",
+   "reason": "Sviluppo nuovo e decisivo rispetto ai colloqui già trattati: Eisenkot dice di avere la coalizione e la Knesset vota in settimana, con possibile fine del governo Netanyahu in piena crisi mediorientale. Lo riprendono molte testate autorevoli.",
+   "message_id": 310,
+   "chat": "1286321102",
+   "created": "2026-12-07T06:31:27.033281+00:00"
+  }
+ }
 }
