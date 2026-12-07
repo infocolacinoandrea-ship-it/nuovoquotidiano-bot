@@ -214,7 +214,8 @@
   ],
   "2026-12-07": [
    "07:30",
-   "12:30"
+   "12:30",
+   "18:00"
   ]
  },
  "last_refresh": "",
@@ -285,6 +286,65 @@
    "message_id": 311,
    "chat": "1286321102",
    "created": "2026-12-07T11:30:31.416474+00:00"
+  },
+  "1801195e3f": {
+   "main": {
+    "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
+    "summary": "Gadi Eisenkot has been negotiating with former coalition partners of Benjamin Netanyahu for weeks.",
+    "link": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "weight": 3,
+    "published": "2026-12-07T15:21:07+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b147/live/ee7d19f0-f244-11f1-99b6-a35a62fa4264.jpg",
+    "uid": "6a19a4be3d99"
+   },
+   "related": [
+    {
+     "title": "Jerusalem Daily: Eisenkot forms government threatening Netanyahu’s power",
+     "summary": "Israeli opposition leader Gadi Eisenkot says he has formed an ‘emergency government’.",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/jerusalem-daily-eisenkot-forms-government-threatening-netanyahus-power?traffic_source=rss",
+     "source": "Al Jazeera",
+     "weight": 2,
+     "published": "2026-12-07T16:12:57+00:00",
+     "image": "",
+     "uid": "5bb18b153c0e"
+    },
+    {
+     "title": "Israel’s Eisenkot Faces Battle in Vote to Unseat Netanyahu",
+     "summary": "Gadi Eisenkot’s new government must survive a critical vote in Parliament in the next week while facing potential unrest from within his own coalition.",
+     "link": "https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-netanyahu-government-knesset.html",
+     "source": "New York Times",
+     "weight": 3,
+     "published": "2026-12-07T16:01:51+00:00",
+     "image": "https://static01.nyt.com/images/2026/12/07/multimedia/Israel-Eisenkot-ljkf/Israel-Eisenkot-ljkf-mediumSquareAt3X.jpg",
+     "uid": "3475c161bec6"
+    },
+    {
+     "title": "When Will Israel’s New Government Take Office? It’s Complicated.",
+     "summary": "The vote on Gadi Eisenkot’s coalition must be held within the next week. A lot could happen in the interim.",
+     "link": "https://www.nytimes.com/2026/12/06/world/middleeast/eisenkot-israel-government-next-steps.html",
+     "source": "New York Times",
+     "weight": 3,
+     "published": "2026-12-07T16:31:24+00:00",
+     "image": "https://static01.nyt.com/images/2026/12/02/multimedia/00israel-blog-process-vwbm/00israel-blog-process-vwbm-mediumSquareAt3X.jpg",
+     "uid": "78abeab36a45"
+    },
+    {
+     "title": "Israelis react as Eisenkot forms new government to replace Netanyahu",
+     "summary": "Jerusalem residents have given mixed reactions after opposition leader Gadi Eisenkot said he had formed a coalition to replace Prime Minister Benjamin Netanyahu. The proposed government still needs parliamentary approval and lacks a majority, leaving its future uncertain.",
+     "link": "https://www.euronews.com/video/2026/12/07/israelis-react-as-eisenkot-forms-new-government-to-replace-netanyahu",
+     "source": "Euronews",
+     "weight": 2,
+     "published": "2026-12-07T14:53:03+00:00",
+     "image": "",
+     "uid": "40ca956199f8"
+    }
+   ],
+   "topic": "Eisenkot forma governo per sostituire Netanyahu, voto alla Knesset entro una settimana",
+   "reason": "",
+   "message_id": 312,
+   "chat": "1286321102",
+   "created": "2026-12-07T17:01:20.293215+00:00"
   }
  }
 }
