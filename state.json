@@ -212,7 +212,8 @@
    "18:00"
   ],
   "2026-12-08": [
-   "07:30"
+   "07:30",
+   "12:30"
   ]
  },
  "last_refresh": "",
@@ -283,6 +284,65 @@
    "message_id": 313,
    "chat": "1286321102",
    "created": "2026-12-08T06:31:53.074196+00:00"
+  },
+  "123129c3cf": {
+   "main": {
+    "title": "German far-right AfD close to power as eastern state MPs hold pivotal vote",
+    "summary": "Opponents are scrambling to stop the AfD from forming its first regional government in Saxony-Anhalt.",
+    "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "weight": 3,
+    "published": "2026-12-08T11:15:54+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9150/live/353a5380-f2ea-11f1-9540-23dedee026a3.jpg",
+    "uid": "aebc36787344"
+   },
+   "related": [
+    {
+     "title": "AfD loses first vote to put far-right party in control of German state",
+     "summary": "Ulrich Siegmund, the AfD's 36-year-old candidate, got 41 votes, only one short of a majority in the 83-seat assembly.",
+     "link": "https://www.aljazeera.com/news/2026/12/8/afd-loses-first-vote-to-put-far-right-party-in-control-of-german-state?traffic_source=rss",
+     "source": "Al Jazeera",
+     "weight": 2,
+     "published": "2026-12-08T11:00:24+00:00",
+     "image": "",
+     "uid": "7c22f523579d"
+    },
+    {
+     "title": "Saxony-Anhalt: AfD fails in first-round bid for state premiership",
+     "summary": "In the first round of voting, Ulrich Siegmund fell short by one vote in his quest to become Germany's first far-right state premier since the defeat of Nazism in 1945. Follow DW.",
+     "link": "https://www.dw.com/en/saxony-anhalt-afd-fails-in-first-round-bid-for-state-premiership/live-80147209?maca=en-rss-en-all-1573-rdf",
+     "source": "Deutsche Welle",
+     "weight": 2,
+     "published": "2026-12-08T06:25:00+00:00",
+     "image": "",
+     "uid": "67d79596f011"
+    },
+    {
+     "title": "Germany’s far right fails to win state government vote on first ballot",
+     "summary": "Ulrich Siegmund could still win the Saxony-Anhalt premiership in further rounds of voting.",
+     "link": "https://www.politico.eu/article/germanys-far-right-fails-to-win-state-government-vote/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+     "source": "Politico Europe",
+     "weight": 2,
+     "published": "2026-12-08T09:31:48+00:00",
+     "image": "",
+     "uid": "f640ac54ec93"
+    },
+    {
+     "title": "Live Updates: Far-Right Party Makes 2nd Bid to Run Part of Germany",
+     "summary": "Lawmakers were set to vote again on Tuesday after mainstream parties in the eastern state of Saxony-Anhalt blocked the appointment of a premier from the Alternative for Germany party.",
+     "link": "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right",
+     "source": "New York Times",
+     "weight": 3,
+     "published": "2026-12-08T11:26:44+00:00",
+     "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08germany-live-promo-5am-ET-hqwk/08germany-live-promo-5am-ET-hqwk-mediumSquareAt3X.jpg",
+     "uid": "e13d28bb6617"
+    }
+   ],
+   "topic": "AfD vicina al primo governo regionale in Sassonia-Anhalt",
+   "reason": "Ne parlano molte testate autorevoli. L'AfD ha mancato di un solo voto la maggioranza al primo scrutinio, si torna a votare oggi e potrebbe nascere il primo governo regionale di estrema destra in Germania dal 1945.",
+   "message_id": 314,
+   "chat": "1286321102",
+   "created": "2026-12-08T11:31:29.738256+00:00"
   }
  }
 }
