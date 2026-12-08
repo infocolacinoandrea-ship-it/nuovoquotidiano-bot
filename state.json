@@ -226,65 +226,6 @@
  ],
  "awaiting_fix": {},
  "proposals": {
-  "0731528f68": {
-   "main": {
-    "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
-    "summary": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
-    "link": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "weight": 3,
-    "published": "2026-12-08T03:23:34+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cd74/live/645c62c0-f2b3-11f1-b322-8b3f15e5dce3.jpg",
-    "uid": "aaf7eebdd83a"
-   },
-   "related": [
-    {
-     "title": "'Hegseth prepara stop aiuti Ucraina e ritiro truppe da Europa in caso di shutdown'",
-     "summary": "Wsj: l'amministrazione Trump in pressing sul Congresso perché trovi accordo sul bilancio",
-     "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/08/hegseth-prepara-stop-aiuti-ucraina-e-ritiro-truppe-da-europa-in-caso-di-shutdown_f49993f0-03ea-4a4e-95bc-0fb6ceb198f9.html",
-     "source": "ANSA",
-     "weight": 2,
-     "published": "2026-12-08T05:29:15+00:00",
-     "image": "",
-     "uid": "56f4d888af74"
-    },
-    {
-     "title": "Trump threatens to cut military aid to Ukraine",
-     "summary": "The Republican-led Congress must pass bills funding the government by the end of the week",
-     "link": "https://www.ft.com/content/b0d9f9c6-db6e-4fe2-9c12-2397f9d3859a?syn-25a6b1a6=1",
-     "source": "Financial Times",
-     "weight": 3,
-     "published": "2026-12-08T02:06:05+00:00",
-     "image": "",
-     "uid": "920ba8f38b73"
-    },
-    {
-     "title": "Trump threatens Ukraine aid cuts if US government shuts down",
-     "summary": "US President Donald Trump's warning comes as Republicans and Democrats continue to be at odds over a government spending plan, with a Friday deadline looming.",
-     "link": "https://www.dw.com/en/trump-threatens-ukraine-aid-cuts-if-us-government-shuts-down/a-80163841?maca=en-rss-en-all-1573-rdf",
-     "source": "Deutsche Welle",
-     "weight": 2,
-     "published": "2026-12-08T04:53:00+00:00",
-     "image": "",
-     "uid": "6da96ae54904"
-    },
-    {
-     "title": "Live: Trump threatens troop, Ukraine cuts if US government shuts down",
-     "summary": "President Donald Trump threatened to pull US troops from Asia and Europe and to further cut funding to Ukraine if Congress fails to avert a government shutdown. Ukrainian President Volodymyr Zelensky on Tuesday hosts an international civil defence summit in Finland aimed at drumming up European support after confirming he had not been invited to next week's G20 summit in the US. Follow our liveblog for the latest updates.",
-     "link": "https://www.france24.com/en/europe/20261208-live-trump-threatens-troop-ukraine-cuts-if-us-government-shuts-down",
-     "source": "France 24",
-     "weight": 2,
-     "published": "2026-12-08T04:23:41+00:00",
-     "image": "https://s.france24.com/media/display/2565785c-f2ba-11f1-bed9-dbc46eed09f8/w:1024/p:16x9/AP26341731115617.jpg",
-     "uid": "e77353dec63d"
-    }
-   ],
-   "topic": "Trump minaccia ritiro truppe dall'Europa e stop aiuti Ucraina in caso di shutdown",
-   "reason": "Ne parlano molte testate autorevoli. Tocca direttamente la sicurezza europea e l'Ucraina, con una scadenza vicina (11 dicembre) e conseguenze concrete per l'Italia e la NATO.",
-   "message_id": 313,
-   "chat": "1286321102",
-   "created": "2026-12-08T06:31:53.074196+00:00"
-  },
   "123129c3cf": {
    "main": {
     "title": "German far-right AfD close to power as eastern state MPs hold pivotal vote",
