@@ -213,7 +213,8 @@
   ],
   "2026-12-09": [
    "07:30",
-   "12:30"
+   "12:30",
+   "18:00"
   ]
  },
  "last_refresh": "",
@@ -284,6 +285,65 @@
    "message_id": 318,
    "chat": "1286321102",
    "created": "2026-12-09T11:31:08.362335+00:00"
+  },
+  "1801577af2": {
+   "main": {
+    "title": "Iran Shuts Down to Contend With Flu and Energy Crisis",
+    "summary": "The impromptu announcement of a one-day national shutdown underscored the challenges the country faces heading into winter.",
+    "link": "https://www.nytimes.com/2026/12/09/world/middleeast/iran-shutdown-flu-energy-holiday.html",
+    "source": "New York Times",
+    "weight": 3,
+    "published": "2026-12-09T16:46:34+00:00",
+    "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09int-Iran-Shutdown-vhkc/09int-Iran-Shutdown-vhkc-mediumSquareAt3X.jpg",
+    "uid": "6a3b4e464603"
+   },
+   "related": [
+    {
+     "title": "'Economic asphyxiation': Iran shuts govt amid energy shortages",
+     "summary": "Businesses have shut down in Iran on Wednesday, after the government declared a public holiday to cope with energy shortages. While this is not an uncommon occurence in the country, the US has championed it as a sign their sanctions and blockade against Iran are working.",
+     "link": "https://www.france24.com/en/video/20261209-economic-asphyxiation-iran-shuts-govt-amid-energy-shortages",
+     "source": "France 24",
+     "weight": 2,
+     "published": "2026-12-09T15:49:48+00:00",
+     "image": "https://s.france24.com/media/display/3ae0b0d8-f3e7-11f1-a05d-79671445f994/w:1024/p:16x9/EN-20261209-163357-163544-CS.jpg",
+     "uid": "698e0be52045"
+    },
+    {
+     "title": "Tehran residents react as Iran shuts schools and banks to save fuel",
+     "summary": "Iran has shut schools, government offices and public facilities for a day as authorities seek to conserve fuel amid worsening energy shortages.",
+     "link": "https://www.euronews.com/video/2026/12/09/tehran-residents-react-as-iran-shuts-schools-and-banks-to-save-fuel",
+     "source": "Euronews",
+     "weight": 2,
+     "published": "2026-12-09T15:45:51+00:00",
+     "image": "",
+     "uid": "b6b3e9cd4475"
+    },
+    {
+     "title": "L'Iran in lockdown a causa dell'epidemia influenzale e della carenza di gas",
+     "summary": "",
+     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/09/liran-in-lockdown-a-causa-dellepidemia-influenzale-e-della-carenza-di-gas_3ab47102-78bf-4ce1-9c53-dce69be06ff4.html",
+     "source": "ANSA",
+     "weight": 2,
+     "published": "2026-12-09T14:50:38+00:00",
+     "image": "",
+     "uid": "657a3dae36f6"
+    },
+    {
+     "title": "'Dealing with Iran would require uncomfortable political compromises Trump is not willing to make'",
+     "summary": "Carys Garland is pleased to welcome Ali Vaez, Crisis Group's Iran Project Director and Senior Adviser to the President. “The Iranians would much prefer to shut down their economy rather than capitulating to US terms,” explains Vaez. As Iran faces mounting economic pressure and energy shortages, Vaez argues Washington's strategy is unlikely to bring Tehran \"to its knees.\" He describes the difficulties facing ordinary Iranians, from soaring food prices to shortages of medicine. Yet he sees little ",
+     "link": "https://www.france24.com/en/dealing-with-iran-would-require-uncomfortable-political-compromises-trump-is-not-willing-to-make",
+     "source": "France 24",
+     "weight": 2,
+     "published": "2026-12-09T16:27:37+00:00",
+     "image": "https://s.france24.com/media/display/d5a6ce1e-f3eb-11f1-8c04-f7e012e49acf/w:1024/p:16x9/EN-20261209-160350-161146-CS.jpg",
+     "uid": "15e548e74139"
+    }
+   ],
+   "topic": "Iran si ferma per crisi energetica e influenza",
+   "reason": "L'Iran ha chiuso scuole, banche e uffici per un giorno per la carenza di energia, nel mezzo dello scontro con gli USA a Hormuz. La notizia è ripresa da quattro testate e pesa su petrolio e bollette.",
+   "message_id": 319,
+   "chat": "1286321102",
+   "created": "2026-12-09T17:01:58.463693+00:00"
   }
  }
 }
