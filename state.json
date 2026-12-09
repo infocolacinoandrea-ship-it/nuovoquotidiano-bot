@@ -214,7 +214,8 @@
   "2026-12-09": [
    "07:30",
    "12:30",
-   "18:00"
+   "18:00",
+   "21:00"
   ]
  },
  "last_refresh": "",
@@ -285,6 +286,65 @@
    "message_id": 319,
    "chat": "1286321102",
    "created": "2026-12-09T17:01:58.463693+00:00"
+  },
+  "210017ea27": {
+   "main": {
+    "title": "La Fed rialza i tassi dello 0,25% malgrado le pressioni di Trump. Attesi altri due rialzi nel 2027",
+    "summary": "Salgono nella forchetta tra il 4% e il 4,25%.",
+    "link": "https://www.ansa.it/sito/notizie/economia/2026/12/09/la-fed-rialza-i-tassi-dello-025-malgrado-le-pressioni-di-trump.-attesi-altri_45b630df-d655-4ee5-840a-aca82da4e6b3.html",
+    "source": "ANSA",
+    "weight": 2,
+    "published": "2026-12-09T19:34:58+00:00",
+    "image": "",
+    "uid": "8643a43f85da"
+   },
+   "related": [
+    {
+     "title": "Fed Rejects Trump and Raises Interest Rates by 25 Bps",
+     "summary": "The Federal Reserve votes 12-0 to raise the benchmark federal funds rate by 25 basis points to a range of 4% to 4.25%. Policymakers expect to raise rates by an additional 50 basis points in 2027. President Donald Trump has been pressuring the Fed to lower rates. Bloomberg's Michael McKee reports. (Source: Bloomberg)",
+     "link": "https://www.bloomberg.com/news/videos/2026-12-09/fed-rejects-trump-and-raises-benchmark-rate-by-25-bps-video",
+     "source": "Bloomberg",
+     "weight": 3,
+     "published": "2026-12-09T19:21:55+00:00",
+     "image": "",
+     "uid": "925b8cb65ad2"
+    },
+    {
+     "title": "Hawkish Fed unanimously raises rates and projects further rises in 2027",
+     "summary": "Further tightening ahead as Fed releases hawkish projections for next year",
+     "link": "https://www.ft.com/content/45eb604e-c2bd-4056-825e-d7d0903e2a2d",
+     "source": "Financial Times",
+     "weight": 3,
+     "published": "2026-12-09T19:22:39+00:00",
+     "image": "",
+     "uid": "b0ff52f1bad5"
+    },
+    {
+     "title": "US Federal Reserve raises rates and signals more hikes in 2027 despite Trump's call for cuts",
+     "summary": "The Federal Reserve voted unanimously to raise its key rate to 4%–4.25%. Its latest projections point to two more quarter-point increases in 2027, despite US President Donald Trump's calls for lower rates.",
+     "link": "https://www.euronews.com/2026/12/09/federal-reserve-raises-rates-and-signals-more-hikes-in-2027-despite-trumps-call-for-cuts",
+     "source": "Euronews",
+     "weight": 2,
+     "published": "2026-12-09T19:18:48+00:00",
+     "image": "",
+     "uid": "ec98bef9efd7"
+    },
+    {
+     "title": "Fed alza i tassi d’interesse al 4%-4,25%. Almeno altri due rialzi nel 2027",
+     "summary": "La decisione del Federal Open Market Committee della Federal Reserve non risente delle pressioni di Trump",
+     "link": "https://www.ilsole24ore.com/art/fed-alza-tassi-d-interesse-4percento-425percento-AJdjOngC",
+     "source": "Il Sole 24 Ore",
+     "weight": 2,
+     "published": "2026-12-09T19:02:00+00:00",
+     "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/10/Immagini/Ritagli/2026-12-09T110120Z_1632322470_RC2JCOA93A43_RTRMADP_5_USA-FED-DOT-PLOT-U34451155620fxS-1440x752@IlSole24Ore-Web.JPG",
+     "uid": "9bcc502cfb95"
+    }
+   ],
+   "topic": "Fed alza i tassi al 4-4,25% nonostante Trump, altri rialzi nel 2027",
+   "reason": "Decisione della Fed ripresa da tutte le principali testate. Ha effetti diretti su dollaro, mercati e tassi globali e arriva nonostante le pressioni di Trump.",
+   "message_id": 320,
+   "chat": "1286321102",
+   "created": "2026-12-09T20:00:17.921149+00:00"
   }
  }
 }
