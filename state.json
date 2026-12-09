@@ -212,7 +212,8 @@
    "21:00"
   ],
   "2026-12-09": [
-   "07:30"
+   "07:30",
+   "12:30"
   ]
  },
  "last_refresh": "",
@@ -283,6 +284,65 @@
    "message_id": 317,
    "chat": "1286321102",
    "created": "2026-12-09T06:30:27.301371+00:00"
+  },
+  "123107b766": {
+   "main": {
+    "title": "The Far-Right AfD’s Win in Germany Rattles Europe",
+    "summary": "A system built to prevent a rerun of Nazism worked for decades to marginalize parties deemed extreme. That’s over now, and Europe is rattled.",
+    "link": "https://www.nytimes.com/2026/12/09/world/europe/germany-afd-far-right-saxony-anhalt.html",
+    "source": "New York Times",
+    "weight": 3,
+    "published": "2026-12-09T10:09:29+00:00",
+    "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09vid-AfD-reax-cover/09vid-AfD-reax-cover-mediumSquareAt3X.jpg",
+    "uid": "c6758e12449a"
+   },
+   "related": [
+    {
+     "title": "AfD victory latest sign of Europe’s shift to the right",
+     "summary": "Alternative for Germany’s (AfD) victory in state elections this week – ushering the first far-right state government in the country since World War Two - reflects a growing trend across Europe. In places like Italy, Spain, France and many smaller countries, the far right is either governing, about to govern or leading the country’s most popular political force. Carys Garland takes a look at what this means for the continent.",
+     "link": "https://www.france24.com/en/video/20261209-afd-victory-latest-sign-of-europe-s-shift-to-the-right",
+     "source": "France 24",
+     "weight": 2,
+     "published": "2026-12-09T10:52:07+00:00",
+     "image": "https://s.france24.com/media/display/ff1bf208-f3b7-11f1-a3ba-dbc46eed09f8/w:1024/p:16x9/EN-20261209-101348-101601-CS.jpg",
+     "uid": "8139c0da4aca"
+    },
+    {
+     "title": "AfD's Alice Weidel sets sights on federal power after Saxony-Anhalt win",
+     "summary": "At least five MPs from rival parties secretly backed Siegmund, prompting the outgoing CDU state leader to say he hoped they would regret it.",
+     "link": "https://www.euronews.com/2026/12/09/afds-weidel-sets-sights-on-federal-power-after-saxony-anhalt-win",
+     "source": "Euronews",
+     "weight": 2,
+     "published": "2026-12-09T11:16:24+00:00",
+     "image": "",
+     "uid": "a18109685b3e"
+    },
+    {
+     "title": "Thousands protest AfD’s historic rise to power in German state",
+     "summary": "Thousands took to the streets across Germany to protest the far-right AfD’s rise to power in Saxony-Anhalt.",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/9/thousands-protest-afds-historic-rise-to-power-in-german-state?traffic_source=rss",
+     "source": "Al Jazeera",
+     "weight": 2,
+     "published": "2026-12-09T10:26:34+00:00",
+     "image": "",
+     "uid": "03ea8b2758f7"
+    },
+    {
+     "title": "Far-right AfD threatens to cut funding for 'modern-thinking' culture",
+     "summary": "The AfD has become the first far-right party to lead a German state since WWII. Their cultural program targets, among others, Bauhaus, Holocaust remembrance culture and diversity in theater.",
+     "link": "https://www.dw.com/en/far-right-afd-threatens-to-cut-funding-for-modern-thinking-culture/a-78071511?maca=en-rss-en-all-1573-rdf",
+     "source": "Deutsche Welle",
+     "weight": 2,
+     "published": "2026-12-09T09:22:00+00:00",
+     "image": "",
+     "uid": "fe8127265d7b"
+    }
+   ],
+   "topic": "AfD guida la Sassonia-Anhalt, primo governo di estrema destra in Germania dal dopoguerra",
+   "reason": "",
+   "message_id": 318,
+   "chat": "1286321102",
+   "created": "2026-12-09T11:31:08.362335+00:00"
   }
  }
 }
