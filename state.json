@@ -223,65 +223,6 @@
  ],
  "awaiting_fix": {},
  "proposals": {
-  "18020464dc": {
-   "main": {
-    "title": "Germany elects first far-right state premier since second world war",
-    "summary": "Alternative for Germany leader Ulrich Siegmund voted to run eastern state of Saxony-Anhalt",
-    "link": "https://www.ft.com/content/7a571789-7101-40f5-a5d0-06ca76b1e29f?syn-25a6b1a6=1",
-    "source": "Financial Times",
-    "weight": 3,
-    "published": "2026-12-08T17:00:11+00:00",
-    "image": "",
-    "uid": "b1bdee2496a1"
-   },
-   "related": [
-    {
-     "title": "'Extremist' AfD to lead Germany's first far-right state government since World War II",
-     "summary": "Germany's far-right AfD party took power in one of Germany's 16 federal states ​on Tuesday for the first time since the end of World War Two, in what Chancellor Friedrich Merz described as a \"profound turning point\" for the country. The anti-immigration AfD has been designated as a \"confirmed right-wing extremist\" organisation in Saxony-Anhalt by the state's chapter of Germany's BfV security agency. Firmly against immigration and sceptical about the European Union, the AfD puts emphasis on a spe",
-     "link": "https://www.france24.com/en/video/20261208-extremist-afd-to-lead-germany-s-first-far-right-state-government-since-world-war-ii",
-     "source": "France 24",
-     "weight": 2,
-     "published": "2026-12-08T16:39:56+00:00",
-     "image": "https://s.france24.com/media/display/95372e6e-f323-11f1-bbdd-6f4f4903fd92/w:1024/p:16x9/EN-20261208-170424-170627-CS.jpg",
-     "uid": "c1d1ee6459bb"
-    },
-    {
-     "title": "AfD Takes Power in Part of Germany, a First for a Far-Right Party Since World War II",
-     "summary": "The Alternative for Germany, or AfD, won the premiership of the small state of Saxony-Anhalt, breaking eight decades of centrist party dominance of state and federal politics.",
-     "link": "https://www.nytimes.com/2026/12/08/world/europe/germany-afd-far-right-saxony-anhalt.html",
-     "source": "New York Times",
-     "weight": 3,
-     "published": "2026-12-08T16:16:40+00:00",
-     "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08int-germany-afd-01-vkgj/08int-germany-afd-01-vkgj-mediumSquareAt3X.jpg",
-     "uid": "28ace5dafaf7"
-    },
-    {
-     "title": "Far Right Takes Power in a German State for First Time Since 1945: What to Know",
-     "summary": "Lawmakers in a state in eastern Germany elected a premier from the Alternative for Germany party, breaking a firewall against far-right parties that had held since the end of the Nazi era.",
-     "link": "https://www.nytimes.com/2026/12/08/world/europe/germany-afd-saxony-anhalt.html",
-     "source": "New York Times",
-     "weight": 3,
-     "published": "2026-12-08T16:11:22+00:00",
-     "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08afd-wtk-germany-zcwj/08afd-wtk-germany-zcwj-mediumSquareAt3X.jpg",
-     "uid": "bdc5bd9590a7"
-    },
-    {
-     "title": "Merz, 'rispettiamo democrazia, ci aspettiamo rispetto regole anche a Magdeburgo'",
-     "summary": "",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/08/merz-rispettiamo-democrazia-ci-aspettiamo-rispetto-regole-anche-a-magdeburgo_7d9223d8-867a-4ac8-88d7-179ed6e1a0a0.html",
-     "source": "ANSA",
-     "weight": 2,
-     "published": "2026-12-08T13:59:25+00:00",
-     "image": "",
-     "uid": "858d6b6a39ea"
-    }
-   ],
-   "topic": "AfD eletta alla guida della Sassonia-Anhalt, primo governo regionale di estrema destra dal 1945",
-   "reason": "Rispetto alla notizia di prima, quando l'AfD era solo vicina al governo, ora l'elezione è avvenuta: per la prima volta dal dopoguerra l'estrema destra guida un Land tedesco e finisce il \"cordone sanitario\". Merz parla di \"svolta profonda\" e ne scrivono tutte le principali testate.",
-   "message_id": 315,
-   "chat": "1286321102",
-   "created": "2026-12-08T17:02:04.594731+00:00"
-  },
   "2101163930": {
    "main": {
     "title": "Intesa rilancia ancora per Mps, 30 centesimi in più se l'opas arriva al 90%",
