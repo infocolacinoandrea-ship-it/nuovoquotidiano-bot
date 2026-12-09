@@ -211,7 +211,9 @@
    "18:00",
    "21:00"
   ],
-  "2026-12-09": []
+  "2026-12-09": [
+   "07:30"
+  ]
  },
  "last_refresh": "",
  "paused": false,
@@ -222,5 +224,65 @@
   "135194270"
  ],
  "awaiting_fix": {},
- "proposals": {}
+ "proposals": {
+  "073026820b": {
+   "main": {
+    "title": "Trump aide Natalie Harp emailed Fed officials to demand rate cut",
+    "summary": "Attempt set to reignite concerns that the US central bank’s independence is under threat from the White House",
+    "link": "https://www.ft.com/content/b7038898-3d17-49fd-a619-8093cab65a36?syn-25a6b1a6=1",
+    "source": "Financial Times",
+    "weight": 3,
+    "published": "2026-12-09T04:51:58+00:00",
+    "image": "",
+    "uid": "279556414a0b"
+   },
+   "related": [
+    {
+     "title": "Trump Wrote Directly to Fed Officials to Push for Lower Rates",
+     "summary": "President Trump reached out to members of the Federal Reserve’s Board of Governors on Saturday evening, according to people familiar with the matter.",
+     "link": "https://www.nytimes.com/2026/12/08/business/trump-wrote-directly-to-fed-officials-to-push-for-lower-rates.html",
+     "source": "New York Times",
+     "weight": 3,
+     "published": "2026-12-09T03:57:22+00:00",
+     "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08DC-TRUMP-FED-cbhf/08DC-TRUMP-FED-cbhf-mediumSquareAt3X.jpg",
+     "uid": "5d6e46bcb5d4"
+    },
+    {
+     "title": "Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts",
+     "summary": "Natalie Harp’s email to Fed governors conveying Trump’s views on interest rates shows the president escalating efforts to influence the central bank.",
+     "link": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html",
+     "source": "CNBC",
+     "weight": 2,
+     "published": "2026-12-09T03:01:08+00:00",
+     "image": "",
+     "uid": "88fe124b495e"
+    },
+    {
+     "title": "Trump al board della Fed, 'Usa dovrebbero avere i tassi più bassi al mondo'",
+     "summary": "Il messaggio del presidente a poche ore dall'annuncio della banca centrale",
+     "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/09/trump-al-board-della-fed-usa-dovrebbero-avere-i-tassi-piu-bassi_ce0f1866-4577-40c7-8d1c-6cd015c3e256.html",
+     "source": "ANSA",
+     "weight": 2,
+     "published": "2026-12-09T00:42:05+00:00",
+     "image": "",
+     "uid": "4d3febcde483"
+    },
+    {
+     "title": "Federal Reserve, media: «Assistente Trump ha scritto al board della Fed per chiedere taglio tassi»",
+     "summary": "A poche ore dalla decisione della Federal Reserve americana sui tassi di interesse (l’annuncio è previsto oggi 9 dicembre alle 20 in Italia) spunta una indiscrezione su una presunta interferenza...",
+     "link": "https://www.ilsole24ore.com/art/federal-reserve-cnbc-assistente-trump-ha-scritto-board-fed-chiedere-taglio-tassi-AJ6ZqNgC",
+     "source": "Il Sole 24 Ore",
+     "weight": 2,
+     "published": "2026-12-09T06:22:00+00:00",
+     "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/10/Immagini/Ritagli/2026-12-05T013831Z_1883681595_RC2D1PAOBH4K_RTRMADP_5_USA-TRUMP-U36523122300FES-1440x752@IlSole24Ore-Web.JPG",
+     "uid": "6b2b012086b2"
+    }
+   ],
+   "topic": "Trump e staff scrivono al board Fed per chiedere taglio tassi, prima della decisione del 9 dicembre",
+   "reason": "Pressione diretta della Casa Bianca sulla Fed a poche ore dalla decisione sui tassi (stasera alle 20 in Italia): è in gioco l'indipendenza della banca centrale, con effetti su dollaro, mercati e mutui. La riprendono FT, NYT, CNBC, ANSA e Sole 24 Ore.",
+   "message_id": 317,
+   "chat": "1286321102",
+   "created": "2026-12-09T06:30:27.301371+00:00"
+  }
+ }
 }
