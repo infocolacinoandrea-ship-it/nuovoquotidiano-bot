@@ -213,7 +213,8 @@
    "21:00"
   ],
   "2026-12-10": [
-   "07:30"
+   "07:30",
+   "12:30"
   ]
  },
  "last_refresh": "",
@@ -264,6 +265,65 @@
    "message_id": 321,
    "chat": "1286321102",
    "created": "2026-12-10T06:30:25.358493+00:00"
+  },
+  "1232156948": {
+   "main": {
+    "title": "Putin: \"Il nostro arsenale nucleare di gran lunga superiore a quello della Nato\"",
+    "summary": "Il presidente russo nella conferenza stampa di fine anno: \"La conquista del Donetsk è l'obiettivo principale in Ucraina\"",
+    "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/10/putin-il-nostro-arsenale-nucleare-di-gran-lunga-superiore-a-quello-della-nato_3d7d1d71-ca72-452a-a3b6-250edf9f2d63.html",
+    "source": "ANSA",
+    "weight": 2,
+    "published": "2026-12-10T11:27:57+00:00",
+    "image": "",
+    "uid": "02d1a1893487"
+   },
+   "related": [
+    {
+     "title": "Putin, 'il nostro arsenale nucleare di gran lunga superiore alla Nato'",
+     "summary": "'Mosca in grado di distruggere un potenziale aggressore su diversi fronti'",
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/10/putin-il-nostro-arsenale-nucleare-di-gran-lunga-superiore-alla-nato_b7c6610c-8961-4925-a841-220157199989.html",
+     "source": "ANSA",
+     "weight": 2,
+     "published": "2026-12-10T11:01:36+00:00",
+     "image": "",
+     "uid": "17c81ff0dbb6"
+    },
+    {
+     "title": "Putin pledges to beef up defense of Kaliningrad exclave in annual televised news conference",
+     "summary": "Putin predicted in his annual year-end news conference that Russia would seize all of Ukraine’s eastern Donbas region “imminently.”",
+     "link": "https://www.cnbc.com/2026/12/10/russia-putin-annual-news-conference-ukraine-war.html",
+     "source": "CNBC",
+     "weight": 2,
+     "published": "2026-12-10T11:15:20+00:00",
+     "image": "",
+     "uid": "c4cabd3c7c9e"
+    },
+    {
+     "title": "Putin, 'le minacce a Kaliningrad solo per distrarci dal Mar Nero'",
+     "summary": "'Ma comunque dispiegheremo armi che ne impediranno l'annessione'",
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/10/putin-le-minacce-a-kaliningrad-solo-per-distrarci-dal-mar-nero_28e48b4b-3125-44fa-a027-936c96e891bd.html",
+     "source": "ANSA",
+     "weight": 2,
+     "published": "2026-12-10T11:01:28+00:00",
+     "image": "",
+     "uid": "cfd1dd4945d0"
+    },
+    {
+     "title": "🔴 Live: Russia ready to work with next French president, says Putin",
+     "summary": "",
+     "link": "https://www.france24.com/en/europe/20261210-live-putin-gives-annual-year-end-news-conference-as-ukraine-war-drags-on",
+     "source": "France 24",
+     "weight": 2,
+     "published": "2026-12-10T11:12:17+00:00",
+     "image": "",
+     "uid": "fca4f0dda49b"
+    }
+   ],
+   "topic": "Putin conferenza fine anno 2026: nucleare, Donetsk, Kaliningrad",
+   "reason": "Ne parlano molte testate autorevoli. Putin dice che l'arsenale nucleare russo è superiore a quello della NATO, indica il Donetsk come obiettivo principale e annuncia il riarmo di Kaliningrad: sono temi che toccano direttamente la sicurezza europea e quella dell'Italia.",
+   "message_id": 322,
+   "chat": "1286321102",
+   "created": "2026-12-10T11:32:16.240692+00:00"
   }
  }
 }
