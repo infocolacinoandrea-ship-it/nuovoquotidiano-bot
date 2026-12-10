@@ -212,7 +212,9 @@
    "18:00",
    "21:00"
   ],
-  "2026-12-10": []
+  "2026-12-10": [
+   "07:30"
+  ]
  },
  "last_refresh": "",
  "paused": false,
@@ -223,5 +225,45 @@
   "135194270"
  ],
  "awaiting_fix": {},
- "proposals": {}
+ "proposals": {
+  "073024304c": {
+   "main": {
+    "title": "Ok all’euro digitale, accordo tra Parlamento europeo e Consiglio Ue",
+    "summary": "Il Consiglio e il Parlamento europeo hanno raggiunto oggi un accordo politico sull’istituzione dell’euro digitale e sul rafforzamento del ruolo del contante in euro nell’UE. L’intesa inaugura una nuova era...",
+    "link": "https://www.ilsole24ore.com/art/ok-all-euro-digitale-accordo-parlamento-europeo-e-consiglio-ue-AJrHpThC",
+    "source": "Il Sole 24 Ore",
+    "weight": 2,
+    "published": "2026-12-10T06:25:33+00:00",
+    "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/11/Immagini/Ritagli/fdf380e02b744301a9d050cbe550032a-U74822406476moE-1440x752@IlSole24Ore-Web.jpg",
+    "uid": "97b4321035fe"
+   },
+   "related": [
+    {
+     "title": "Accordo tra Parlamento Europeo e Consiglio Ue, ok all'euro digitale",
+     "summary": "Intesa anche sul contante, stop ai cartelli 'no cash' nei negozi",
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/10/accordo-tra-parlamento-europeo-e-consiglio-ue-ok-alleuro-digitale_f24d49ae-2463-48f2-b21f-c3bcd2a91bb3.html",
+     "source": "ANSA",
+     "weight": 2,
+     "published": "2026-12-10T02:07:22+00:00",
+     "image": "",
+     "uid": "93681a09b481"
+    },
+    {
+     "title": "Niente commissioni per gli esercenti su pagamenti fino a 10 euro",
+     "summary": "Gratis anche i pagamenti tra privati. Offline senza oneri per almeno due anni",
+     "link": "https://www.ansa.it/sito/notizie/economia/2026/12/10/niente-commissioni-per-gli-esercenti-su-pagamenti-fino-a-10-euro_b9c037b9-7540-4df8-92d9-d710f51c8afa.html",
+     "source": "ANSA",
+     "weight": 2,
+     "published": "2026-12-10T06:08:27+00:00",
+     "image": "",
+     "uid": "3a33adc1c77b"
+    }
+   ],
+   "topic": "Accordo UE su euro digitale e tutela del contante",
+   "reason": "L'accordo politico tra Parlamento europeo e Consiglio Ue cambia in concreto i pagamenti quotidiani degli italiani: niente commissioni per i negozianti sui pagamenti fino a 10 euro e stop ai cartelli 'no cash' nei negozi.",
+   "message_id": 321,
+   "chat": "1286321102",
+   "created": "2026-12-10T06:30:25.358493+00:00"
+  }
+ }
 }
