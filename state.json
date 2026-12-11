@@ -227,65 +227,6 @@
  ],
  "awaiting_fix": {},
  "proposals": {
-  "07314787c1": {
-   "main": {
-    "title": "Israel ousts Netanyahu as prime minister",
-    "summary": "Lawmakers back former general to establish coalition that breaks longtime leader’s grip on power",
-    "link": "https://www.ft.com/content/29be39fd-ae4c-4854-a479-e29425bc1991?syn-25a6b1a6=1",
-    "source": "Financial Times",
-    "weight": 3,
-    "published": "2026-12-11T05:00:00+00:00",
-    "image": "",
-    "uid": "f48fb6fcb642"
-   },
-   "related": [
-    {
-     "title": "Israel’s Eisenkot Unseats Netanyahu After Narrow Vote",
-     "summary": "Gadi Eisenkot replaced Benjamin Netanyahu as Israel’s prime minister following a parliamentary vote that passed with 58 lawmakers in favor of Eisenkot’s government against 50 in opposition. Bloomberg's Jon Herskovitz has more. (Source: Bloomberg)",
-     "link": "https://www.bloomberg.com/news/videos/2026-12-11/israel-s-eisenkot-unseats-netanyahu-after-narrow-vote-video",
-     "source": "Bloomberg",
-     "weight": 3,
-     "published": "2026-12-11T03:29:57+00:00",
-     "image": "",
-     "uid": "642c61ff7bcb"
-    },
-    {
-     "title": "Eisenkot Topples Netanyahu in Landmark Israeli Vote",
-     "summary": "Gadi Eisenkot, a center-right former military chief of staff, successfully created a minority government and replaced Benjamin Netanyahu as Israel’s prime minister.",
-     "link": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government",
-     "source": "New York Times",
-     "weight": 3,
-     "published": "2026-12-11T03:09:44+00:00",
-     "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10israel-blog-promo530p/10israel-blog-promo530p-mediumSquareAt3X.jpg",
-     "uid": "7e5a58488505"
-    },
-    {
-     "title": "Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu",
-     "summary": "The former military chief vowed to \"change the course\" of the country after replacing Israel's longest-serving prime minister, and was congratulated by Trump.",
-     "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "weight": 3,
-     "published": "2026-12-11T04:22:31+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e5ca/live/a8038820-f518-11f1-9d1b-c5903865e9ad.jpg",
-     "uid": "1cef4d712047"
-    },
-    {
-     "title": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
-     "summary": "The former military chief has led the most diverse coalition in Israel's history to remove Benjamin Netanyahu from power.",
-     "link": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "weight": 3,
-     "published": "2026-12-11T00:12:22+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1b0c/live/f9e62e80-f4a1-11f1-a11e-7d1d67700488.jpg",
-     "uid": "16576b277364"
-    }
-   ],
-   "topic": "Eisenkot sostituisce Netanyahu come premier di Israele",
-   "reason": "La caduta di Netanyahu dopo 30 anni di dominio, ripresa da tutte le grandi testate, è uno sviluppo enorme rispetto ai colloqui già trattati e già muove il petrolio con le speranze di de-escalation in Iran.",
-   "message_id": 325,
-   "chat": "1286321102",
-   "created": "2026-12-11T06:31:47.634132+00:00"
-  },
   "123224a037": {
    "main": {
     "title": "Brent Oil Dives Below $85 as Surplus Outlook Compounds Tech Rout",
