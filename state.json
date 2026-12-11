@@ -213,7 +213,8 @@
    "21:00"
   ],
   "2026-12-11": [
-   "07:30"
+   "07:30",
+   "12:30"
   ]
  },
  "last_refresh": "",
@@ -284,6 +285,65 @@
    "message_id": 325,
    "chat": "1286321102",
    "created": "2026-12-11T06:31:47.634132+00:00"
+  },
+  "123224a037": {
+   "main": {
+    "title": "Brent Oil Dives Below $85 as Surplus Outlook Compounds Tech Rout",
+    "summary": "Brent oil sank below $85 a barrel for the first time since August as an earlier risk-off mood hit global markets, adding to pressure from a robust supply outlook despite escalating attacks on tankers in the Middle East.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-11/brent-oil-dives-below-85-as-surplus-outlook-compounds-tech-rout",
+    "source": "Bloomberg",
+    "weight": 3,
+    "published": "2026-12-11T10:56:17+00:00",
+    "image": "",
+    "uid": "d0a5ccef42fd"
+   },
+   "related": [
+    {
+     "title": "Oil prices fall 4% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
+     "summary": "Oil prices fell sharply on Friday as political developments in the U.S. and Israel raised hopes of a de-escalation in the Iran conflict.",
+     "link": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
+     "source": "CNBC",
+     "weight": 2,
+     "published": "2026-12-11T10:43:59+00:00",
+     "image": "",
+     "uid": "936afef992d2"
+    },
+    {
+     "title": "Prezzo petrolio in deciso calo, Wti scambiato sotto gli 80 dollari",
+     "summary": "Quotazione scende del 3,42$, Brent passa di mano a 87,22 dollari",
+     "link": "https://www.ansa.it/sito/notizie/economia/2026/12/11/prezzo-petrolio-in-deciso-calo-wti-scambiato-sotto-gli-80-dollari_d59a3bdc-65f8-40d5-8474-a030352b5aa6.html",
+     "source": "ANSA",
+     "weight": 2,
+     "published": "2026-12-11T08:57:19+00:00",
+     "image": "",
+     "uid": "64ff116acded"
+    },
+    {
+     "title": "IEA Cuts Estimates for Global Oil Supply on Mideast, Russia Wars",
+     "summary": "The International Energy Agency slashed its estimates for global oil supply as ongoing conflicts in the Middle East and Russia take a renewed toll on production.",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-11/iea-cuts-estimates-for-global-oil-supply-on-mideast-russia-wars",
+     "source": "Bloomberg",
+     "weight": 3,
+     "published": "2026-12-11T09:00:00+00:00",
+     "image": "",
+     "uid": "d4767f79feef"
+    },
+    {
+     "title": "IEA dims hopes for a 2027 oil supply rebound as tanker attacks threaten recovery",
+     "summary": "The IEA cut its 2027 global oil supply forecast by 1.3 million barrels per day, citing rising security risks and a lack of OPEC+ production targets.",
+     "link": "https://www.cnbc.com/2026/12/11/iea-oil-supply-demand-iran-russia-prices.html",
+     "source": "CNBC",
+     "weight": 2,
+     "published": "2026-12-11T10:32:28+00:00",
+     "image": "",
+     "uid": "f93becede667"
+    }
+   ],
+   "topic": "Petrolio crolla: Brent sotto 85 dollari, speranze di de-escalation con l'Iran",
+   "reason": "Il Brent cala del 4% e scende ai minimi da agosto, perché si spera in una de-escalation con l'Iran dopo il cambio di governo in Israele, mentre l'IEA taglia le stime sull'offerta: effetti diretti su carburanti e bollette in Italia.",
+   "message_id": 326,
+   "chat": "1286321102",
+   "created": "2026-12-11T11:32:25.188625+00:00"
   }
  }
 }
