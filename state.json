@@ -214,7 +214,8 @@
   ],
   "2026-12-11": [
    "07:30",
-   "12:30"
+   "12:30",
+   "18:00"
   ]
  },
  "last_refresh": "",
@@ -285,6 +286,65 @@
    "message_id": 326,
    "chat": "1286321102",
    "created": "2026-12-11T11:32:25.188625+00:00"
+  },
+  "1800327ef0": {
+   "main": {
+    "title": "Eisenkot pledges a ‘new chapter for Israel’ as world leaders welcome his rise to power",
+    "summary": "Israel’s new Prime Minister Gadi Eisenkot has promised to lead the country in a new direction after narrowly defeating Benjamin Netanyahu in a parliamentary vote. However, the former army general acknowledged that Israel remains deeply divided and that political change may take time.",
+    "link": "https://www.euronews.com/2026/12/11/eisenkot-pledges-a-new-chapter-for-israel-as-world-leaders-welcome-his-rise-to-power",
+    "source": "Euronews",
+    "weight": 2,
+    "published": "2026-12-11T16:17:59+00:00",
+    "image": "",
+    "uid": "1e47f8f4cf68"
+   },
+   "related": [
+    {
+     "title": "Who is Gadi Eisenkot, Israel’s new prime minister?",
+     "summary": "Former military chief Gadi Eisenkot is Israel’s new prime minister, replacing Benjamin Netanyahu after a narrow Knesset vote.",
+     "link": "https://www.cnbc.com/2026/12/11/gadi-eisenkot-israel-prime-minister.html",
+     "source": "CNBC",
+     "weight": 2,
+     "published": "2026-12-11T14:28:19+00:00",
+     "image": "",
+     "uid": "67702fe84c2e"
+    },
+    {
+     "title": "US officials optimistic about post-Netanyahu Israel",
+     "summary": "Gadi Eisenkot vows to implement Trump’s peace plan for Gaza and work with Arab citizens",
+     "link": "https://www.ft.com/content/eb7bea37-42cb-4fb6-8fc5-2e4dd6c1112c?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "weight": 3,
+     "published": "2026-12-11T16:23:09+00:00",
+     "image": "",
+     "uid": "c961b0d540b0"
+    },
+    {
+     "title": "Jerusalem Daily: Eisenkot Takes Power in Israel",
+     "summary": "Gadi Eisenkot becomes Israel’s new prime minister, ending Benjamin Netanyahu’s long grip on power.",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/aje-onl-nf_yt-dnrbltn-261211-takieddiner-jerusalem_daily-111226?traffic_source=rss",
+     "source": "Al Jazeera",
+     "weight": 2,
+     "published": "2026-12-11T16:22:34+00:00",
+     "image": "",
+     "uid": "9ff7ca3f9bb3"
+    },
+    {
+     "title": "Eisenkot's coalition: United against Netanyahu, but divided on what comes next?",
+     "summary": "Gadi Eisenkot's rise to power marks the end of Benjamin Netanyahu's long tenure as prime minister and the formation of a new Israeli government. But beyond their shared opposition to Netanyahu, what do the members of Eisenkot's coalition actually have in common? And will that be enough to govern effectively? FRANCE 24 spoke to Udi Sommer, Professor of Political Science at Tel Aviv University and founding head of the Barak Leadership Center.",
+     "link": "https://www.france24.com/en/video/20261211-eisenkot-s-coalition-united-against-netanyahu-but-divided-on-what-comes-next",
+     "source": "France 24",
+     "weight": 2,
+     "published": "2026-12-11T16:58:28+00:00",
+     "image": "https://s.france24.com/media/display/71fa9814-f580-11f1-a727-f7e012e49acf/w:1024/p:16x9/EN-20261211-141007-141743-CS.jpg",
+     "uid": "e89a5b795477"
+    }
+   ],
+   "topic": "Eisenkot nuovo premier di Israele, fine dell'era Netanyahu",
+   "reason": "Netanyahu cade dopo un lungo periodo al potere ed Eisenkot diventa premier: è uno sviluppo storico, rispetto ai colloqui già trattati, che può cambiare la politica su Gaza, Cisgiordania e Medio Oriente, e ne parlano tutte le principali testate.",
+   "message_id": 327,
+   "chat": "1286321102",
+   "created": "2026-12-11T17:00:33.239712+00:00"
   }
  }
 }
