@@ -214,7 +214,8 @@
   ],
   "2026-12-12": [
    "07:30",
-   "12:30"
+   "12:30",
+   "18:00"
   ]
  },
  "last_refresh": "",
@@ -285,6 +286,65 @@
    "message_id": 330,
    "chat": "1286321102",
    "created": "2026-12-12T11:31:18.139977+00:00"
+  },
+  "1801288f5c": {
+   "main": {
+    "title": "Belgian Prime Minister Resigns as Budget Woes Topple Government",
+    "summary": "The Belgian king accepted Bart De Wever’s resignation on Saturday afternoon, plunging the country into political turmoil.",
+    "link": "https://www.nytimes.com/2026/12/12/world/europe/belgium-prime-minister-bart-de-dewever-resigns.html",
+    "source": "New York Times",
+    "weight": 3,
+    "published": "2026-12-12T16:45:24+00:00",
+    "image": "https://static01.nyt.com/images/2026/12/12/multimedia/12int-belgium-resign-bhjm/12int-belgium-resign-bhjm-mediumSquareAt3X.jpg",
+    "uid": "7081c3f50cea"
+   },
+   "related": [
+    {
+     "title": "Belgium's prime minister resigns after failed budget negotiations",
+     "summary": "Bart De Wever quits after months of failed negotiations over the country's budget.",
+     "link": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "weight": 3,
+     "published": "2026-12-12T16:41:05+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fff/live/a12ce590-f640-11f1-833f-a5afe60d6389.jpg",
+     "uid": "7f0b6e7073ea"
+    },
+    {
+     "title": "Belgium government collapses, PM resigns after budget talks fail",
+     "summary": "⁠Belgian Prime Minister Bart De Wever has resigned, the Royal Palace announced Saturday, amid disagreements within his five-party coalition government over next year’s budget. Belgium is one of the most indebted countries in the European Union, along with France and Italy.",
+     "link": "https://www.france24.com/en/europe/20261212-belgium-government-collapses-pm-resigns-after-budget-talks-fail",
+     "source": "France 24",
+     "weight": 2,
+     "published": "2026-12-12T15:04:37+00:00",
+     "image": "https://s.france24.com/media/display/0736adec-f639-11f1-af64-af8654021c81/w:1024/p:16x9/2026-12-12T112010Z-95139585-RC2HENAV4LLH-RTRMADP-3-BELGIUM-GOVERNMENT-DE-WEVER.jpg",
+     "uid": "4c3c66da3f68"
+    },
+    {
+     "title": "Belgian government collapses as king accepts PM Bart de Wever's resignation",
+     "summary": "De Wever has previously offered to quit over the failure to thrash out a new budget with his coalition partners, but Belgium's King Philippe rejected that and the premier gave himself until the end of the year to strike a deal.",
+     "link": "https://www.euronews.com/2026/12/12/belgian-government-collapses-as-king-accepts-pm-bart-de-wevers-resignation",
+     "source": "Euronews",
+     "weight": 2,
+     "published": "2026-12-12T14:56:00+00:00",
+     "image": "",
+     "uid": "62fdb4f9bc79"
+    },
+    {
+     "title": "Belgian government collapses over budget crisis",
+     "summary": "Prime Minister Bart De Wever’s resignation is accepted by King Philippe",
+     "link": "https://www.ft.com/content/4831a656-c292-4b6c-a62f-19fd80bd7f30?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "weight": 3,
+     "published": "2026-12-12T14:19:49+00:00",
+     "image": "",
+     "uid": "8c8c0d1c59b7"
+    }
+   ],
+   "topic": "Belgio, cade il governo: si dimette il premier De Wever",
+   "reason": "È una notizia fresca, ripresa da quasi tutte le testate: in un Paese fondatore e molto indebitato, dove ha sede l'UE, il governo cade sul bilancio e si apre una crisi politica.",
+   "message_id": 331,
+   "chat": "1286321102",
+   "created": "2026-12-12T17:01:29.331247+00:00"
   }
  }
 }
