@@ -213,7 +213,8 @@
    "21:00"
   ],
   "2026-12-12": [
-   "07:30"
+   "07:30",
+   "12:30"
   ]
  },
  "last_refresh": "",
@@ -284,6 +285,65 @@
    "message_id": 329,
    "chat": "1286321102",
    "created": "2026-12-12T06:31:26.438139+00:00"
+  },
+  "123117e30a": {
+   "main": {
+    "title": "Serbia: esplosione in fabbrica, un morto oltre mille feriti. Non esclusa ipotesi del sabotaggio. Incendio in un’altra azienda della difesa",
+    "summary": "L’esplosione nello stabilimento chimico e della difesa di Prva Iskra , avvenuta nelle prime ore di sabato 12 dicembre, ha provocato alcuni morti e almeno 700 feriti. Lo ha dichiarato il...",
+    "link": "https://www.ilsole24ore.com/art/serbia-esplosione-fabbrica-300-feriti-ricoverati-ospedali-belgrado-AJAITzjC",
+    "source": "Il Sole 24 Ore",
+    "weight": 2,
+    "published": "2026-12-12T06:54:00+00:00",
+    "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/13/Immagini/Ritagli/2026-12-12T064812Z_262694222_RC266PA8BOIA_RTRMADP_5_SERBIA-BLAST-U71100822338LOr-1440x752@IlSole24Ore-Web.JPG",
+    "uid": "71c421ff87ea"
+   },
+   "related": [
+    {
+     "title": "Almeno un morto e oltre 700 feriti in esplosioni fabbrica esplosivi Serbia",
+     "summary": "E' rimasto ucciso un vigile del fuoco",
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/12/almeno-un-morto-e-oltre-700-feriti-in-esplosioni-fabbrica-esplosivi-serbia_e2b39bbb-589f-42ee-8ead-c3edcf0dd49f.html",
+     "source": "ANSA",
+     "weight": 2,
+     "published": "2026-12-12T10:44:42+00:00",
+     "image": "",
+     "uid": "a75cf5ae9b63"
+    },
+    {
+     "title": "Serbia, 'non escludiamo possibilità sabotaggio in esplosioni fabbrica'",
+     "summary": "Lo ha detto il ministro della Difesa serbo Bratislav Gasic",
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/12/serbia-non-escludiamo-possibilita-sabotaggio-in-esplosioni-fabbrica_249540bf-fbc9-4094-9bec-d46ecc54a478.html",
+     "source": "ANSA",
+     "weight": 2,
+     "published": "2026-12-12T10:45:20+00:00",
+     "image": "",
+     "uid": "cec3660f5eaf"
+    },
+    {
+     "title": "Huge blast at a Serbian explosives factory causes fatalities and injures hundreds",
+     "summary": "A huge blast early Saturday at an explosives factory near the Serbian capital Belgrade caused fatalities, injured hundreds, damaged houses and forced the evacuation of residents. At least one firefighter was killed and more than 600 people injured, according to Serbian officials. FRANCE 24's Laurent Rouy reports from Belgrade.",
+     "link": "https://www.france24.com/en/video/20261212-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds",
+     "source": "France 24",
+     "weight": 2,
+     "published": "2026-12-12T08:36:07+00:00",
+     "image": "https://s.france24.com/media/display/57532668-f605-11f1-8d91-af8654021c81/w:1024/p:16x9/EN-20261212-090152-090521-CS.jpg",
+     "uid": "12d147fe2e70"
+    },
+    {
+     "title": "Hundreds injured in blast at explosives factory in Serbia",
+     "summary": "“There is hardly a house that hasn't been damaged” in the town of Bariç, near Belgrade, a Serbian official said.",
+     "link": "https://www.politico.eu/article/explosion-factory-serbia-prva-iskra/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+     "source": "Politico Europe",
+     "weight": 2,
+     "published": "2026-12-12T10:48:55+00:00",
+     "image": "",
+     "uid": "08b81b3f1912"
+    }
+   ],
+   "topic": "Esplosioni fabbrica esplosivi Prva Iskra in Serbia, ipotesi sabotaggio",
+   "reason": "È la notizia più ripresa dalle testate: in una fabbrica della difesa alle porte di Belgrado si contano morti e oltre 700 feriti, il ministro della Difesa non esclude il sabotaggio e c'è stato un secondo incendio in un'altra azienda del settore.",
+   "message_id": 330,
+   "chat": "1286321102",
+   "created": "2026-12-12T11:31:18.139977+00:00"
   }
  }
 }
