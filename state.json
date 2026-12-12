@@ -215,7 +215,8 @@
   "2026-12-12": [
    "07:30",
    "12:30",
-   "18:00"
+   "18:00",
+   "21:00"
   ]
  },
  "last_refresh": "",
@@ -286,6 +287,65 @@
    "message_id": 331,
    "chat": "1286321102",
    "created": "2026-12-12T17:01:29.331247+00:00"
+  },
+  "2102226b47": {
+   "main": {
+    "title": "11 dead and over 1,700 injured in Serbian arms factory explosions",
+    "summary": "Authorities are investigating potential sabotage as incident devastates small town south-west of Belgrade",
+    "link": "https://www.ft.com/content/6ef8e7a7-37ca-4677-ae57-76dec6e21fd8?syn-25a6b1a6=1",
+    "source": "Financial Times",
+    "weight": 3,
+    "published": "2026-12-12T19:31:01+00:00",
+    "image": "",
+    "uid": "90a249f346b2"
+   },
+   "related": [
+    {
+     "title": "Blasts at Serbian Explosives Factory Kill at Least 11 and Injure Hundreds",
+     "summary": "It was not immediately clear what caused the huge multiple explosions at a TNT plant near Belgrade, but officials said that sabotage could yet not be ruled out.",
+     "link": "https://www.nytimes.com/2026/12/12/world/europe/serbia-explosives-factory-disaster.html",
+     "source": "New York Times",
+     "weight": 3,
+     "published": "2026-12-12T19:41:30+00:00",
+     "image": "https://static01.nyt.com/images/2026/12/13/multimedia/12serbia-explosion-live-header-carr/13serbia-explosion-live-header-start-pjhv-mediumSquareAt3X.jpg",
+     "uid": "161660ef1c11"
+    },
+    {
+     "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
+     "summary": "Three days of national mourning have been declared after the overnight explosion in Barič near Belgrade.",
+     "link": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "weight": 3,
+     "published": "2026-12-12T18:15:40+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3991/live/2af04c00-f64a-11f1-a177-cdd300155b36.jpg",
+     "uid": "cfde6d67e7ca"
+    },
+    {
+     "title": "Wsj, gli esplosivi della fabbrica servono a munizioni esportate in Ucraina",
+     "summary": "Nel 2026 una dozzina di incendi a aziende armi in Europa, 4 attribuiti ai servizi russi",
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/12/wsj-gli-esplosivi-della-fabbrica-servono-a-munizioni-esportate-in-ucraina_08ccfb8e-152a-471a-bcee-07a94b00934e.html",
+     "source": "ANSA",
+     "weight": 2,
+     "published": "2026-12-12T14:57:05+00:00",
+     "image": "",
+     "uid": "093c87ed6448"
+    },
+    {
+     "title": "Serbian Authorities Are Not Ruling Out Sabotage as Possible Cause of Explosion",
+     "summary": "Serbian officials have not yet narrowed down the possible causes of the fatal explosion. “The responsibility of every individual must be established, without exception,” the defense minister said.",
+     "link": "https://www.nytimes.com/2026/12/12/world/europe/serbia-explosion-belgrade-cause.html",
+     "source": "New York Times",
+     "weight": 3,
+     "published": "2026-12-12T15:32:22+00:00",
+     "image": "https://static01.nyt.com/images/2026/12/12/multimedia/12serbia-explosion-europe-jcpl/12serbia-explosion-europe-jcpl-mediumSquareAt3X.jpg",
+     "uid": "7ed7d03b3a46"
+    }
+   ],
+   "topic": "Serbia, esplosioni nella fabbrica di esplosivi vicino Belgrado: ipotesi sabotaggio",
+   "reason": "Ne parlano quasi tutte le testate: 11 morti e oltre 1.700 feriti, non si esclude il sabotaggio, la fabbrica sarebbe legata a munizioni esportate in Ucraina e in Europa ci sono stati altri incendi in aziende di armi, alcuni attribuiti ai servizi russi.",
+   "message_id": 332,
+   "chat": "1286321102",
+   "created": "2026-12-12T20:02:22.562599+00:00"
   }
  }
 }
