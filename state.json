@@ -212,7 +212,9 @@
    "18:00",
    "21:00"
   ],
-  "2026-12-12": []
+  "2026-12-12": [
+   "07:30"
+  ]
  },
  "last_refresh": "",
  "paused": false,
@@ -223,5 +225,65 @@
   "135194270"
  ],
  "awaiting_fix": {},
- "proposals": {}
+ "proposals": {
+  "073125ec4d": {
+   "main": {
+    "title": "Trump and Putin Announce Holiday Cease-Fire in Ukraine War",
+    "summary": "The Kremlin and President Trump also announced a temporary holiday cease-fire in Ukraine and details of a large prisoner swap. Ukraine’s president, Volodymyr Zelensky, said he supports the pause in fighting.",
+    "link": "https://www.nytimes.com/2026/12/11/world/europe/trump-putin-russian-journalist-ceasefire.html",
+    "source": "New York Times",
+    "weight": 3,
+    "published": "2026-12-11T21:05:26+00:00",
+    "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11int-putin-trump-jhkl/11int-putin-trump-jhkl-mediumSquareAt3X.jpg",
+    "uid": "5fa1b66d1e6b"
+   },
+   "related": [
+    {
+     "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+     "summary": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.",
+     "link": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "weight": 3,
+     "published": "2026-12-12T06:02:14+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1695/live/1d56ed30-f59e-11f1-9963-4b3a7197140e.jpg",
+     "uid": "620ce8dfad01"
+    },
+    {
+     "title": "Trump, Putin and Zelenskyy agree to Ukraine ‘holiday ceasefire’",
+     "summary": "US president says Russian leader to pause fighting after ‘productive’ phone call",
+     "link": "https://www.ft.com/content/1f659276-6b8d-47a9-8eab-72d02a3b3b73?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "weight": 3,
+     "published": "2026-12-11T23:30:33+00:00",
+     "image": "",
+     "uid": "426d36dfc570"
+    },
+    {
+     "title": "Zelensky says proposed holiday ceasefires an opportunity to 'negotiate a lasting peace'",
+     "summary": "Ukrainian President Volodymyr Zelensky on Friday said that he backed a pair of holiday ceasefires announced by the Kremlin and US President Donald Trump, marking a modest step forward in Trump’s attempts to wind down fighting in Ukraine. Zelensky added that the truce was \"a good opportunity to stop the war and negotiate a lasting peace\".",
+     "link": "https://www.france24.com/en/europe/20261211-zelensky-says-proposed-holiday-ceasefires-an-opportunity-to-negotiate-a-lasting-peace",
+     "source": "France 24",
+     "weight": 2,
+     "published": "2026-12-11T21:50:24+00:00",
+     "image": "https://s.france24.com/media/display/3be3ad8c-f5a9-11f1-a5ba-af8654021c81/w:1024/p:16x9/2026-12-08T105505Z-1825930482-RC2M3PA6JFXC-RTRMADP-3-UKRAINE-CRISIS-FINLAND.jpg",
+     "uid": "5e3623f69890"
+    },
+    {
+     "title": "Russia, Ukraine agree to Trump-mediated holiday ceasefires",
+     "summary": "US President Donald Trump says Russia has agreed to two holiday ceasefires. Ukraine has backed the proposals.",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/russia-ukraine-agree-to-trump-mediated-holiday-ceasefires?traffic_source=rss",
+     "source": "Al Jazeera",
+     "weight": 2,
+     "published": "2026-12-12T04:05:40+00:00",
+     "image": "",
+     "uid": "faf9457727ed"
+    }
+   ],
+   "topic": "Tregue di Natale e Capodanno in Ucraina mediate da Trump, scambio di prigionieri",
+   "reason": "È il primo accordo di cessate il fuoco tra Russia e Ucraina sostenuto da entrambe le parti, è ripreso da tutte le principali testate e pesa direttamente sulla sicurezza europea.",
+   "message_id": 329,
+   "chat": "1286321102",
+   "created": "2026-12-12T06:31:26.438139+00:00"
+  }
+ }
 }
