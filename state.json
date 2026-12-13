@@ -227,55 +227,6 @@
  ],
  "awaiting_fix": {},
  "proposals": {
-  "0730225ad4": {
-   "main": {
-    "title": "Trump accuses Zelenskyy of obstructing peace efforts in tense call",
-    "summary": "US president urges Ukrainian counterpart to travel to Moscow for direct negotiations with Vladimir Putin in 50-minute call between the leaders",
-    "link": "https://www.ft.com/content/2c8f0854-29f2-4970-a6c3-2870a58c8722?syn-25a6b1a6=1",
-    "source": "Financial Times",
-    "weight": 3,
-    "published": "2026-12-12T20:40:15+00:00",
-    "image": "",
-    "uid": "7bc7be3231a7"
-   },
-   "related": [
-    {
-     "title": "Trump claims Putin 'will stop' escalating Ukraine war, urges Zelensky to go to Moscow for talks",
-     "summary": "US President Donald Trump insisted on Saturday that his Russian counterpart Vladimir Putin would “stop” the escalation of the Ukraine war, a day after Russian strikes on civilian buses killed 25 people. Trump said he urged Ukrainian President Volodymyr Zelensky to travel to Moscow for peace negociations in a tense phone call between the two leaders, the Financial Times reported.",
-     "link": "https://www.france24.com/en/europe/20261212-trump-urges-zelensky-to-go-to-moscow-for-talks-claims-putin-will-stop-escalating-ukraine-war",
-     "source": "France 24",
-     "weight": 2,
-     "published": "2026-12-12T20:45:50+00:00",
-     "image": "https://s.france24.com/media/display/6755f4ec-f587-11f1-a9d2-f7e012e49acf/w:1024/p:16x9/AFP-20261210-E24Q6ZX-v1-HighRes-776604130.jpg",
-     "uid": "125019e4d655"
-    },
-    {
-     "title": "Trump, 'Zelensky deve trovare un accordo, Putin più propenso'",
-     "summary": "Il presidente Usa sulla telefonata con l'omologo ucraino: 'Sta perdendo il Paese'",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/13/trump-zelensky-deve-trovare-un-accordo-putin-piu-propenso_154c9589-beb7-4362-b97a-9d7c9a6dd336.html",
-     "source": "ANSA",
-     "weight": 2,
-     "published": "2026-12-13T02:57:57+00:00",
-     "image": "",
-     "uid": "31f398853cef"
-    },
-    {
-     "title": "Trump urges Zelenskyy to make deal to end Ukraine war",
-     "summary": "US President Donald Trump urged Ukrainian President Volodymyr Zelenskyy to reach a peace deal with Russia.",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/12-12-clip-trump-zelenskyy-ukraine-war-peace-deal?traffic_source=rss",
-     "source": "Al Jazeera",
-     "weight": 2,
-     "published": "2026-12-12T21:35:21+00:00",
-     "image": "",
-     "uid": "1ccb91829c2d"
-    }
-   ],
-   "topic": "Telefonata tesa Trump-Zelensky: 'vai a Mosca a trattare con Putin'",
-   "reason": "Svolta di pressione USA su Kiev per la pace con la Russia, ripresa da FT, France 24, ANSA e Al Jazeera, alla vigilia del G20 di Miami da cui Zelensky è escluso: conseguenze dirette sulla sicurezza europea.",
-   "message_id": 333,
-   "chat": "1286321102",
-   "created": "2026-12-13T06:30:22.684507+00:00"
-  },
   "1232337326": {
    "main": {
     "title": "What we know about the deadly Serbia factory blast",
