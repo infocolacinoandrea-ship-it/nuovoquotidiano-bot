@@ -213,7 +213,8 @@
    "21:00"
   ],
   "2026-12-13": [
-   "07:30"
+   "07:30",
+   "12:30"
   ]
  },
  "last_refresh": "",
@@ -274,6 +275,65 @@
    "message_id": 333,
    "chat": "1286321102",
    "created": "2026-12-13T06:30:22.684507+00:00"
+  },
+  "1232337326": {
+   "main": {
+    "title": "What we know about the deadly Serbia factory blast",
+    "summary": "Authorities have not ruled out the possibility of sabotage triggering multiple explosions that killed 13 people and injured hundreds.",
+    "link": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "weight": 3,
+    "published": "2026-12-13T06:34:05+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a333/live/26ccfa20-f6e4-11f1-a177-cdd300155b36.jpg",
+    "uid": "b31ebd440d68"
+   },
+   "related": [
+    {
+     "title": "Smoke rises from site of Serbia blast as cause remains unclear",
+     "summary": "The blast killed 13 people and injured almost 1,800 others, with residents still not allowed to return to their homes.",
+     "link": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "weight": 3,
+     "published": "2026-12-13T10:38:08+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b22c/live/d0377320-f6e3-11f1-a177-cdd300155b36.jpg",
+     "uid": "3e613d0f3f58"
+    },
+    {
+     "title": "Serbian prosecutors probe deadly blast at explosives factory",
+     "summary": "As Serbia begins three days of mourning for victims, criminal prosecutors are looking for causes of Saturday's disaster. Possible sabotage cannot be ruled out, according to the country's caretaker defense minister.",
+     "link": "https://www.dw.com/en/serbian-prosecutors-probe-deadly-blast-at-explosives-factory/a-80211425?maca=en-rss-en-all-1573-rdf",
+     "source": "Deutsche Welle",
+     "weight": 2,
+     "published": "2026-12-13T08:44:00+00:00",
+     "image": "",
+     "uid": "6ea80ae6ecf9"
+    },
+    {
+     "title": "Sale a 13 il bilancio dei morti in Serbia, 2 corpi recuperati a Baric",
+     "summary": "Funzionario del ministero dell'Interno, due corpi ritrovati in alcune case vicine",
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/13/sale-a-13-il-bilancio-dei-morti-in-serbia-2-corpi-recuperati-a-baric_9a331b38-755f-4e4d-9434-27d2a35d233a.html",
+     "source": "ANSA",
+     "weight": 2,
+     "published": "2026-12-13T10:50:12+00:00",
+     "image": "",
+     "uid": "46d15af8ae2c"
+    },
+    {
+     "title": "Serbia begins national mourning after deadly factory blast",
+     "summary": "The cause of the explosion has yet to be determined. Caretaker Defence Minister Bratislav Gašić said he had not ruled out the \"possibility of sabotage.\"",
+     "link": "https://www.euronews.com/2026/12/13/serbia-begins-national-mourning-after-deadly-factory-blast",
+     "source": "Euronews",
+     "weight": 2,
+     "published": "2026-12-13T06:52:37+00:00",
+     "image": "",
+     "uid": "bfdbeadf90a9"
+    }
+   ],
+   "topic": "Serbia, esplosione nella fabbrica di esplosivi Prva Iskra: 13 morti, ipotesi sabotaggio",
+   "reason": "Disastro in Europa ripreso da tutte le principali testate: 13 morti e quasi 1.800 feriti in una fabbrica strategica per la difesa serba, con il ministro della Difesa che non esclude il sabotaggio.",
+   "message_id": 334,
+   "chat": "1286321102",
+   "created": "2026-12-13T11:32:33.695051+00:00"
   }
  }
 }
