@@ -224,65 +224,6 @@
  ],
  "awaiting_fix": {},
  "proposals": {
-  "180057e67a": {
-   "main": {
-    "title": "Israeli PM Eisenkot moves to establish state commission of inquiry into 7 October attacks",
-    "summary": "Eisenkot, who has vowed to \"write a new chapter for Israel,\" has said the public \"deserves to know what happened before, during and after\" the Hamas-led attacks.",
-    "link": "https://www.euronews.com/2026/12/13/israeli-pm-eisenkot-moves-to-establish-state-commission-of-inquiry-into-7-october-attacks",
-    "source": "Euronews",
-    "weight": 2,
-    "published": "2026-12-13T12:10:03+00:00",
-    "image": "",
-    "uid": "b43a7c5fe17a"
-   },
-   "related": [
-    {
-     "title": "Israel’s Eisenkot to establish inquiry into October 7 attack failures",
-     "summary": "The new prime minister campaigned on delivering an independent inquiry, which his predecessor Netanyahu had resisted.",
-     "link": "https://www.aljazeera.com/news/2026/12/13/israels-eisenkot-to-establish-inquiry-into-october-7-attack-failures?traffic_source=rss",
-     "source": "Al Jazeera",
-     "weight": 2,
-     "published": "2026-12-13T14:13:37+00:00",
-     "image": "",
-     "uid": "8a239ed43bb0"
-    },
-    {
-     "title": "Israeli PM Eisenkot to launch independent probe into October 7 attacks",
-     "summary": "New Israeli Prime Minister Gadi Eisenkot has promised to set up an independent state inquiry into the Hamas attack. His predecessor, Benjamin Netanyahu, long opposed such demands.",
-     "link": "https://www.dw.com/en/israeli-pm-eisenkot-to-launch-independent-probe-into-october-7-attacks/a-80213057?maca=en-rss-en-all-1573-rdf",
-     "source": "Deutsche Welle",
-     "weight": 2,
-     "published": "2026-12-13T15:57:00+00:00",
-     "image": "",
-     "uid": "6f02d3de3e31"
-    },
-    {
-     "title": "Israel to probe October 7 failures",
-     "summary": "Israeli Prime Minister Gadi Eisenkot says his new government will launch an inquiry into the security failures that led to the Hamas attacks of October 7. He plans to put the proposal to a vote at Monday’s cabinet meeting. His coalition partners had pledged to establish a state commission of inquiry within two weeks of Thursday’s swearing-in, following former Prime Minister Benjamin Netanyahu’s refusal to do so and his push for an alternative investigation criticised as politicised. An independe",
-     "link": "https://www.france24.com/en/israel-to-probe-october-7-failures",
-     "source": "France 24",
-     "weight": 2,
-     "published": "2026-12-13T13:46:15+00:00",
-     "image": "https://s.france24.com/media/display/fa8ed71a-f6f9-11f1-b83e-250d84a13695/w:1024/p:16x9/EN-20261213-140308-140357-CS.jpg",
-     "uid": "c5f84b45f88e"
-    },
-    {
-     "title": "Eisenkot, domani il governo approverà la commissione d'inchiesta sul 7 ottobre",
-     "summary": "Lo ha comunicato al presidente della Corte Suprema",
-     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/13/eisenkot-domani-il-governo-approvera-la-commissione-dinchiesta-sul-7-ottobre_555ae26b-5dd4-4211-9ed6-6fe5c1635c8e.html",
-     "source": "ANSA",
-     "weight": 2,
-     "published": "2026-12-13T10:51:52+00:00",
-     "image": "",
-     "uid": "1b97aa2166d7"
-    }
-   ],
-   "topic": "Israele, il premier Eisenkot avvia la commissione d'inchiesta sul 7 ottobre",
-   "reason": "Il nuovo governo Eisenkot avvia l'inchiesta che Netanyahu aveva sempre respinto: segna la svolta politica in Israele, ripresa da molte testate autorevoli, e va oltre i colloqui già trattati.",
-   "message_id": 335,
-   "chat": "1286321102",
-   "created": "2026-12-13T17:00:58.208538+00:00"
-  },
   "210220fe6b": {
    "main": {
     "title": "Burnham and Costa will not boycott Putin video call at G20 summit",
