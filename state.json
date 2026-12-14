@@ -215,7 +215,8 @@
   "2026-12-14": [
    "07:30",
    "12:30",
-   "18:00"
+   "18:00",
+   "21:00"
   ]
  },
  "last_refresh": "",
@@ -286,6 +287,65 @@
    "message_id": 339,
    "chat": "1286321102",
    "created": "2026-12-14T17:01:52.967930+00:00"
+  },
+  "210228c818": {
+   "main": {
+    "title": "ECB unveils new euro banknotes featuring rivers and birds to replace bridges and windows",
+    "summary": "The European Central Bank has picked a \"Rivers and birds\" design by Germany-based designers Gisela Goppel and Florian Toperngpong for the next euro banknotes. ECB President Christine Lagarde said it was the clear favourite among nearly 10 million voters. The notes are expected to be in use by 2030.",
+    "link": "https://www.euronews.com/2026/12/14/ecb-unveils-new-euro-banknotes-featuring-rivers-and-birds-to-replace-bridges-and-windows",
+    "source": "Euronews",
+    "weight": 2,
+    "published": "2026-12-14T17:17:53+00:00",
+    "image": "",
+    "uid": "db840588385a"
+   },
+   "related": [
+    {
+     "title": "I futuri euro col design 'fiumi e uccelli', la Bce ha deciso",
+     "summary": "Il verdetto dai sondaggi fra gli europei. Italia e Grecia erano per Leonardo e la Callas",
+     "link": "https://www.ansa.it/sito/notizie/economia/2026/12/14/bce-design-fiumi-e-uccelli-per-le-nuove-banconote-delleuro_84a09043-7f15-40e1-b13a-7f5eacf5d849.html",
+     "source": "ANSA",
+     "weight": 2,
+     "published": "2026-12-14T19:14:55+00:00",
+     "image": "",
+     "uid": "1888013de33b"
+    },
+    {
+     "title": "ECB presents new euro banknotes",
+     "summary": "The European Central Bank has unveiled the winning design for its future banknotes. The ECB says the new notes will be harder to counterfeit, more environmentally friendly and easier for the seeing impaired to recognize.",
+     "link": "https://www.dw.com/en/ecb-presents-new-euro-banknotes/a-80224077?maca=en-rss-en-all-1573-rdf",
+     "source": "Deutsche Welle",
+     "weight": 2,
+     "published": "2026-12-14T19:24:00+00:00",
+     "image": "",
+     "uid": "63ac7e27c956"
+    },
+    {
+     "title": "Euro, nuove banconote dal 2030: uccelli, fiumi e istituzioni europee protagonisti",
+     "summary": "La Bce presenta il design vincente con simboli di natura e unità europea, scelto da milioni di cittadini, e annuncia innovazioni tecnologiche e sostenibilità per la nuova serie",
+     "link": "https://www.ilsole24ore.com/art/euro-nuove-banconote-2030-uccelli-fiumi-e-istituzioni-europee-protagonisti-AJded3lC",
+     "source": "Il Sole 24 Ore",
+     "weight": 2,
+     "published": "2026-12-14T18:04:00+00:00",
+     "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/14/Immagini/Ritagli/nuove-banconote-Bce-U78285215275wgn-1440x752@IlSole24Ore-Web.jpg",
+     "uid": "4c4bfc7b823d"
+    },
+    {
+     "title": "Cash in Europe Gets a Makeover: It’s Gone to the Birds.",
+     "summary": "The next generation of the euro note, which first began circulating in 2002, will feature birds and rivers. The new bills will hit wallets in the 2030s.",
+     "link": "https://www.nytimes.com/2026/12/14/business/ecb-currency-euro.html",
+     "source": "New York Times",
+     "weight": 3,
+     "published": "2026-12-14T18:55:49+00:00",
+     "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14Biz-Europe-Banknotes-02-kmjg/14Biz-Europe-Banknotes-02-kmjg-mediumSquareAt3X.jpg",
+     "uid": "471709c39670"
+    }
+   ],
+   "topic": "BCE presenta le nuove banconote euro 'fiumi e uccelli'",
+   "reason": "È una decisione BCE nuova, ripresa da molte testate, che riguarda direttamente il portafoglio di tutti gli italiani e ha un aggancio italiano (Italia votava Leonardo e Callas), mentre il G20 è già stato proposto.",
+   "message_id": 340,
+   "chat": "1286321102",
+   "created": "2026-12-14T20:02:28.954642+00:00"
   }
  }
 }
