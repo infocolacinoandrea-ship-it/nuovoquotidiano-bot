@@ -227,65 +227,6 @@
  ],
  "awaiting_fix": {},
  "proposals": {
-  "0731319129": {
-   "main": {
-    "title": "China’s Xi warns EU against ‘de-Sinicising’ trade as G20 opens",
-    "summary": "Comments include rare acknowledgment of Beijing’s trade ‘imbalances’ with bloc",
-    "link": "https://www.ft.com/content/7d7e5e0d-dac2-463b-9b9c-aa9f3924976e?syn-25a6b1a6=1",
-    "source": "Financial Times",
-    "weight": 3,
-    "published": "2026-12-14T03:57:25+00:00",
-    "image": "",
-    "uid": "c2698ff91fd5"
-   },
-   "related": [
-    {
-     "title": "EU leaders press Xi for ‘tangible and lasting’ trade results ahead of G20 summit",
-     "summary": "European Union leaders Ursula von der Leyen and Antonio Costa called for “tangible and lasting results” on trade issues during talks with Chinese President Xi Jinping on Sunday ahead of the US-hosted G20 summit in Miami. The meeting came amid a fragile trade truce between Brussels and Beijing.",
-     "link": "https://www.france24.com/en/americas/20261214-eu-xi-trade-g20-summit",
-     "source": "France 24",
-     "weight": 2,
-     "published": "2026-12-14T01:14:10+00:00",
-     "image": "https://s.france24.com/media/display/fe7f8e1a-f4be-11f1-a0fb-af8654021c81/w:1024/p:16x9/b4129855fee454e0fa419f8f8ae48661ced7c627.jpg",
-     "uid": "c6ece48ceda2"
-    },
-    {
-     "title": "Xi ha in programma un incontro con Costa e von der Leyen",
-     "summary": "A margine del vertice del G20 a Miami",
-     "link": "https://www.ansa.it/sito/notizie/mondo/asia/2026/12/13/xi-ha-in-programma-un-incontro-con-costa-e-von-der-leyen_0734bebe-7674-4f0c-acdf-d52f06719f1e.html",
-     "source": "ANSA",
-     "weight": 2,
-     "published": "2026-12-13T22:48:59+00:00",
-     "image": "",
-     "uid": "d20808ca58da"
-    },
-    {
-     "title": "Trump urges ‘respect’ for Putin as UK vows to confront Russian leader at G20",
-     "summary": "US President Donald Trump will host G20 leaders, including Chinese President Xi Jinping, at his Miami golf club on Monday amid European unease over Russian President Vladimir Putin’s planned video appearance. British Prime Minister Andy Burnham said he would confront Putin over Russia’s invasion of Ukraine and demand a ceasefire.",
-     "link": "https://www.france24.com/en/americas/20261214-trump-calls-for-respect-for-putin-as-uk-vows-to-confront-russian-leader-at-g20",
-     "source": "France 24",
-     "weight": 2,
-     "published": "2026-12-14T00:20:38+00:00",
-     "image": "https://s.france24.com/media/display/9dc620e4-f76a-11f1-8f2d-efe0e62d6892/w:1024/p:16x9/AFP-20261214-E2EM8QX-v1-HighRes-UsSaudiPoliticsTrump.jpg",
-     "uid": "cb1cb982cc56"
-    },
-    {
-     "title": "World leaders prepare for G20 summit in Miami",
-     "summary": "US President Donald Trump is hosting world leaders for the G20 summit in Miami. The agenda is to steer it as an economic summit, but the wars in Iran and Ukraine and trade tensions are likely to dominate the talks.",
-     "link": "https://www.dw.com/en/world-leaders-prepare-for-g20-summit-in-miami/live-80214236?maca=en-rss-en-all-1573-rdf",
-     "source": "Deutsche Welle",
-     "weight": 2,
-     "published": "2026-12-14T01:51:00+00:00",
-     "image": "",
-     "uid": "f62e77783b8c"
-    }
-   ],
-   "topic": "G20 Miami: Xi avverte l'UE sul 'de-Sinicising' del commercio",
-   "reason": "Oggi si apre il G20 di Miami. Xi avverte l'UE contro la riduzione dei legami commerciali con la Cina e ammette gli squilibri. Von der Leyen e Costa chiedono risultati concreti: la partita tocca export e industria italiana.",
-   "message_id": 337,
-   "chat": "1286321102",
-   "created": "2026-12-14T06:31:31.385441+00:00"
-  },
   "12315058b7": {
    "main": {
     "title": "Israel's new government approves long-awaited October 7 inquiry",
