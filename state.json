@@ -228,65 +228,6 @@
  ],
  "awaiting_fix": {},
  "proposals": {
-  "12315058b7": {
-   "main": {
-    "title": "Israel's new government approves long-awaited October 7 inquiry",
-    "summary": "Israel's new government voted on Monday to launch an independent state investigation into the failures that led to one of the country's worst security breaches three years ago, ​a step resisted by Benjamin Netanyahu's cabinet in power at the time. The investigation into the security failures that preceded the October 7 2023 attack by Palestinian militant group Hamas on Israel, in which around 1,200 people were killed and 251 taken hostage to Gaza, could take years. FRANCE 24's Noga Tarnopolsky r",
-    "link": "https://www.france24.com/en/video/20261214-israel-s-new-government-approves-long-awaited-october-7-inquiry",
-    "source": "France 24",
-    "weight": 2,
-    "published": "2026-12-14T11:21:53+00:00",
-    "image": "https://s.france24.com/media/display/6d8ee376-f7af-11f1-9b29-2733bb4eb9ba/w:1024/p:16x9/EN-20261214-110531-111231-CS.jpg",
-    "uid": "2b742fae3608"
-   },
-   "related": [
-    {
-     "title": "Israel Launches Long-Anticipated Inquiry Into Oct. 7 Attacks",
-     "summary": "Prime Minister Gadi Eisenkot moved quickly to fulfill a top campaign promise. The investigation will examine, in part, Benjamin Netanyahu’s actions in office.",
-     "link": "https://www.nytimes.com/2026/12/14/world/middleeast/october-7-inquiry-israel-eisenkot.html",
-     "source": "New York Times",
-     "weight": 3,
-     "published": "2026-12-14T11:12:57+00:00",
-     "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14israel-enquiry-01-lvwz/14israel-enquiry-01-lvwz-mediumSquareAt3X.jpg",
-     "uid": "1f8ee09cb0db"
-    },
-    {
-     "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
-     "summary": "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.",
-     "link": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "weight": 3,
-     "published": "2026-12-14T11:03:53+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c46c/live/7ddf72e0-f7a0-11f1-a11e-7d1d67700488.jpg",
-     "uid": "8f43d572051f"
-    },
-    {
-     "title": "Israel’s Eisenkot sets up inquiry into October 7 security failures",
-     "summary": "New government pushes ahead with probe into lapses that preceded Hamas attack following years of resistance by Netanyahu",
-     "link": "https://www.ft.com/content/685f636a-68dd-4207-8f8d-432f89b419d0?syn-25a6b1a6=1",
-     "source": "Financial Times",
-     "weight": 3,
-     "published": "2026-12-14T10:44:53+00:00",
-     "image": "",
-     "uid": "ef0d04a5836b"
-    },
-    {
-     "title": "Israel's government backs state inquiry into 7 October 2023 security failures",
-     "summary": "The move reverses the position of Benjamin Netanyahu, who had refused to set up such an investigation while he was prime minister.",
-     "link": "https://www.euronews.com/2026/12/14/israels-government-backs-state-inquiry-into-october-7-security-failures",
-     "source": "Euronews",
-     "weight": 2,
-     "published": "2026-12-14T10:56:58+00:00",
-     "image": "",
-     "uid": "67b0887ba2ce"
-    }
-   ],
-   "topic": "Governo Eisenkot approva commissione d'inchiesta sul 7 ottobre",
-   "reason": "Il nuovo governo israeliano lancia la prima inchiesta di Stato sui fallimenti del 7 ottobre, che esaminerà anche l'operato di Netanyahu: ne parlano tutte le principali testate.",
-   "message_id": 338,
-   "chat": "1286321102",
-   "created": "2026-12-14T11:31:51.263316+00:00"
-  },
   "1801527e9e": {
    "main": {
     "title": "Trump opens G20 summit, urges peace deals in Iran, Ukraine",
