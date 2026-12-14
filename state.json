@@ -214,7 +214,8 @@
   ],
   "2026-12-14": [
    "07:30",
-   "12:30"
+   "12:30",
+   "18:00"
   ]
  },
  "last_refresh": "",
@@ -285,6 +286,65 @@
    "message_id": 338,
    "chat": "1286321102",
    "created": "2026-12-14T11:31:51.263316+00:00"
+  },
+  "1801527e9e": {
+   "main": {
+    "title": "Trump opens G20 summit, urges peace deals in Iran, Ukraine",
+    "summary": "As the G20 summit starts in Miami, US President Donald Trump said he would like to see peace deals for Iran and Ukraine \"done.\" Russia's Vladimir Putin is expected to join the talks remotely. DW has the latest.",
+    "link": "https://www.dw.com/en/trump-opens-g20-summit-urges-peace-deals-in-iran-ukraine/live-80214236?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "weight": 2,
+    "published": "2026-12-14T16:51:00+00:00",
+    "image": "",
+    "uid": "2aa09c20074b"
+   },
+   "related": [
+    {
+     "title": "Europe Tonight: G20 leaders clash over AI regulation and Putin’s virtual presence at Trump’s Florida resort",
+     "summary": "Trump hosts G20 leaders in Florida to discuss AI and cyber defence, but clashes erupt over AI regulation and Putin’s video attendance while Zelenskyy is excluded. Meanwhile, Spain’s outgoing PM Pedro Sánchez skips the summit for power-handover talks.",
+     "link": "https://www.euronews.com/2026/12/14/europe-tonight-g20-leaders-clash-over-ai-regulation-and-putins-virtual-presence-at-trumps-",
+     "source": "Euronews",
+     "weight": 2,
+     "published": "2026-12-14T17:00:37+00:00",
+     "image": "",
+     "uid": "4f3b10b1afad"
+    },
+    {
+     "title": "Live: Trump says G20 will discuss war, trade and peace in opening remarks",
+     "summary": "Global leaders gathered on Monday for two days of talks as part of this year's G20 summit hosted by US President Donald Trump in Miami, Florida. Russian President Vladimir Putin is set to address the summit remotely with talks centring on the governance of artificial intelligence, the war in Ukraine and trade. Follow our liveblog for all the latest developments.",
+     "link": "https://www.france24.com/en/americas/20261214-live-trump-hosts-g20-in-miami-putin-to-address-summit-remotely",
+     "source": "France 24",
+     "weight": 2,
+     "published": "2026-12-14T16:21:06+00:00",
+     "image": "https://s.france24.com/media/display/749d08c6-f7d9-11f1-a7ca-af8654021c81/w:1024/p:16x9/AP26348578908020.jpg",
+     "uid": "5cf40bd5ae51"
+    },
+    {
+     "title": "Trump, lavoro per la fine della guerra in Ucraina, 'ridicola'",
+     "summary": "'L'Iran non può avere l'arma nucleare'",
+     "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/14/trump-lavoro-per-la-fine-della-guerra-in-ucraina-ridicola_f588a298-2474-45af-a4ea-e4ac1c1c4ef7.html",
+     "source": "ANSA",
+     "weight": 2,
+     "published": "2026-12-14T16:33:10+00:00",
+     "image": "",
+     "uid": "887821573d61"
+    },
+    {
+     "title": "Trump pitches deal to refine US oil in China as G20 opens",
+     "summary": "Range of issues from AI regulation and cyber security to trade tensions and wars will be discussed at US president’s golf resort",
+     "link": "https://www.ft.com/content/7d55e808-1d68-4d2e-85e1-c3288b8e4f08?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "weight": 3,
+     "published": "2026-12-14T15:34:53+00:00",
+     "image": "",
+     "uid": "64f2b9195392"
+    }
+   ],
+   "topic": "G20 di Miami: Trump apre il vertice, Putin in video, Zelensky escluso",
+   "reason": "È il vertice dei leader mondiali in corso adesso, ripreso da tutte le principali testate: si parla di pace in Ucraina e Iran, di commercio, di regole sull'AI e di petrolio USA-Cina, con effetti diretti su Europa e Italia.",
+   "message_id": 339,
+   "chat": "1286321102",
+   "created": "2026-12-14T17:01:52.967930+00:00"
   }
  }
 }
