@@ -215,7 +215,8 @@
   "2026-12-15": [
    "07:30",
    "12:30",
-   "18:00"
+   "18:00",
+   "21:00"
   ]
  },
  "last_refresh": "",
@@ -256,6 +257,65 @@
    "message_id": 343,
    "chat": "1286321102",
    "created": "2026-12-15T17:02:08.000967+00:00"
+  },
+  "21001474f9": {
+   "main": {
+    "title": "G20 Live Updates: Russia Defends War Against Ukraine on Final Day of Summit",
+    "summary": "Global leaders at the Group of 20 gathering have sharply criticized Russia, calling for it to end the fighting. President Trump is set to dine with China’s leader, Xi Jinping, after the two-day event.",
+    "link": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit",
+    "source": "New York Times",
+    "weight": 3,
+    "published": "2026-12-15T19:56:32+00:00",
+    "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15g20-live-promo-1030am-jwvf/15g20-live-promo-1030am-jwvf-mediumSquareAt3X.jpg",
+    "uid": "f89c0e0fb68b"
+   },
+   "related": [
+    {
+     "title": "Comunicato G20, 'la risoluzione delle guerre necessaria per la crescita'",
+     "summary": "Nella nota, anche l'importanza di affrontare i rischi derivanti dalla super intelligenza",
+     "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/15/comunicato-g20-la-risoluzione-delle-guerre-necessaria-per-la-crescita_24f7b77e-9a8b-452b-b1d8-8061804ab764.html",
+     "source": "ANSA",
+     "weight": 2,
+     "published": "2026-12-15T19:58:00+00:00",
+     "image": "",
+     "uid": "03643f68da32"
+    },
+    {
+     "title": "Lavrov, gli Usa hanno respinto riferimento a Kiev nella dichiarazione del G20",
+     "summary": "Lo ha detto il ministro degli esteri russo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/15/lavrov-gli-usa-hanno-respinto-riferimento-a-kiev-nella-dichiarazione-del_e84abb25-fc4c-40cb-8953-92b6c05448d7.html",
+     "source": "ANSA",
+     "weight": 2,
+     "published": "2026-12-15T18:42:07+00:00",
+     "image": "",
+     "uid": "f00e17ab9516"
+    },
+    {
+     "title": "G20 : le fossé se creuse entre Trump et les Européens sur l’Ukraine",
+     "summary": "En invitant Vladimir Poutine à s’exprimer au G20, Donald Trump a placé le président russe au centre des attentions même s’il n’est apparu qu’en visioconférence. Il a pu justifier la poursuite de l’invasion de l’Ukraine. Les dirigeants européens, dont Emmanuel Macron, lui ont répondu que seul Moscou pouvait mettre fin à la guerre tandis que […]",
+     "link": "https://www.politico.eu/podcast/playbook-paris-podcast/g20-le-fosse-se-creuse-entre-trump-et-les-europeens-sur-lukraine/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+     "source": "Politico Europe",
+     "weight": 2,
+     "published": "2026-12-15T16:48:55+00:00",
+     "image": "",
+     "uid": "b08ec9aeecc8"
+    },
+    {
+     "title": "Rubio, Vance and Musk Party With Russia’s Lavrov at G20 Dinner Hosted by Trump",
+     "summary": "Russian officials circulated photos of Marco Rubio, JD Vance, Elon Musk and others partying with Sergey V. Lavrov at a Group of 20 dinner hosted by President Trump.",
+     "link": "https://www.nytimes.com/2026/12/15/us/politics/trump-rubio-vance-russia-g20-summit.html",
+     "source": "New York Times",
+     "weight": 3,
+     "published": "2026-12-15T19:56:31+00:00",
+     "image": "https://static01.nyt.com/images/2026/12/15/us/15g20-live-russia-rubio/15g20-live-russia-rubio-mediumSquareAt3X.png",
+     "uid": "14f7f7422b4f"
+    }
+   ],
+   "topic": "G20 Miami si chiude: frattura USA-Europa sull'Ucraina, Lavrov alla cena di Trump",
+   "reason": "È il vertice globale del giorno, ripreso da molte testate: gli europei attaccano Mosca, Lavrov dice che gli USA hanno respinto il riferimento a Kiev nel comunicato e Meloni prende posizione, con ricadute dirette sull'Italia e sulla guerra.",
+   "message_id": 344,
+   "chat": "1286321102",
+   "created": "2026-12-15T20:00:14.451522+00:00"
   }
  }
 }
