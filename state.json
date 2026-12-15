@@ -212,7 +212,9 @@
    "18:00",
    "21:00"
   ],
-  "2026-12-15": []
+  "2026-12-15": [
+   "07:30"
+  ]
  },
  "last_refresh": "",
  "paused": false,
@@ -223,5 +225,65 @@
   "135194270"
  ],
  "awaiting_fix": {},
- "proposals": {}
+ "proposals": {
+  "0730395cc7": {
+   "main": {
+    "title": "Putin Met With European Rebuke at G20 Over Ukraine",
+    "summary": "Russian President Vladimir Putin addressed G20 leaders via videolink, defending his actions in Ukraine and drawing rebukes from other leaders. European leaders, including Italian Prime Minister Giorgia Meloni and European Commission President Ursula von der Leyen, pushed back against Putin's argument. Bloomberg's Jon Herskovitz has more. (Source: Bloomberg)",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-15/putin-met-with-european-rebuke-at-g20-over-ukraine-video",
+    "source": "Bloomberg",
+    "weight": 3,
+    "published": "2026-12-15T05:49:22+00:00",
+    "image": "",
+    "uid": "20e2edfab53b"
+   },
+   "related": [
+    {
+     "title": "Putin’s appearance at G20 overshadows Trump’s Miami summit",
+     "summary": "Russian president’s hardline comments condemned by European leaders",
+     "link": "https://www.ft.com/content/a9ad3da2-286c-49b8-8b18-df141e93b50c?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "weight": 3,
+     "published": "2026-12-15T03:20:46+00:00",
+     "image": "",
+     "uid": "7a7facbb8508"
+    },
+    {
+     "title": "European leaders confront Putin over Ukraine war at G20 summit",
+     "summary": "European leaders confronted Russian President Vladimir Putin on Monday at the G20 summit in Miami, urging him to end the war in Ukraine after he defended Moscow’s invasion during a rare video address. US President Donald Trump pushed back against the criticism, saying Kyiv must also agree to a deal.",
+     "link": "https://www.france24.com/en/americas/20261215-european-leaders-confront-putin-over-ukraine-war-at-g20-summit",
+     "source": "France 24",
+     "weight": 2,
+     "published": "2026-12-15T00:55:58+00:00",
+     "image": "https://s.france24.com/media/display/9f5f6c84-f810-11f1-b75b-63c20a147f40/w:1024/p:16x9/AP26348613850797.jpg",
+     "uid": "1732c4ccc440"
+    },
+    {
+     "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+     "summary": "Tuesday is the final day of talks in Miami before the G20 presidency is handed to the UK for next year's event.",
+     "link": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "weight": 3,
+     "published": "2026-12-15T04:15:13+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/12cc/live/a45be200-f83b-11f1-aa6e-fb4b04ba0b85.jpg",
+     "uid": "9cfe54e076a7"
+    },
+    {
+     "title": "Divisions Over War in Ukraine Show as Putin Addresses G20 Summit",
+     "summary": "President Trump is holding the two-day meeting at his golf resort outside Miami. He is set to meet with China’s leader, Xi Jinping, and sign a trade agreement with Vietnam.",
+     "link": "https://www.nytimes.com/live/2026/12/14/us/trump-g20-summit",
+     "source": "New York Times",
+     "weight": 3,
+     "published": "2026-12-15T05:29:03+00:00",
+     "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14g20-live-promo8p-ghfk/14g20-live-promo8p-ghfk-mediumSquareAt3X.jpg",
+     "uid": "9049c6ef2772"
+    }
+   ],
+   "topic": "G20 Miami, Putin in video e scontro con i leader europei (Meloni) sull'Ucraina",
+   "reason": "Al G20 Putin difende l'invasione dell'Ucraina, Meloni e altri leader europei lo contestano e Trump risponde che \"bisogna essere in due\": la notizia, ripresa da moltissime testate, tocca direttamente l'Italia e mostra la frattura tra USA ed Europa.",
+   "message_id": 341,
+   "chat": "1286321102",
+   "created": "2026-12-15T06:30:40.226615+00:00"
+  }
+ }
 }
