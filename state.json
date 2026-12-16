@@ -224,35 +224,6 @@
  ],
  "awaiting_fix": {},
  "proposals": {
-  "1802074b97": {
-   "main": {
-    "title": "MEPs vote to scrap EU's 2035 combustion-engine ban",
-    "summary": "MEPs backed an even weaker emissions target than the one proposed by the European Commission, as concerns over the competitiveness of Europe's struggling car industry reshape the bloc's climate ambitions.",
-    "link": "https://www.euronews.com/2026/12/15/meps-vote-to-scrap-eus-2035-combustion-engine-ban",
-    "source": "Euronews",
-    "weight": 2,
-    "published": "2026-12-15T14:10:31+00:00",
-    "image": "",
-    "uid": "e2cac5266334"
-   },
-   "related": [
-    {
-     "title": "EU-Parlament stimmt für bedingte Lockerung des Verbrenner-Verbots",
-     "summary": "Mit dieser Entscheidung festigt das Parlament seine Verhandlungsposition zum Automobilpaket.",
-     "link": "https://www.politico.eu/article/eu-parlament-stimmt-fuer-bedingte-lockerung-des-verbrenner-verbots/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-     "source": "Politico Europe",
-     "weight": 2,
-     "published": "2026-12-15T14:04:37+00:00",
-     "image": "",
-     "uid": "dde2e4f2ca0a"
-    }
-   ],
-   "topic": "Parlamento UE vota per allentare lo stop ai motori termici dal 2035",
-   "reason": "Il voto che indebolisce lo stop UE alle auto a benzina e diesel dal 2035 tocca direttamente l'industria dell'auto italiana, il lavoro e chi deve comprare un'auto.",
-   "message_id": 343,
-   "chat": "1286321102",
-   "created": "2026-12-15T17:02:08.000967+00:00"
-  },
   "21001474f9": {
    "main": {
     "title": "G20 Live Updates: Russia Defends War Against Ukraine on Final Day of Summit",
