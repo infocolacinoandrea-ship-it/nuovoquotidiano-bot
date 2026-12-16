@@ -227,65 +227,6 @@
  ],
  "awaiting_fix": {},
  "proposals": {
-  "073227b7c7": {
-   "main": {
-    "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-    "summary": "The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation.",
-    "link": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "weight": 3,
-    "published": "2026-12-16T05:53:15+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2c68/live/891c5390-f8da-11f1-8709-8773894d26e4.jpg",
-    "uid": "e4dc0e06a922"
-   },
-   "related": [
-    {
-     "title": "G20 Live Updates: Trump Ends Summit With Criticism of Zelensky and Dinner With Xi",
-     "summary": "President Trump blamed the Ukrainian president for the ongoing war against Russia and said he would discuss “A.I. guidelines” with the Chinese leader.",
-     "link": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit",
-     "source": "New York Times",
-     "weight": 3,
-     "published": "2026-12-16T06:26:35+00:00",
-     "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15g20-live-promo730p-hmgj/15g20-live-promo730p-hmgj-mediumSquareAt3X.jpg",
-     "uid": "f89c0e0fb68b"
-    },
-    {
-     "title": "Trump says 'Putin wants to make a deal,' but Zelenskyy likely does not, as EU urges Moscow to end war",
-     "summary": "Speaking after the G20 summit in Florida, Trump described his assessment of Putin and Zelenskyy as a gut feeling and acknowledged he could be wrong.",
-     "link": "https://www.cnbc.com/2026/12/16/trump-zelenskyy-putin-russia-war.html",
-     "source": "CNBC",
-     "weight": 2,
-     "published": "2026-12-16T05:00:22+00:00",
-     "image": "",
-     "uid": "46368715f099"
-    },
-    {
-     "title": "‘The pure Trump show’: US rebuffs Ukraine in fractious G20 summit",
-     "summary": "Washington’s allies left fuming as president attacks Volodymyr Zelenskyy and American officials embrace Russia’s foreign minister",
-     "link": "https://www.ft.com/content/a48e3ec1-2ed8-470f-9516-ae628b0fdf6c?syn-25a6b1a6=1",
-     "source": "Financial Times",
-     "weight": 3,
-     "published": "2026-12-16T03:31:32+00:00",
-     "image": "",
-     "uid": "cc8670b7a2e7"
-    },
-    {
-     "title": "G20 declaration fails to mention ‘Ukraine’ for first time since full-scale war began",
-     "summary": "European leaders signed up to a statement that Vladimir Putin could accept, which referred to the war only indirectly through its impact on Black Sea trade.",
-     "link": "https://www.politico.eu/article/g20-declaration-fails-mention-ukraine/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-     "source": "Politico Europe",
-     "weight": 2,
-     "published": "2026-12-16T00:37:55+00:00",
-     "image": "",
-     "uid": "2632de5b0e1a"
-    }
-   ],
-   "topic": "G20 Miami: Trump attacca Zelensky, la dichiarazione finale non nomina l'Ucraina",
-   "reason": "Ne parlano molte testate autorevoli: alla chiusura del G20 Trump dà la colpa della guerra a Zelensky e per la prima volta la dichiarazione finale non nomina l'Ucraina, con una spaccatura evidente tra USA ed europei che tocca anche l'Italia.",
-   "message_id": 345,
-   "chat": "1286321102",
-   "created": "2026-12-16T06:32:28.199382+00:00"
-  },
   "12324543a5": {
    "main": {
     "title": "Bernd Lange: EU-India trade deal a 'strategic victory for Europe'",
