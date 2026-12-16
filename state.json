@@ -213,7 +213,8 @@
    "21:00"
   ],
   "2026-12-16": [
-   "07:30"
+   "07:30",
+   "12:30"
   ]
  },
  "last_refresh": "",
@@ -284,6 +285,45 @@
    "message_id": 345,
    "chat": "1286321102",
    "created": "2026-12-16T06:32:28.199382+00:00"
+  },
+  "12324543a5": {
+   "main": {
+    "title": "Bernd Lange: EU-India trade deal a 'strategic victory for Europe'",
+    "summary": "India and the 27 countries of the European Union are set today to sign the largest trade deal in the bloc's history.",
+    "link": "https://www.euronews.com/video/2026/12/16/bernd-lange-eu-india-trade-deal-a-strategic-victory-for-europe",
+    "source": "Euronews",
+    "weight": 2,
+    "published": "2026-12-16T10:21:37+00:00",
+    "image": "",
+    "uid": "4a3eac230b87"
+   },
+   "related": [
+    {
+     "title": "How EU-India trade deal will make chocolate and diamonds cheaper",
+     "summary": "How EU-India trade deal will make chocolate and diamonds cheaper",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/how-eu-india-trade-deal-will-make-chocolate-and-diamonds-cheaper?traffic_source=rss",
+     "source": "Al Jazeera",
+     "weight": 2,
+     "published": "2026-12-16T10:55:22+00:00",
+     "image": "",
+     "uid": "89b84e38e41d"
+    },
+    {
+     "title": "India’s PMI, Trade Deals Give RBI Room to Tackle High Inflation",
+     "summary": "India’s robust manufacturing activity and a flurry of trade agreements with some of the world’s largest economies this week have eased concerns about its growth outlook at a time when the central bank is poised to raise interest rates further, economists say.",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-16/india-s-pmi-trade-deals-give-rbi-room-to-tackle-high-inflation",
+     "source": "Bloomberg",
+     "weight": 3,
+     "published": "2026-12-16T10:12:17+00:00",
+     "image": "",
+     "uid": "3a26f0a81a96"
+    }
+   ],
+   "topic": "Firma accordo commerciale UE-India",
+   "reason": "Oggi UE e India firmano il più grande accordo commerciale della storia dell'Unione. Avrà effetti concreti su export, prezzi e imprese italiane.",
+   "message_id": 346,
+   "chat": "1286321102",
+   "created": "2026-12-16T11:32:45.737157+00:00"
   }
  }
 }
