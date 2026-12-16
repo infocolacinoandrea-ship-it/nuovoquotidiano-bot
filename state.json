@@ -215,7 +215,8 @@
   "2026-12-16": [
    "07:30",
    "12:30",
-   "18:00"
+   "18:00",
+   "21:00"
   ]
  },
  "last_refresh": "",
@@ -286,6 +287,45 @@
    "message_id": 347,
    "chat": "1286321102",
    "created": "2026-12-16T17:00:44.373287+00:00"
+  },
+  "210122a7a6": {
+   "main": {
+    "title": "Slittano i pagamenti ai fornitori, Stellantis crolla in Borsa",
+    "summary": "Secondo Bloomberg, sarebbero rinviati al 2027. L'azienda: 'Tagli alla produzione necessari'",
+    "link": "https://www.ansa.it/sito/notizie/economia/2026/12/16/slittano-i-pagamenti-ai-fornitori-stellantis-giu-in-borsa_eebe2a06-a7e1-448d-97a0-1594c234fdd4.html",
+    "source": "ANSA",
+    "weight": 2,
+    "published": "2026-12-16T18:37:27+00:00",
+    "image": "",
+    "uid": "3d3dd11f5481"
+   },
+   "related": [
+    {
+     "title": "Stellantis shares down 9% as payments to suppliers postponed after production stops",
+     "summary": "Stellantis slumps 9% on the Milan stock exchange after a Bloomberg report of supplier payments delayed to 2027, following stoppages at Melfi and Mirafiori. Unions and opposition demand government guarantees on jobs and future.",
+     "link": "https://www.euronews.com/2026/12/16/stellantis-shares-down-9-as-payments-to-suppliers-postponed-after-production-stops",
+     "source": "Euronews",
+     "weight": 2,
+     "published": "2026-12-16T18:28:18+00:00",
+     "image": "",
+     "uid": "22eb2b4082a6"
+    },
+    {
+     "title": "Borsa: Milano chiude in calo con l'Europa, scivolano Stellantis e Cucinelli",
+     "summary": "Brillante Stm, bene Unipol. Lo spread tra Btp e Bund a 103 punti",
+     "link": "https://www.ansa.it/sito/notizie/economia/2026/12/16/borsa-milano-chiude-in-calo-con-leuropa-scivolano-stellantis-e-cucinelli_ace3d02f-6d29-4f80-aca5-878621bdc160.html",
+     "source": "ANSA",
+     "weight": 2,
+     "published": "2026-12-16T17:11:54+00:00",
+     "image": "",
+     "uid": "2dca2d4dfcac"
+    }
+   ],
+   "topic": "Stellantis rinvia pagamenti fornitori al 2027, crollo in Borsa",
+   "reason": "Ricade direttamente sull'Italia: stop a Melfi e Mirafiori, fornitori senza pagamenti, titolo -9% a Milano e sindacati che chiedono garanzie sui posti di lavoro.",
+   "message_id": 348,
+   "chat": "1286321102",
+   "created": "2026-12-16T20:01:22.706784+00:00"
   }
  }
 }
