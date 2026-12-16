@@ -214,7 +214,8 @@
   ],
   "2026-12-16": [
    "07:30",
-   "12:30"
+   "12:30",
+   "18:00"
   ]
  },
  "last_refresh": "",
@@ -265,6 +266,65 @@
    "message_id": 346,
    "chat": "1286321102",
    "created": "2026-12-16T11:32:45.737157+00:00"
+  },
+  "1800435b6b": {
+   "main": {
+    "title": "Two UN peacekeepers killed by Israeli artillery fire in southern Syria, Guterres says",
+    "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN facility.",
+    "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "weight": 3,
+    "published": "2026-12-16T16:46:13+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/17a6/live/ed326f20-f963-11f1-86f1-6bc2a33d8627.jpg",
+    "uid": "2ebf4e5b55e0"
+   },
+   "related": [
+    {
+     "title": "UN peacekeepers from Nepal killed in Israeli strike in Syria",
+     "summary": "Israel's military confirmed that an artillery shell hit a United Nations facility in southern Syria, expressing regret over the \"unintended hit.\"",
+     "link": "https://www.dw.com/en/un-peacekeepers-from-nepal-killed-in-israeli-strike-in-syria/a-80243384?maca=en-rss-en-all-1573-rdf",
+     "source": "Deutsche Welle",
+     "weight": 2,
+     "published": "2026-12-16T16:30:00+00:00",
+     "image": "",
+     "uid": "a5719927904d"
+    },
+    {
+     "title": "Israeli says military 'inadvertently' hit UN post in Syria, killing two peacekeepers",
+     "summary": "Two UN peacekeepers from Nepal died on Wednesday after an Israeli military strike struck a UN post in southern Syria. Israel expressed regret over the incident, which it said happened \"inadvertently\" while Syria denounced it as a \"blatant attack\".",
+     "link": "https://www.france24.com/en/middle-east/20261216-israeli-says-military-inadvertently-hit-un-post-in-syria-killing-two-peacekeepers",
+     "source": "France 24",
+     "weight": 2,
+     "published": "2026-12-16T16:24:39+00:00",
+     "image": "https://s.france24.com/media/display/3e3ca394-f96a-11f1-8e91-216aed18483f/w:1024/p:16x9/AP26314637376492.jpg",
+     "uid": "c97b0f67427e"
+    },
+    {
+     "title": "Idf, colpita per errore struttura Onu sul monte Hermon, 2 morti",
+     "summary": "I due soldati erano di nazionalità nepalese",
+     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/16/idf-colpita-per-errore-struttura-onu-sul-monte-hermon-2-morti_992e5474-569b-4038-af0d-2c5af4be294f.html",
+     "source": "ANSA",
+     "weight": 2,
+     "published": "2026-12-16T15:28:48+00:00",
+     "image": "",
+     "uid": "e4e456b5ee91"
+    },
+    {
+     "title": "Siria, l’Idf colpisce «per errore» caschi blu nepalesi Onu: i morti salgono a tre",
+     "summary": "Una forza militare composta da caschi blu nepalesi sotto l’egida dell’Onu è stata colpita da fuoco d’artiglieria ’’sparato per errore’’, ha dichiarato l’Idf, nell’area del monte Hermon in Siria provocando...",
+     "link": "https://www.ilsole24ore.com/art/eisenkot-reprimeremo-violenze-razziste-contro-cittadini-arabi-AJJ1jynC",
+     "source": "Il Sole 24 Ore",
+     "weight": 2,
+     "published": "2026-12-16T14:56:00+00:00",
+     "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/17/Immagini/Ritagli/2026-12-05T173126Z_1048129123_RC2P1PAD4ER0_RTRMADP_5_ISRAEL-SYRIA-SECURITY-U87042402877Lpu-1440x752@IlSole24Ore-Web.JPG",
+     "uid": "6683ad054686"
+    }
+   ],
+   "topic": "Artiglieria israeliana uccide caschi blu ONU nepalesi in Siria",
+   "reason": "Ne parlano molte testate autorevoli. Israele ammette di aver colpito \"per errore\" una base ONU sul monte Hermon e l'ONU apre un'indagine: un fatto grave per le missioni di pace, in cui l'Italia è molto presente. Nota: i morti sono due per la maggior parte delle fonti, tre secondo Il Sole 24 Ore.",
+   "message_id": 347,
+   "chat": "1286321102",
+   "created": "2026-12-16T17:00:44.373287+00:00"
   }
  }
 }
