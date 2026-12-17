@@ -228,65 +228,6 @@
  ],
  "awaiting_fix": {},
  "proposals": {
-  "123239c215": {
-   "main": {
-    "title": "EU slaps TikTok with record €1.9 billion fine over addictive design",
-    "summary": "The Commission has also ordered TikTok to disable infinite scrolling and default video autoplay.",
-    "link": "https://www.politico.eu/article/eu-slaps-e1-9-billion-fine-on-tiktok-over-addictive-design/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-    "source": "Politico Europe",
-    "weight": 2,
-    "published": "2026-12-17T11:00:57+00:00",
-    "image": "",
-    "uid": "12a0a97dd15b"
-   },
-   "related": [
-    {
-     "title": "Scroll infinito e design compulsivo, maxi multa Ue a TikTok da 1,9 miliardi",
-     "summary": "Non ha valutato e mitigato i rischi per il benessere dei minori, piano entro maggio 2027",
-     "link": "https://www.ansa.it/sito/notizie/economia/2026/12/17/scroll-infinito-e-design-compulsivo-maxi-multa-ue-a-tiktok-da-19-miliardi_34e2aef4-1d1f-4eae-a0db-f4b44c0696fc.html",
-     "source": "ANSA",
-     "weight": 2,
-     "published": "2026-12-17T11:22:05+00:00",
-     "image": "",
-     "uid": "98c10e21a36d"
-    },
-    {
-     "title": "TikTok Fined a Record $2 Billion in Europe Over ‘Addictive Design’",
-     "summary": "The European Union said that the social media company had neglected the “harmful impact” of its app, especially on young people.",
-     "link": "https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html",
-     "source": "New York Times",
-     "weight": 3,
-     "published": "2026-12-17T11:08:20+00:00",
-     "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17biz-eu-tiktok-01-lkhw/17biz-eu-tiktok-01-lkhw-mediumSquareAt3X.jpg",
-     "uid": "1a351fceffac"
-    },
-    {
-     "title": "TikTok fined $2 billion by EU over ‘harmful’ addictive app design",
-     "summary": "The European Commission said that TikTok had breached its digital content rules.",
-     "link": "https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html",
-     "source": "CNBC",
-     "weight": 2,
-     "published": "2026-12-17T11:31:27+00:00",
-     "image": "",
-     "uid": "5b16ac180105"
-    },
-    {
-     "title": "La Commissione Ue multa TikTok: il design favorisce la dipendenza tra i minori",
-     "summary": "Bruxelles accusa TikTok di non aver adottato misure efficaci contro l’uso compulsivo, imponendo un piano di revisione entro maggio 2024 per tutelare il benessere degli utenti giovani",
-     "link": "https://www.ilsole24ore.com/art/la-commissione-ue-multa-tiktok-design-favorisce-dipendenza-i-minori-AJo2oioC",
-     "source": "Il Sole 24 Ore",
-     "weight": 2,
-     "published": "2026-12-17T11:06:00+00:00",
-     "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/18/Immagini/Ritagli/84e71e1053ff2894e5ac536ca2b0889e-U82652062283zyg-1440x752@IlSole24Ore-Web.jpg",
-     "uid": "88514fffc424"
-    }
-   ],
-   "topic": "UE multa record a TikTok per design che crea dipendenza",
-   "reason": "La notizia è ripresa da cinque testate autorevoli e ha effetti concreti per milioni di utenti italiani, soprattutto minori: secondo Politico Europe, Bruxelles ordina di disattivare lo scroll infinito e l'autoplay. La multa è di 1,9 miliardi di euro (2 miliardi di dollari per CNBC e NYT). Sulla scadenza del piano le fonti non coincidono: ANSA indica maggio 2027, Il Sole 24 Ore maggio 2024, probabilmente un refuso.",
-   "message_id": 350,
-   "chat": "1286321102",
-   "created": "2026-12-17T11:32:39.479034+00:00"
-  },
   "180219cd12": {
    "main": {
     "title": "La Bce alza i tassi di un quarto di punto al 2,75%",
