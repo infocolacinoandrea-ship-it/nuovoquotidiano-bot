@@ -212,7 +212,9 @@
    "18:00",
    "21:00"
   ],
-  "2026-12-17": []
+  "2026-12-17": [
+   "07:30"
+  ]
  },
  "last_refresh": "",
  "paused": false,
@@ -223,5 +225,24 @@
   "135194270"
  ],
  "awaiting_fix": {},
- "proposals": {}
+ "proposals": {
+  "073034e9d5": {
+   "main": {
+    "title": "EU appoints de Cos new head of European Central Bank",
+    "summary": "Spanish economist Pablo Hernandez de Cos will replace the departing Christine Lagarde as ECB president in February. De Cos is considered an advocate of a relatively loose monetary policy with lower interest rates.",
+    "link": "https://www.dw.com/en/eu-appoints-de-cos-new-head-of-european-central-bank/a-80246297?maca=en-rss-en-all-1573-rdf",
+    "source": "Deutsche Welle",
+    "weight": 2,
+    "published": "2026-12-17T00:38:00+00:00",
+    "image": "",
+    "uid": "149a1082d529"
+   },
+   "related": [],
+   "topic": "Pablo Hernández de Cos nominato presidente BCE al posto di Lagarde",
+   "reason": "Il cambio al vertice della BCE, con un presidente considerato favorevole a tassi più bassi, tocca direttamente mutui, risparmi e debito pubblico italiano.",
+   "message_id": 349,
+   "chat": "1286321102",
+   "created": "2026-12-17T06:30:34.542014+00:00"
+  }
+ }
 }
