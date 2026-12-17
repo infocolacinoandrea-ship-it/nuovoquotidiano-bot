@@ -214,7 +214,8 @@
   ],
   "2026-12-17": [
    "07:30",
-   "12:30"
+   "12:30",
+   "18:00"
   ]
  },
  "last_refresh": "",
@@ -285,6 +286,65 @@
    "message_id": 350,
    "chat": "1286321102",
    "created": "2026-12-17T11:32:39.479034+00:00"
+  },
+  "180219cd12": {
+   "main": {
+    "title": "La Bce alza i tassi di un quarto di punto al 2,75%",
+    "summary": "La decisione come da attese degli economisti, il Pil dell'area euro alzato all'1,1% per il 2026, inflazione al 3,1%. La BoE resta ferma al 4%",
+    "link": "https://www.ansa.it/sito/notizie/economia/2026/12/17/la-bce-alza-i-tassi-di-un-quarto-di-punto-al-275_524ab908-9b2e-42d2-abe3-474f757968fb.html",
+    "source": "ANSA",
+    "weight": 2,
+    "published": "2026-12-17T16:47:19+00:00",
+    "image": "",
+    "uid": "e141c46cdc0d"
+   },
+   "related": [
+    {
+     "title": "ECB raises interest rates a quarter point to 2.75%",
+     "summary": "Central bank revises up inflation forecasts despite sharp fall in energy prices",
+     "link": "https://www.ft.com/content/123215b3-f2d6-4384-893d-9215f625a83a?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "weight": 3,
+     "published": "2026-12-17T16:47:17+00:00",
+     "image": "",
+     "uid": "82b4a58cad8c"
+    },
+    {
+     "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
+     "summary": "In new staff macroeconomic projections, the ECB forecast inflation would average 3.1% in 2026 and 2027, not returning to its 2% target until 2029.",
+     "link": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+     "source": "CNBC",
+     "weight": 2,
+     "published": "2026-12-17T15:09:51+00:00",
+     "image": "",
+     "uid": "49687c54f018"
+    },
+    {
+     "title": "Lagarde defends ECB rate hike but warns of 'cloud of uncertainty'",
+     "summary": "The European Central Bank raises borrowing costs for the third time this year at Christine Lagarde's final meeting as president. She leaves her successor an energy shock that refuses to fade, a weaker euro, and stubborn inflation rates.",
+     "link": "https://www.euronews.com/2026/12/17/lagarde-defends-ecb-rate-hike-but-warns-of-cloud-of-uncertainty",
+     "source": "Euronews",
+     "weight": 2,
+     "published": "2026-12-17T15:27:21+00:00",
+     "image": "",
+     "uid": "46b1a80e1d8b"
+    },
+    {
+     "title": "Mutui e prestiti più cari, ma conti di deposito più remunerativi",
+     "summary": "L'aumento della rata media è di 20 euro per il tasso variabile. Il nodo del credito al consumo",
+     "link": "https://www.ansa.it/sito/notizie/economia/2026/12/17/mutui-e-prestiti-piu-cari-ma-conti-di-deposito-piu-remunerativi_eb598a94-5e2e-4801-954c-735ae82a320f.html",
+     "source": "ANSA",
+     "weight": 2,
+     "published": "2026-12-17T14:24:10+00:00",
+     "image": "",
+     "uid": "41db3ab8cb7d"
+    }
+   ],
+   "topic": "BCE alza i tassi al 2,75% dicembre 2026",
+   "reason": "La BCE alza i tassi per la terza volta nel 2026, all'ultima riunione di Lagarde: le rate dei mutui variabili salgono subito per milioni di italiani e la notizia è ripresa da tutte le principali testate.",
+   "message_id": 351,
+   "chat": "1286321102",
+   "created": "2026-12-17T17:02:19.593044+00:00"
   }
  }
 }
