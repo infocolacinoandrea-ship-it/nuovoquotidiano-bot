@@ -214,7 +214,8 @@
   ],
   "2026-12-18": [
    "07:30",
-   "12:30"
+   "12:30",
+   "18:00"
   ]
  },
  "last_refresh": "",
@@ -244,6 +245,35 @@
    "message_id": 354,
    "chat": "1286321102",
    "created": "2026-12-18T11:30:53.183155+00:00"
+  },
+  "180136def6": {
+   "main": {
+    "title": "Italian Utilities Fall as Meloni Moves to Regulate Hydro Prices",
+    "summary": "Italian utilities stocks fell Friday, after Prime Minister Giorgia Meloni’s government pushed ahead with a plan to regulate hydropower prices, seeking to curb energy bills.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-18/italian-utilities-fall-as-meloni-moves-to-regulate-hydro-prices",
+    "source": "Bloomberg",
+    "weight": 3,
+    "published": "2026-12-18T16:17:02+00:00",
+    "image": "",
+    "uid": "88b377510732"
+   },
+   "related": [
+    {
+     "title": "Elettricità Futura, 'in manovra sull'idroelettrico grave ferita al libero mercato'",
+     "summary": "\"L'articolo 78 è da rivedere, compromette gare e investimenti\". Rischio contenziosi",
+     "link": "https://www.ansa.it/sito/notizie/economia/2026/12/18/elettricita-futura-in-manovra-sullidroelettrico-grave-ferita-al-libero-mercato_886b5e0b-6118-4fb9-8a80-712801266c1f.html",
+     "source": "ANSA",
+     "weight": 2,
+     "published": "2026-12-18T14:11:16+00:00",
+     "image": "",
+     "uid": "a1e1fed76572"
+    }
+   ],
+   "topic": "Governo Meloni regola i prezzi dell'idroelettrico, utility in calo",
+   "reason": "Misura in manovra che punta a ridurre le bollette degli italiani, fa scendere le utility in Borsa e viene contestata dalle imprese elettriche: conseguenze concrete su bollette, mercato e investimenti.",
+   "message_id": 355,
+   "chat": "1286321102",
+   "created": "2026-12-18T17:01:36.759037+00:00"
   }
  }
 }
