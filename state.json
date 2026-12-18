@@ -227,65 +227,6 @@
  ],
  "awaiting_fix": {},
  "proposals": {
-  "0732010ea4": {
-   "main": {
-    "title": "Schiaffo a Trump sui file Epstein, il Congresso si ribella e annulla il veto",
-    "summary": "'Scacco matto' bipartisan, prima alla Camera e poi al Senato. Il presidente Usa annuncia battaglia",
-    "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/17/epstein-via-libera-anche-al-senato-il-congresso-supera-il-veto-di-trump_2878a64e-2c82-47b7-b238-f0e139e645ca.html",
-    "source": "ANSA",
-    "weight": 2,
-    "published": "2026-12-18T06:19:49+00:00",
-    "image": "",
-    "uid": "83ef53de3ad5"
-   },
-   "related": [
-    {
-     "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
-     "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
-     "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "weight": 3,
-     "published": "2026-12-18T05:44:39+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4580/live/080e3b20-fa64-11f1-8fdb-85c4c29a2888.jpg",
-     "uid": "dc30265060b8"
-    },
-    {
-     "title": "US Congress almost unanimously overrides Trump's presidential veto to block release of remaining Epstein files",
-     "summary": "Democrats hailed the almost unanimous vote to override Trump’s presidential veto in both Congressional chambers as a major victory. Top house Democrat Hakeem Jeffries celebrated the moment as the triumph of the American people.",
-     "link": "https://www.euronews.com/2026/12/18/us-congress-almost-unanimously-overrides-trumps-presidential-veto-to-block-release-of-rema",
-     "source": "Euronews",
-     "weight": 2,
-     "published": "2026-12-18T04:51:53+00:00",
-     "image": "",
-     "uid": "f0af7f971838"
-    },
-    {
-     "title": "Republicans defy Trump and override veto to release Epstein files",
-     "summary": "Republican lawmakers have joined Democrats to override Trump's veto of a law forcing the release of more Epstein files.",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/republicans-defy-trump-and-override-veto-to-release-epstein-files?traffic_source=rss",
-     "source": "Al Jazeera",
-     "weight": 2,
-     "published": "2026-12-18T01:01:40+00:00",
-     "image": "",
-     "uid": "93ab7b797d0d"
-    },
-    {
-     "title": "Analysis: Trump faces onslaught from Congress in preview of what's to come",
-     "summary": "Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like next month, writes the BBC's Anthony Zurcher.",
-     "link": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "weight": 3,
-     "published": "2026-12-18T02:38:57+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e299/live/1f44b540-fa45-11f1-9e1b-4d8e13ed65dd.jpg",
-     "uid": "ac493f681ee8"
-    }
-   ],
-   "topic": "Congresso USA annulla il veto di Trump sui file Epstein",
-   "reason": "Raro schiaffo bipartisan del Congresso a Trump, ripreso da tutte le principali testate, che anticipa un rapporto più conflittuale tra Casa Bianca e Congresso.",
-   "message_id": 353,
-   "chat": "1286321102",
-   "created": "2026-12-18T06:32:01.342724+00:00"
-  },
   "123052c1fe": {
    "main": {
     "title": "Europe Set to Cut Off Russian LNG Supplies on Jan. 1",
