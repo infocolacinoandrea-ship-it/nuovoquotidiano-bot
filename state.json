@@ -228,24 +228,6 @@
  ],
  "awaiting_fix": {},
  "proposals": {
-  "123052c1fe": {
-   "main": {
-    "title": "Europe Set to Cut Off Russian LNG Supplies on Jan. 1",
-    "summary": "Europe is about to cut off its second-largest source of liquefied natural gas at a particularly precarious moment, with gas reserves running low, energy bills set to rise and the coldest months of winter still ahead. The ban is set to take effect Jan. 1. Bloomberg's Anthony di Paola reports. (Source: Bloomberg)",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-18/europe-set-to-cut-off-russian-lng-supplies-on-jan-1-video",
-    "source": "Bloomberg",
-    "weight": 3,
-    "published": "2026-12-18T09:30:30+00:00",
-    "image": "",
-    "uid": "9d27464305e8"
-   },
-   "related": [],
-   "topic": "Europa taglia il GNL russo dal 1 gennaio 2027, scorte basse e bollette",
-   "reason": "Tra due settimane l'Europa perde la sua seconda fonte di GNL, con scorte di gas basse, bollette in aumento e il pieno dell'inverno ancora davanti: un impatto diretto sulle famiglie italiane.",
-   "message_id": 354,
-   "chat": "1286321102",
-   "created": "2026-12-18T11:30:53.183155+00:00"
-  },
   "180136def6": {
    "main": {
     "title": "Italian Utilities Fall as Meloni Moves to Regulate Hydro Prices",
