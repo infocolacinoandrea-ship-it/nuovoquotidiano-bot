@@ -223,55 +223,5 @@
   "135194270"
  ],
  "awaiting_fix": {},
- "proposals": {
-  "21010616d0": {
-   "main": {
-    "title": "German states back commission to assess possible ban on far-right AfD",
-    "summary": "Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution.",
-    "link": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "weight": 3,
-    "published": "2026-12-18T15:51:58+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/92cd/live/c3fc1920-fad6-11f1-9a3b-5d1eca5dc5f4.jpg",
-    "uid": "a06d4e8977a6"
-   },
-   "related": [
-    {
-     "title": "German States Vote to Explore a Ban on the Far-Right AfD Party",
-     "summary": "It was not clear whether the move would lead to a ban against the Alternative for Germany party, which has jolted German politics with its electoral success.",
-     "link": "https://www.nytimes.com/2026/12/18/world/europe/germany-afd-far-right.html",
-     "source": "New York Times",
-     "weight": 3,
-     "published": "2026-12-18T18:49:14+00:00",
-     "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18germany-afd-ltfk/18germany-afd-ltfk-mediumSquareAt3X.jpg",
-     "uid": "92756fd4626e"
-    },
-    {
-     "title": "Germania, il Senato tedesco vara la commissione per la messa al bando di Afd",
-     "summary": "Siegmund: 'Attacco alla democrazia'. Ma la sua giunta abroga la fedeltà alla Costituzione",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/18/senato-tedesco-crea-commissione-per-valutare-messa-al-bando-afd_dd166437-dd14-405e-89f5-9206d5ddbeee.html",
-     "source": "ANSA",
-     "weight": 2,
-     "published": "2026-12-18T19:10:14+00:00",
-     "image": "",
-     "uid": "318bfa4125c0"
-    },
-    {
-     "title": "Spiegel, Siegmund abroga 'fedeltà a Costituzione' per pubblico impiego",
-     "summary": "Fonti sicurezza, per inserire nei ministeri anche personale di Afd estremista",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/18/spiegel-siegmund-abroga-fedelta-a-costituzione-per-pubblico-impiego_f4356cb5-f4e8-4440-9230-e4ad9ff0841d.html",
-     "source": "ANSA",
-     "weight": 2,
-     "published": "2026-12-18T16:08:30+00:00",
-     "image": "",
-     "uid": "f2d2430e4667"
-    }
-   ],
-   "topic": "Germania, Länder avviano commissione per valutare messa al bando AfD",
-   "reason": "Dodici Land tedeschi su 16 avviano l'iter per valutare se mettere al bando il partito di estrema destra AfD: un passo raro, che pesa sulla politica del primo Paese dell'UE. La notizia è ripresa da BBC, NYT e ANSA.",
-   "message_id": 356,
-   "chat": "1286321102",
-   "created": "2026-12-18T20:01:06.774380+00:00"
-  }
- }
+ "proposals": {}
 }
