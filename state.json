@@ -214,7 +214,8 @@
   ],
   "2026-12-19": [
    "07:30",
-   "12:30"
+   "12:30",
+   "18:00"
   ]
  },
  "last_refresh": "",
@@ -255,6 +256,55 @@
    "message_id": 358,
    "chat": "1286321102",
    "created": "2026-12-19T11:31:05.114647+00:00"
+  },
+  "180022bb7b": {
+   "main": {
+    "title": "Manovra, via libera al taglio Irpef del 30% per under 30 al primo posto fisso",
+    "summary": "Nel 2027, per redditi fino a 40mila euro. Beneficio anche se si cambia azienda",
+    "link": "https://www.ansa.it/sito/notizie/economia/2026/12/19/manovra-via-libera-al-taglio-irpef-del-30-per-under-30-al-primo-posto_3f5c5b3d-decd-44e4-bb6e-a1f9abfe02ae.html",
+    "source": "ANSA",
+    "weight": 2,
+    "published": "2026-12-19T13:18:25+00:00",
+    "image": "",
+    "uid": "1517e5df0a31"
+   },
+   "related": [
+    {
+     "title": "Ok alla riapertura della rottamazione quinquies per gli enti locali",
+     "summary": "Stop all'aumento Ires per le banche e le assicurazioni. Tregua per le liti pendenti. Ok a taglio Irpef per under 30",
+     "link": "https://www.ansa.it/sito/notizie/economia/2026/12/19/ok-alla-riapertura-della-rottamazione-quinquies-per-gli-enti-locali_3248d05e-f45c-4e4d-b1ff-4ac4a6a948ea.html",
+     "source": "ANSA",
+     "weight": 2,
+     "published": "2026-12-19T15:26:56+00:00",
+     "image": "",
+     "uid": "e4067e32fe57"
+    },
+    {
+     "title": "Manovra, ok alla riapertura della rottamazione quinquies per gli enti locali",
+     "summary": "Regioni e Comuni dovranno adottare la delibera entro il 31 marzo 2027",
+     "link": "https://www.ansa.it/sito/notizie/economia/2026/12/19/manovra-ok-alla-riapertura-della-rottamazione-quinquies-per-gli-enti-locali_f1f9ae1f-0108-45a8-9a46-67288224c1c9.html",
+     "source": "ANSA",
+     "weight": 2,
+     "published": "2026-12-19T13:17:27+00:00",
+     "image": "",
+     "uid": "39f77d1cfaa2"
+    },
+    {
+     "title": "Manovra, ok della commissione allo stop allo spalma-crediti del Superbonus",
+     "summary": "Salta la rateizzazione in dieci anni, restano le scadenze originarie",
+     "link": "https://www.ansa.it/sito/notizie/economia/2026/12/19/manovra-ok-della-commissione-allo-stop-allo-spalma-crediti-del-superbonus_8f0d840e-f595-42f0-a534-46f7ed917510.html",
+     "source": "ANSA",
+     "weight": 2,
+     "published": "2026-12-19T15:41:06+00:00",
+     "image": "",
+     "uid": "6058f98d8bab"
+    }
+   ],
+   "topic": "Manovra 2027: taglio Irpef under 30, stop Ires banche, rottamazione enti locali",
+   "reason": "La commissione approva modifiche alla manovra che toccano subito tasse, lavoro e Superbonus di milioni di italiani.",
+   "message_id": 359,
+   "chat": "1286321102",
+   "created": "2026-12-19T17:00:23.029988+00:00"
   }
  }
 }
