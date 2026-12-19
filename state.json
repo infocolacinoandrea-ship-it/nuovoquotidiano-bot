@@ -227,45 +227,6 @@
  ],
  "awaiting_fix": {},
  "proposals": {
-  "073235f576": {
-   "main": {
-    "title": "Trump avverte Seul, 'ritireremo le truppe se non salderete il deficit con gli Usa'",
-    "summary": "'Speriamo di trovare una soluzione'",
-    "link": "https://www.ansa.it/sito/notizie/mondo/asia/2026/12/18/trump-avverte-seul-ritireremo-le-truppe-se-non-salderete-il-deficit-con-gli_36c76ef9-6f85-42e9-bbc6-dc24e473d5d3.html",
-    "source": "ANSA",
-    "weight": 2,
-    "published": "2026-12-18T22:16:23+00:00",
-    "image": "",
-    "uid": "3204a7ac84c6"
-   },
-   "related": [
-    {
-     "title": "Trump threatens to pull US troops in meeting with South Korean leader",
-     "summary": "Trump threatens to pull US troops in meeting with South Korean leader",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/trump-threatens-to-pull-us-troops-in-meeting-with-south-korean-leader?traffic_source=rss",
-     "source": "Al Jazeera",
-     "weight": 2,
-     "published": "2026-12-19T00:52:41+00:00",
-     "image": "",
-     "uid": "33344ab1f222"
-    },
-    {
-     "title": "Trump, 'incontrerò Kim Jong Un il prossimo anno, il faccia faccia sarà storico'",
-     "summary": "Il tycoon davanti al presidente sudcoreano: 'Il mio rapporto con Kim è molto buono'",
-     "link": "https://www.ansa.it/sito/notizie/mondo/asia/2026/12/18/trump-incontrero-kim-jong-un-il-prossimo-anno-il-faccia-faccia-sara-storico_ab9fcabf-09ac-4088-bd5e-449351589a1b.html",
-     "source": "ANSA",
-     "weight": 2,
-     "published": "2026-12-18T21:39:06+00:00",
-     "image": "",
-     "uid": "c8790015992e"
-    }
-   ],
-   "topic": "Trump minaccia ritiro truppe USA dalla Corea del Sud, annuncia incontro con Kim nel 2027",
-   "reason": "Ultimatum di Washington a un alleato chiave sul deficit commerciale, con l'annuncio di un incontro con Kim: un cambio rilevante negli equilibri di sicurezza in Asia, ripreso da più testate.",
-   "message_id": 357,
-   "chat": "1286321102",
-   "created": "2026-12-19T06:32:36.290810+00:00"
-  },
   "123104fb05": {
    "main": {
     "title": "Captain missing after drones strike three merchant ships in Black Sea",
