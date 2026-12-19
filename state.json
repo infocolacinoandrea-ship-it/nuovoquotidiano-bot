@@ -213,7 +213,8 @@
    "21:00"
   ],
   "2026-12-19": [
-   "07:30"
+   "07:30",
+   "12:30"
   ]
  },
  "last_refresh": "",
@@ -264,6 +265,35 @@
    "message_id": 357,
    "chat": "1286321102",
    "created": "2026-12-19T06:32:36.290810+00:00"
+  },
+  "123104fb05": {
+   "main": {
+    "title": "Captain missing after drones strike three merchant ships in Black Sea",
+    "summary": "The Romanian foreign ministry said it \"strongly condemns\" the attacks on commercial vessels in the Black Sea, calling them \"yet another irresponsible escalation.\"",
+    "link": "https://www.euronews.com/2026/12/19/captain-missing-after-drones-strike-three-merchant-ships-in-black-sea",
+    "source": "Euronews",
+    "weight": 2,
+    "published": "2026-12-19T08:51:02+00:00",
+    "image": "",
+    "uid": "a9a52fcfb3be"
+   },
+   "related": [
+    {
+     "title": "Three ships hit by drones off Romania’s Black Sea coast",
+     "summary": "A security briefing is taking place Saturday morning to discuss the incident with Romanian President Nicuşor Dan.",
+     "link": "https://www.politico.eu/article/three-ships-hit-by-drones-black-sea-coast-romania/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+     "source": "Politico Europe",
+     "weight": 2,
+     "published": "2026-12-19T10:05:15+00:00",
+     "image": "",
+     "uid": "b82ef531bdb7"
+    }
+   ],
+   "topic": "Droni colpiscono tre navi mercantili al largo della Romania nel Mar Nero",
+   "reason": "Attacco con droni a navi commerciali al largo delle coste di un Paese NATO e UE: c'è un capitano disperso, Bucarest parla di escalation e il presidente Dan ha convocato un vertice sulla sicurezza.",
+   "message_id": 358,
+   "chat": "1286321102",
+   "created": "2026-12-19T11:31:05.114647+00:00"
   }
  }
 }
