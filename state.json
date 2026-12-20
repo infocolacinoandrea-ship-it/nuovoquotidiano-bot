@@ -213,7 +213,8 @@
    "21:00"
   ],
   "2026-12-20": [
-   "07:30"
+   "07:30",
+   "12:30"
   ]
  },
  "last_refresh": "",
@@ -254,6 +255,65 @@
    "message_id": 361,
    "chat": "1286321102",
    "created": "2026-12-20T06:30:50.980422+00:00"
+  },
+  "12313068bb": {
+   "main": {
+    "title": "Disordini a Tel Aviv, 45 arresti e 43 agenti feriti. Golan: 'Non permetteremo l'intifada di Netanyahu' e della 'banda di fascisti'",
+    "summary": "Eisenkot: 'Non cederemo alle violenze'. Le proteste dei sostenitori di Netanyahu. L'autostrada Ayalon riaperta al traffico sei ore dopo la chiusura",
+    "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/20/disordini-a-tel-aviv-45-arresti-e-43-agenti-feriti.-eisenkot-non-cederemo-alle_f37d0afe-f610-45a6-b45e-8b20b89fa2c7.html",
+    "source": "ANSA",
+    "weight": 2,
+    "published": "2026-12-20T10:53:38+00:00",
+    "image": "",
+    "uid": "c6735605c00e"
+   },
+   "related": [
+    {
+     "title": "Netanyahu supporters riot in Tel Aviv, leaving 43 police injured",
+     "summary": "Rioters threw rocks and fireworks at police and lit fires on a major highway in Tel Aviv on Saturday after a rally against Israel's new prime minister, Gadi Eisenkot, spiralled out of control. Outnumbered officers had to fall back and 45 people were arrested. Eisenkot vowed on Sunday he would \"not surrender\".",
+     "link": "https://www.france24.com/en/middle-east/20261220-netanyahu-supporters-riot-in-tel-aviv-leaving-43-police-injured",
+     "source": "France 24",
+     "weight": 2,
+     "published": "2026-12-20T09:35:40+00:00",
+     "image": "https://s.france24.com/media/display/cca01d7c-fc54-11f1-8aab-b345180e84f4/w:1024/p:16x9/AFP-20261219-AA-20122026-3092808-v1-HighRes-NetanyahuSupportersRallyInTelAvivTo.jpg",
+     "uid": "46059f3ab7a5"
+    },
+    {
+     "title": "Israel PM vows no 'surrender' after violent anti-government protests",
+     "summary": "Israeli Prime Minister Gadi Eisenkot vowed on Sunday he would \"not surrender\" after protests against his government the night before descended into chaotic violence.",
+     "link": "https://www.france24.com/en/israel-pm-vows-no-surrender-after-violent-anti-government-protests",
+     "source": "France 24",
+     "weight": 2,
+     "published": "2026-12-20T09:52:08+00:00",
+     "image": "https://s.france24.com/media/display/1ee87b42-fc5a-11f1-b973-b345180e84f4/w:1024/p:16x9/2026-12-20T080906Z-2145055011-RC2JBPA6CXY0-RTRMADP-3-ISRAEL-EISENKOT-CABINET.jpg",
+     "uid": "908129be5244"
+    },
+    {
+     "title": "Thousands Demonstrate Against Eisenkot’s Government in Israel",
+     "summary": "At least 45 people were arrested in a melee that included stone throwing and injured dozens of officers, the police said. Benjamin Netanyahu, the former prime minister, had called for the rally.",
+     "link": "https://www.nytimes.com/2026/12/19/world/middleeast/israel-protest-netanyahu-eisenkot.html",
+     "source": "New York Times",
+     "weight": 3,
+     "published": "2026-12-20T08:53:31+00:00",
+     "image": "https://static01.nyt.com/images/2026/12/19/multimedia/19VID-ISRAEL-PROTESTS-COVER-bmjt/19VID-ISRAEL-PROTESTS-COVER-bmjt-mediumSquareAt3X.jpg",
+     "uid": "f8c79b9a71f7"
+    },
+    {
+     "title": "Dozens injured in Israel as anti-government protests turn violent",
+     "summary": "Supporters of Benjamin Netanyahu clash with police, block major highway and start fires",
+     "link": "https://www.ft.com/content/19c4617a-9541-4b41-8fb8-5fffbc22fd95?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "weight": 3,
+     "published": "2026-12-20T08:41:59+00:00",
+     "image": "",
+     "uid": "a7a9cdc16b7d"
+    }
+   ],
+   "topic": "Israele, scontri a Tel Aviv dei sostenitori di Netanyahu contro il governo Eisenkot",
+   "reason": "C'è uno sviluppo nuovo e grave nella crisi politica israeliana: Netanyahu invita i suoi a scendere in piazza, la protesta degenera con 45 arresti e 43 agenti feriti e il premier Eisenkot dice che non cederà. La notizia è ripresa da ANSA, France 24, NYT, FT e BBC.",
+   "message_id": 362,
+   "chat": "1286321102",
+   "created": "2026-12-20T11:31:30.395158+00:00"
   }
  }
 }
