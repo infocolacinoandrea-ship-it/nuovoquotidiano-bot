@@ -212,7 +212,9 @@
    "18:00",
    "21:00"
   ],
-  "2026-12-20": []
+  "2026-12-20": [
+   "07:30"
+  ]
  },
  "last_refresh": "",
  "paused": false,
@@ -223,5 +225,35 @@
   "135194270"
  ],
  "awaiting_fix": {},
- "proposals": {}
+ "proposals": {
+  "073050a588": {
+   "main": {
+    "title": "US suspects Russia was behind deadly Serbia factory explosion, NYT reports",
+    "summary": "US intelligence suspects Russian military spies were behind the December 12 explosion at the Prva Iskra plant near Belgrade, which left at least 16 people dead and over 1,800 injured, the The New York Times reported on Saturday. Serbia, a traditional Moscow ally, has yet to say what caused the disaster and is seeking foreign help with its probe.",
+    "link": "https://www.france24.com/en/europe/20261220-us-suspects-russia-was-behind-deadly-serbia-factory-explosion-nyt-reports",
+    "source": "France 24",
+    "weight": 2,
+    "published": "2026-12-20T05:19:35+00:00",
+    "image": "https://s.france24.com/media/display/f16561f0-fc34-11f1-b73e-216aed18483f/w:1024/p:16x9/6f53a9ec7dc4c55ab78587316d45ac6712cb801f.jpg",
+    "uid": "b6b467b2b380"
+   },
+   "related": [
+    {
+     "title": "Serbia seeks international help to investigate factory explosion",
+     "summary": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
+     "link": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "weight": 3,
+     "published": "2026-12-20T02:00:53+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7944/live/23d48cf0-fc0e-11f1-857b-116d6e26972c.jpg",
+     "uid": "4803cad61b4b"
+    }
+   ],
+   "topic": "Esplosione fabbrica Prva Iskra in Serbia, intelligence USA sospetta spie russe",
+   "reason": "Secondo il NYT, l'intelligence USA sospetta un sabotaggio russo dietro un'esplosione in Europa che ha fatto 16 morti e oltre 1.800 feriti: è un tema di sicurezza europea e di guerra ibrida. La Serbia chiede aiuto internazionale per le indagini.",
+   "message_id": 361,
+   "chat": "1286321102",
+   "created": "2026-12-20T06:30:50.980422+00:00"
+  }
+ }
 }
