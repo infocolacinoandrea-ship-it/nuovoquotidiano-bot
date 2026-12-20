@@ -215,7 +215,8 @@
   "2026-12-20": [
    "07:30",
    "12:30",
-   "18:00"
+   "18:00",
+   "21:00"
   ]
  },
  "last_refresh": "",
@@ -286,6 +287,65 @@
    "message_id": 363,
    "chat": "1286321102",
    "created": "2026-12-20T17:01:31.799826+00:00"
+  },
+  "2102025291": {
+   "main": {
+    "title": "Violente proteste a Tel Aviv. Golan, 'No all'Intifada di Bibi'",
+    "summary": "Il governo avvia l'iter sulla leva degli ultraortodossi. Bennett: accordo marcio. Eisenkot vola da Trump",
+    "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/20/violente-proteste-a-tel-aviv.-golan-no-allintifada-di-bibi_f37d0afe-f610-45a6-b45e-8b20b89fa2c7.html",
+    "source": "ANSA",
+    "weight": 2,
+    "published": "2026-12-20T19:50:29+00:00",
+    "image": "",
+    "uid": "f65621c8e0f1"
+   },
+   "related": [
+    {
+     "title": "Freshly-Ousted Netanyahu Vows to Fight On as Right-Wing Protest Rocks Tel Aviv",
+     "summary": "Thousands of right-wing protesters, including freshly-ousted members of Benjamin Netanyahu’s former government, faced off with riot police and shut down a Tel Aviv highway after he promised a “relentless struggle” to bring down his more centrist successor, Prime Minister Gadi Eisenkot. Bloomberg News Middle East Reporter Dan Williams joins Bloomberg This Weekend to discuss escalating protests and Eisenkot’s fragile coalition. (Source: Bloomberg)",
+     "link": "https://www.bloomberg.com/news/videos/2026-12-20/netanyahu-vows-to-fight-on-as-protest-rocks-tel-aviv-video",
+     "source": "Bloomberg",
+     "weight": 3,
+     "published": "2026-12-20T13:41:47+00:00",
+     "image": "",
+     "uid": "81fed12bf2bd"
+    },
+    {
+     "title": "Eisenkot Vows Not to ‘Surrender’ as Israeli Protests Turn Violent Again",
+     "summary": "Right-wing opponents of Gadi Eisenkot’s government clashed with the police and chanted anti-Arab slogans. Since losing power, Benjamin Netanyahu has urged his supporters onto the streets.",
+     "link": "https://www.nytimes.com/2026/12/20/world/middleeast/eisenkot-violent-protests-netanyahu.html",
+     "source": "New York Times",
+     "weight": 3,
+     "published": "2026-12-20T16:34:34+00:00",
+     "image": "https://static01.nyt.com/images/2026/12/20/multimedia/20int-israel-aftermath-01-gzqk/20int-israel-aftermath-01-gzqk-mediumSquareAt3X.jpg",
+     "uid": "b9a13cb7a3de"
+    },
+    {
+     "title": "Israel: Eisenkot 'won't surrender' after violent far-right protests",
+     "summary": "Thousands of supporters of former Prime Minister Benjamin Netanyahu took to the streets of Tel Aviv, demanding the removal of current PM Gadi Eisenkot. The new PM says he \"will not surrender\" to violence.",
+     "link": "https://www.dw.com/en/israel-eisenkot-won-t-surrender-after-violent-far-right-protests/a-80267265?maca=en-rss-en-all-1573-rdf",
+     "source": "Deutsche Welle",
+     "weight": 2,
+     "published": "2026-12-20T15:15:00+00:00",
+     "image": "",
+     "uid": "90dc1b54e849"
+    },
+    {
+     "title": "Jerusalem Daily: Israeli protests against Eisenkot government intensify",
+     "summary": "Protests in Israel against the new government intensify, with over 7,000 protestors blocking Tel Aviv’s Ayalon highway.",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalem-daily-israeli-protests-against-eisenkot-government-intensify?traffic_source=rss",
+     "source": "Al Jazeera",
+     "weight": 2,
+     "published": "2026-12-20T18:25:29+00:00",
+     "image": "",
+     "uid": "d97f086662d9"
+    }
+   ],
+   "topic": "Israele, Netanyahu fuori dal governo: proteste violente a Tel Aviv contro il governo Eisenkot",
+   "reason": "Sviluppo nuovo rispetto ai colloqui già trattati: Netanyahu non è più al governo, il nuovo premier Eisenkot affronta piazze violente e vola da Trump. È una svolta politica in Israele ripresa da cinque testate.",
+   "message_id": 364,
+   "chat": "1286321102",
+   "created": "2026-12-20T20:02:02.848442+00:00"
   }
  }
 }
