@@ -214,7 +214,8 @@
   ],
   "2026-12-20": [
    "07:30",
-   "12:30"
+   "12:30",
+   "18:00"
   ]
  },
  "last_refresh": "",
@@ -285,6 +286,65 @@
    "message_id": 362,
    "chat": "1286321102",
    "created": "2026-12-20T11:31:30.395158+00:00"
+  },
+  "180122099a": {
+   "main": {
+    "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+    "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
+    "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "weight": 3,
+    "published": "2026-12-20T15:59:49+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b7b1/live/0cedb9d0-fc77-11f1-857b-116d6e26972c.jpg",
+    "uid": "062ede49f815"
+   },
+   "related": [
+    {
+     "title": "Lebanon: Hezbollah stages large anti-government protest in Beirut",
+     "summary": "The Iran-backed group is resisting government moves to disarm it. Two people were reportedly killed and several were injured after gunfire at the end of the rally.",
+     "link": "https://www.dw.com/en/lebanon-hezbollah-stages-large-anti-government-protest-in-beirut/a-80268112?maca=en-rss-en-all-1573-rdf",
+     "source": "Deutsche Welle",
+     "weight": 2,
+     "published": "2026-12-20T15:40:00+00:00",
+     "image": "",
+     "uid": "81bc504e5079"
+    },
+    {
+     "title": "Shots fired at Hezbollah supporters in Beirut, at least 1 killed",
+     "summary": "Shots fired at Hezbollah supporters returning from a mass protest against Lebanon's authorities in Beirut killed at least one person on Sunday.",
+     "link": "https://www.france24.com/en/shots-fired-at-hezbollah-supporters-in-beirut-at-least-1-killed",
+     "source": "France 24",
+     "weight": 2,
+     "published": "2026-12-20T15:37:00+00:00",
+     "image": "https://s.france24.com/media/display/51a806c0-fc8b-11f1-ac4f-dda51d11c6f2/w:1024/p:16x9/2026-12-20T131023Z-344827785-RC2OBPA57GU2-RTRMADP-3-LEBANON-SECURITY-HEZBOLLAH.jpg",
+     "uid": "1f895af9b5d2"
+    },
+    {
+     "title": "Oltre 200mila manifestanti pro-Hezbollah a Beirut, 'continueremo'",
+     "summary": "Discorso del leader Qassem: 'Protesta senza limiti' e chiede l'espulsione dell'amb. Usa",
+     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/20/oltre-200mila-manifestanti-pro-hezbollah-a-beirut-continueremo_591760de-41b9-4a7a-86ef-996c410ea165.html",
+     "source": "ANSA",
+     "weight": 2,
+     "published": "2026-12-20T12:37:30+00:00",
+     "image": "",
+     "uid": "cc2b98ccf445"
+    },
+    {
+     "title": "Hezbollah rallies near government HQ as Lebanon power struggle intensifies",
+     "summary": "Hezbollah Secretary-General Naim Qassem strikes defiant tone in address as 75,000 supporters flood central Beirut.",
+     "link": "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies?traffic_source=rss",
+     "source": "Al Jazeera",
+     "weight": 2,
+     "published": "2026-12-20T11:22:57+00:00",
+     "image": "",
+     "uid": "b77423f877a1"
+    }
+   ],
+   "topic": "Libano, maxi protesta Hezbollah a Beirut contro il governo, spari e morti",
+   "reason": "È lo scontro più grave tra Hezbollah e lo Stato libanese da quasi vent'anni: lo riportano molte testate autorevoli, ci sono vittime e Qassem chiede l'espulsione dell'ambasciatore USA, in un'area già tesa per il confronto tra USA e Iran.",
+   "message_id": 363,
+   "chat": "1286321102",
+   "created": "2026-12-20T17:01:31.799826+00:00"
   }
  }
 }
