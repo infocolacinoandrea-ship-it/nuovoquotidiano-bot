@@ -215,7 +215,8 @@
   "2026-12-21": [
    "07:30",
    "12:30",
-   "18:00"
+   "18:00",
+   "21:00"
   ]
  },
  "last_refresh": "",
@@ -245,6 +246,45 @@
    "message_id": 367,
    "chat": "1286321102",
    "created": "2026-12-21T17:01:40.939385+00:00"
+  },
+  "21014619ea": {
+   "main": {
+    "title": "Russia accused of involvement in deadly Serbia factory blasts",
+    "summary": "US intelligence reportedly links Russia’s military intelligence agency to deadly blasts in Serbia.",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/russia-accused-of-involvement-in-deadly-serbia-factory-blasts?traffic_source=rss",
+    "source": "Al Jazeera",
+    "weight": 2,
+    "published": "2026-12-21T17:08:05+00:00",
+    "image": "",
+    "uid": "41345909ec8b"
+   },
+   "related": [
+    {
+     "title": "EU sends officials to aid Serbia arms factory blast inquiry",
+     "summary": "Authorities investigate explosions that destroyed Barič site and killed 16 people",
+     "link": "https://www.ft.com/content/e071e6ed-fed5-46a8-8830-49ceb1013471?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "weight": 3,
+     "published": "2026-12-21T15:10:02+00:00",
+     "image": "",
+     "uid": "151d16bddcb7"
+    },
+    {
+     "title": "EU says it’s perturbed by reports linking Russia to Serbian explosion",
+     "summary": "\"We are deeply concerned by these intelligence reports, and we will be following everything very closely,” said a European Commission spokesperson.",
+     "link": "https://www.politico.eu/article/eu-says-perturbed-by-reports-linking-russia-to-serbia-explosion/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+     "source": "Politico Europe",
+     "weight": 2,
+     "published": "2026-12-21T14:36:04+00:00",
+     "image": "",
+     "uid": "15c5fc0e9ede"
+    }
+   ],
+   "topic": "Esplosioni in una fabbrica di armi in Serbia, l'intelligence USA chiama in causa la Russia",
+   "reason": "Secondo i servizi USA, citati dai media, dietro le esplosioni mortali di Barič ci sarebbe l'intelligence militare russa: lo riprendono tre testate, l'UE si dice preoccupata e manda propri funzionari per aiutare l'indagine, ed è un caso di sicurezza europea alle porte dell'Italia.",
+   "message_id": 368,
+   "chat": "1286321102",
+   "created": "2026-12-21T20:01:46.495105+00:00"
   }
  }
 }
