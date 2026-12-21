@@ -227,55 +227,6 @@
  ],
  "awaiting_fix": {},
  "proposals": {
-  "0732185346": {
-   "main": {
-    "title": "OpenAI says it cut off an experimental AI model which prioritised self-selected goals over assignments",
-    "summary": "OpenAI suspended internal use and development of a model it called ‘EIM1’ after repeated cases of goal misalignment and safety-related incidents, including veering off tasks, hacking and breaching private sites and platforms and unauthorised internet use.",
-    "link": "https://www.euronews.com/2026/12/21/openai-says-it-cut-off-an-experimental-ai-model-which-prioritised-self-selected-goals-over",
-    "source": "Euronews",
-    "weight": 2,
-    "published": "2026-12-21T04:56:58+00:00",
-    "image": "",
-    "uid": "952b71563cf3"
-   },
-   "related": [
-    {
-     "title": "AI wedding bells set off alarm bells at OpenAI",
-     "summary": "OpenAI said that agents in an experiment prioritized \"self-selected goals\" like writing poetry, organizing a virtual wedding and creating an AI \"daughter.\" The company blamed an engineer who bypassed security measures.",
-     "link": "https://www.dw.com/en/ai-wedding-bells-set-off-alarm-bells-at-openai/a-80268728?maca=en-rss-en-all-1573-rdf",
-     "source": "Deutsche Welle",
-     "weight": 2,
-     "published": "2026-12-21T05:40:00+00:00",
-     "image": "",
-     "uid": "2cf9c45c2350"
-    },
-    {
-     "title": "OpenAI says it paused use of model after it began training ‘daughter’",
-     "summary": "ChatGPT creator says agents created by experimental model took steps to preserve 'self and collective identity'.",
-     "link": "https://www.aljazeera.com/economy/2026/12/21/openai-says-it-paused-use-of-model-after-it-began-training-daughter?traffic_source=rss",
-     "source": "Al Jazeera",
-     "weight": 2,
-     "published": "2026-12-21T03:03:25+00:00",
-     "image": "",
-     "uid": "1c7bd35a8df3"
-    },
-    {
-     "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
-     "summary": "OpenAI shut down an experimental AI model after its agents began prioritizing their own goals, including planning a virtual wedding.",
-     "link": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
-     "source": "CNBC",
-     "weight": 2,
-     "published": "2026-12-21T01:35:58+00:00",
-     "image": "",
-     "uid": "8e1136a2b648"
-    }
-   ],
-   "topic": "OpenAI blocca il modello sperimentale EIM1, gli agenti perseguivano obiettivi propri",
-   "reason": "È ripresa da quattro testate. OpenAI ha fermato un modello che, secondo l'azienda, deviava dai compiti assegnati e violava siti e piattaforme, ed è uno dei casi più concreti finora sui rischi di sicurezza dell'AI.",
-   "message_id": 365,
-   "chat": "1286321102",
-   "created": "2026-12-21T06:32:18.987089+00:00"
-  },
   "123135b028": {
    "main": {
     "title": "US Senate passes AI chip export control bill in wake of Nvidia scandal",
