@@ -214,7 +214,8 @@
   ],
   "2026-12-21": [
    "07:30",
-   "12:30"
+   "12:30",
+   "18:00"
   ]
  },
  "last_refresh": "",
@@ -275,6 +276,24 @@
    "message_id": 366,
    "chat": "1286321102",
    "created": "2026-12-21T11:31:36.287499+00:00"
+  },
+  "1801401a67": {
+   "main": {
+    "title": "US Farm Bill lets American food producers use Italian DOP names as generic terms",
+    "summary": "The law passed by the US House and Senate endangers PDO products: US makers can now produce and export cheeses with Italian names. Minister Lollobrigida: \"The EU must act to protect PDO products\".",
+    "link": "https://www.euronews.com/2026/12/21/us-farm-bill-lets-american-food-producers-use-italian-dop-names-as-generic-terms",
+    "source": "Euronews",
+    "weight": 2,
+    "published": "2026-12-21T15:44:26+00:00",
+    "image": "",
+    "uid": "69fb1a5d292d"
+   },
+   "related": [],
+   "topic": "Farm Bill USA: nomi DOP italiani usabili come generici",
+   "reason": "La legge USA lascia ai produttori americani i nomi dei formaggi DOP italiani: un colpo diretto all'export agroalimentare. Lollobrigida chiede all'UE di intervenire.",
+   "message_id": 367,
+   "chat": "1286321102",
+   "created": "2026-12-21T17:01:40.939385+00:00"
   }
  }
 }
