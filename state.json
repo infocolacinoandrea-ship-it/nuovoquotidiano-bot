@@ -213,7 +213,8 @@
    "21:00"
   ],
   "2026-12-22": [
-   "07:30"
+   "07:30",
+   "12:30"
   ]
  },
  "last_refresh": "",
@@ -284,6 +285,35 @@
    "message_id": 369,
    "chat": "1286321102",
    "created": "2026-12-22T06:32:28.212893+00:00"
+  },
+  "1230133732": {
+   "main": {
+    "title": "Istat: a novembre aumento record del 50,3% nei prezzi di energia elettrica e gas",
+    "summary": "A novembre, sul mercato interno, la crescita su base annua dei prezzi della fornitura di energia elettrica e gas si conferma «molto sostenuta e in ulteriore accelerazione» segnando +50,3% (da...",
+    "link": "https://www.ilsole24ore.com/art/istat-prezzi-fornitura-energia-e-gas-ancora-a-novembre-503percento-AJvqw5tC",
+    "source": "Il Sole 24 Ore",
+    "weight": 2,
+    "published": "2026-12-22T09:39:00+00:00",
+    "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/23/Immagini/Ritagli/AdobeStock_289500432-U77175643334iNj-1440x752@IlSole24Ore-Web.jpeg",
+    "uid": "57c41580797d"
+   },
+   "related": [
+    {
+     "title": "Istat, fornitura energia e gas rincara ancora a novembre, +50,3% annuo",
+     "summary": "Nel complesso i prezzi alla produzione dell'industria +15,2% sull'anno",
+     "link": "https://www.ansa.it/sito/notizie/economia/2026/12/22/istat-fornitura-energia-e-gas-rincara-ancora-a-novembre-503-annuo_ff6e7d35-802e-408b-9f13-2c116437ce41.html",
+     "source": "ANSA",
+     "weight": 2,
+     "published": "2026-12-22T09:55:55+00:00",
+     "image": "",
+     "uid": "9f587c8f9d0a"
+    }
+   ],
+   "topic": "Istat novembre 2026: prezzi produzione energia e gas +50,3% annuo",
+   "reason": "L'aumento record dei prezzi di elettricità e gas tocca direttamente bollette, imprese e inflazione in Italia ed è un dato ufficiale ripreso da due testate italiane.",
+   "message_id": 370,
+   "chat": "1286321102",
+   "created": "2026-12-22T11:30:14.288172+00:00"
   }
  }
 }
