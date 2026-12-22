@@ -227,65 +227,6 @@
  ],
  "awaiting_fix": {},
  "proposals": {
-  "073227e996": {
-   "main": {
-    "title": "US lawmakers unanimously pass bill tightening AI chip exports to China",
-    "summary": "The US House of Representatives on Monday unanimously passed legislation tightening controls on exports of advanced semiconductor chips to China, prompting Beijing to threaten retaliatory measures and the European Union to warn against restrictions on US allies.",
-    "link": "https://www.france24.com/en/americas/20261222-us-lawmakers-pass-bill-tightening-ai-chip-exports-to-china",
-    "source": "France 24",
-    "weight": 2,
-    "published": "2026-12-22T00:22:19+00:00",
-    "image": "https://s.france24.com/media/display/2f8d8b48-de93-11f1-a9de-29048b396e03/w:1024/p:16x9/2026-11-12T102421Z-1209333075-RC2KYNAHC9BM-RTRMADP-3-NVIDIA-PROBE-CHINA-CHIPS.jpg",
-    "uid": "fdffcd0441d0"
-   },
-   "related": [
-    {
-     "title": "EU 'regrets' US adoption of chip export restrictions as von der Leyen urges rethink",
-     "summary": "Ursula von der Leyen criticised the MATCH Act for imposing extraterritorial curbs on allies, urging Washington to seek common ground. The bill, which risks Chinese retaliation, now awaits President Donald Trump's signature despite his expressed reservations.",
-     "link": "https://www.euronews.com/2026/12/22/eu-regrets-us-adoption-of-chip-export-restrictions-as-von-der-leyen-urges-rethink",
-     "source": "Euronews",
-     "weight": 2,
-     "published": "2026-12-22T03:36:38+00:00",
-     "image": "",
-     "uid": "fa43a7b3baeb"
-    },
-    {
-     "title": "China Slams US ‘Frenzy’ of Chip Curbs, Vows Countermeasures",
-     "summary": "China slammed expansive new chip curbs passed by Congress and threatened to retaliate, accusing Washington of coercion and infringing on other nations’ sovereignty.",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-22/china-commerce-ministry-us-ai-overwatch-chip-curbs-countermeasures-sovereignty",
-     "source": "Bloomberg",
-     "weight": 3,
-     "published": "2026-12-22T06:21:43+00:00",
-     "image": "",
-     "uid": "f11126a38471"
-    },
-    {
-     "title": "China summons its chipmakers over threat from new US export controls",
-     "summary": "CXMT and YMTC called in to report on stocks of key chipmaking equipment targeted by legislation",
-     "link": "https://www.ft.com/content/c1b84838-575f-4ec2-a9f6-05d81f144bb2?syn-25a6b1a6=1",
-     "source": "Financial Times",
-     "weight": 3,
-     "published": "2026-12-22T05:12:13+00:00",
-     "image": "",
-     "uid": "05da491ce6b9"
-    },
-    {
-     "title": "What US chip export controls will mean for Nvidia and the world",
-     "summary": "Powerful package of legislation could unsettle American allies, including the Netherlands, Japan and South Korea",
-     "link": "https://www.ft.com/content/3b0a28cf-fb16-4eca-b7cc-ad0a500ea35e?syn-25a6b1a6=1",
-     "source": "Financial Times",
-     "weight": 3,
-     "published": "2026-12-22T04:49:27+00:00",
-     "image": "",
-     "uid": "783eb25133eb"
-    }
-   ],
-   "topic": "USA, il Congresso approva le restrizioni sull'export di chip AI verso la Cina, la Cina minaccia ritorsioni, la UE protesta",
-   "reason": "Ne parlano tutte le testate principali. La legge, approvata all'unanimità, ora aspetta la firma di Trump. La Cina minaccia ritorsioni e la UE protesta per le restrizioni imposte anche agli alleati: conseguenze dirette per l'Europa e per i mercati.",
-   "message_id": 369,
-   "chat": "1286321102",
-   "created": "2026-12-22T06:32:28.212893+00:00"
-  },
   "1230133732": {
    "main": {
     "title": "Istat: a novembre aumento record del 50,3% nei prezzi di energia elettrica e gas",
