@@ -215,7 +215,8 @@
   "2026-12-22": [
    "07:30",
    "12:30",
-   "18:00"
+   "18:00",
+   "21:00"
   ]
  },
  "last_refresh": "",
@@ -286,6 +287,45 @@
    "message_id": 371,
    "chat": "1286321102",
    "created": "2026-12-22T17:01:49.211084+00:00"
+  },
+  "2102336238": {
+   "main": {
+    "title": "Israel's Eisenkot lands in Florida for first meeting with Trump",
+    "summary": "New Israeli Prime Minister Gadi Eisenkot will talk Iran, Gaza in his first face-to-face with President Trump.",
+    "link": "https://www.cnbc.com/2026/12/22/israel-eisenkot-trump.html",
+    "source": "CNBC",
+    "weight": 2,
+    "published": "2026-12-22T19:59:33+00:00",
+    "image": "",
+    "uid": "b7762d739a0e"
+   },
+   "related": [
+    {
+     "title": "Trump ad Axios, 'Netanyahu cerca di sabotare il nuovo governo di Israele'",
+     "summary": "L'intervista prima dell'incontro con Eisenkot",
+     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/22/trump-ad-axios-netanyahu-cerca-di-sabotare-il-nuovo-governo-di-israele_d0b62811-61d1-4949-a848-0267e5979c9b.html",
+     "source": "ANSA",
+     "weight": 2,
+     "published": "2026-12-22T19:05:57+00:00",
+     "image": "",
+     "uid": "a106419726ca"
+    },
+    {
+     "title": "Knesset to probe claims of Iran strike",
+     "summary": "Israeli Prime Minister Gadi Eisenkot has instructed a Knesset committee to investigate claims that former Prime Minister Benjamin Netanyahu was planning to launch a strike on Iran shortly before the new government was sworn in. The move comes just a day after Netanyahu claimed that it was Eisenkot himself who called off the planned attack. Ophelie Jacobson has the latest.",
+     "link": "https://www.france24.com/en/knesset-to-probe-claims-of-iran-strike",
+     "source": "France 24",
+     "weight": 2,
+     "published": "2026-12-22T16:10:32+00:00",
+     "image": "https://s.france24.com/media/display/def8cdd8-fe21-11f1-8fba-93f4f5b28d02/w:1024/p:16x9/EN-20261222-160451-160629-CS-01.jpg",
+     "uid": "4e883e5ef72a"
+    }
+   ],
+   "topic": "Primo incontro Trump-Eisenkot su Iran e Gaza, Trump accusa Netanyahu di sabotaggio",
+   "reason": "",
+   "message_id": 372,
+   "chat": "1286321102",
+   "created": "2026-12-22T20:02:34.176031+00:00"
   }
  }
 }
