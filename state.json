@@ -227,65 +227,6 @@
  ],
  "awaiting_fix": {},
  "proposals": {
-  "073038bfa0": {
-   "main": {
-    "title": "Trump says ‘no immediate plan’ to take new military action in Iran with Israel",
-    "summary": "US president confirms Washington will stop annual aid after meeting with new prime minister Gadi Eisenkot",
-    "link": "https://www.ft.com/content/2d65f671-24d0-4da1-8c87-6622fef0db52?syn-25a6b1a6=1",
-    "source": "Financial Times",
-    "weight": 3,
-    "published": "2026-12-23T00:45:15+00:00",
-    "image": "",
-    "uid": "ac09c2ebcf49"
-   },
-   "related": [
-    {
-     "title": "Trump e Eisenkot: nessun piano immediato per nuovi attacchi all’Iran",
-     "summary": "Il presidente americano incontra il nuovo premier israeliano e gela Netanyahu su Teheran. In un’intervista con i media d’Israele indica che Bibi «cerca di sabotare il nuovo governo».",
-     "link": "https://www.ilsole24ore.com/art/trump-e-eisenkot-nessun-piano-immediato-nuovi-attacchi-all-iran-AJGXWquC",
-     "source": "Il Sole 24 Ore",
-     "weight": 2,
-     "published": "2026-12-23T05:53:30+00:00",
-     "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/23/Immagini/Ritagli/2026-12-23T003334Z_532220611_HP1EMCM1TMH0S_RTRMADP_5_USA-TRUMP-U14287545154jwg-1440x752@IlSole24Ore-Web.JPG",
-     "uid": "cd7a2af00de8"
-    },
-    {
-     "title": "Trump rules out immediate joint Iran offensive after meeting Israeli PM Eisenkot",
-     "summary": "After meeting new Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago, the US president said there are no immediate plans for a joint offensive in Iran. The pair also discussed disarming Hamas and potential Israeli troop withdrawals from Syria.",
-     "link": "https://www.euronews.com/2026/12/23/trump-rules-out-immediate-joint-iran-offensive-after-meeting-israeli-pm-eisenkot",
-     "source": "Euronews",
-     "weight": 2,
-     "published": "2026-12-23T04:27:00+00:00",
-     "image": "",
-     "uid": "b9a6382d1da8"
-    },
-    {
-     "title": "Trump says 'no immediate plan' for new military action against Iran",
-     "summary": "Trump spoke after his first meeting with Israeli Prime Minister Gadi Eisenkot, hours after Benjamin Netanyahu urged new strikes on Iran.",
-     "link": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html",
-     "source": "CNBC",
-     "weight": 2,
-     "published": "2026-12-23T03:11:07+00:00",
-     "image": "",
-     "uid": "38dec13b46d5"
-    },
-    {
-     "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-     "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
-     "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "weight": 3,
-     "published": "2026-12-23T06:15:28+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4074/live/3ad08990-fe75-11f1-b47d-9fa1cadb0892.jpg",
-     "uid": "391ac384ee70"
-    }
-   ],
-   "topic": "Trump-Eisenkot: nessun piano immediato contro l'Iran, stop agli aiuti annuali a Israele",
-   "reason": "Svolta nel rischio di guerra USA-Iran, ripresa da quasi tutte le testate: il petrolio scende, con effetti diretti su energia e bollette in Italia.",
-   "message_id": 373,
-   "chat": "1286321102",
-   "created": "2026-12-23T06:30:39.161089+00:00"
-  },
   "123043daa5": {
    "main": {
     "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
