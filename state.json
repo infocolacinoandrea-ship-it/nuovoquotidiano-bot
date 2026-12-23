@@ -224,65 +224,6 @@
  ],
  "awaiting_fix": {},
  "proposals": {
-  "1801482ca4": {
-   "main": {
-    "title": "Chip stocks fall on US export curbs",
-    "summary": "Legislation passed on Monday threatens to reignite trade tensions between Washington and Beijing",
-    "link": "https://www.ft.com/content/e067585f-172f-41df-9175-4821b3e83215?syn-25a6b1a6=1",
-    "source": "Financial Times",
-    "weight": 3,
-    "published": "2026-12-22T16:25:12+00:00",
-    "image": "",
-    "uid": "859a1eef131e"
-   },
-   "related": [
-    {
-     "title": "Chip stocks fall after House passes bill tightening AI export controls",
-     "summary": "ASML warned U.S. legislation could limit its ability to service chipmaking tools in China, worsen chip shortages and spur Chinese alternatives.",
-     "link": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
-     "source": "CNBC",
-     "weight": 2,
-     "published": "2026-12-22T15:58:51+00:00",
-     "image": "",
-     "uid": "cdf16b51bf20"
-    },
-    {
-     "title": "U.S. Restrictions on A.I. Chips Draws Backlash From China, Europe and Japan",
-     "summary": "Legislation awaiting President Trump’s approval would make it harder for countries to buy advanced American technology.",
-     "link": "https://www.nytimes.com/2026/12/22/business/ai-chips-export-us-china-eu-japan.html",
-     "source": "New York Times",
-     "weight": 3,
-     "published": "2026-12-22T15:54:21+00:00",
-     "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22biz-chip-response-qtzg/22biz-chip-response-qtzg-mediumSquareAt3X.jpg",
-     "uid": "faf07277d534"
-    },
-    {
-     "title": "China and EU criticise US move to restrict AI chip exports",
-     "summary": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
-     "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "weight": 3,
-     "published": "2026-12-22T14:38:28+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg",
-     "uid": "94ac4f93b603"
-    },
-    {
-     "title": "Nvidia scandal: US Congress passes bill tightening chip export controls",
-     "summary": "In the wake of the Nvidia scandal, the US Congress has passed a bill to tighten export controls on chips critical to AI, risking retaliatory measures from Beijing.",
-     "link": "https://www.france24.com/en/video/20261222-nvidia-scandal-us-congress-passes-bill-tightening-chip-export-controls",
-     "source": "France 24",
-     "weight": 2,
-     "published": "2026-12-22T15:19:38+00:00",
-     "image": "https://s.france24.com/media/display/dc01f430-fe1a-11f1-b3c5-216aed18483f/w:1024/p:16x9/Nvidia-EN-vignette.jpg",
-     "uid": "c08a76016466"
-    }
-   ],
-   "topic": "Congresso USA approva stretta export chip AI, Cina minaccia ritorsioni e l'UE critica",
-   "reason": "La notizia è ripresa da molte testate autorevoli. La legge rischia di riaccendere la guerra commerciale tra USA e Cina, colpisce i titoli dei chip ed europei come ASML, e porta le critiche di UE e Giappone e la minaccia di contromisure da Pechino.",
-   "message_id": 371,
-   "chat": "1286321102",
-   "created": "2026-12-22T17:01:49.211084+00:00"
-  },
   "2102336238": {
    "main": {
     "title": "Israel's Eisenkot lands in Florida for first meeting with Trump",
