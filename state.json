@@ -228,65 +228,6 @@
  ],
  "awaiting_fix": {},
  "proposals": {
-  "123043daa5": {
-   "main": {
-    "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
-    "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
-    "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "weight": 3,
-    "published": "2026-12-23T10:15:38+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b594/live/ced442c0-febc-11f1-b629-6b90790b66f4.jpg",
-    "uid": "1abcfb423264"
-   },
-   "related": [
-    {
-     "title": "Russia Attacks Ukraine Ahead of Christmas Truce",
-     "summary": "The attack, which hit Kyiv and other cities, killed a number of people and knocked out electricity in the capital.",
-     "link": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html",
-     "source": "New York Times",
-     "weight": 3,
-     "published": "2026-12-23T10:59:23+00:00",
-     "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23int-ukraine-strikes-01-cjzm/23int-ukraine-strikes-01-cjzm-mediumSquareAt3X.jpg",
-     "uid": "bd97279dc170"
-    },
-    {
-     "title": "Ukraine: Waves of Russian missiles launches hours before holiday ceasefire",
-     "summary": "Tensions are mounting in Ukraine ahead of the first of three negotiated Christmas truces, due to take effect on Wednesday evening. Russian strikes have hit both Kyiv and the southern city of Zaporizhzhia over the past 24 hours, killing and injuring several civilians. Ukraine, meanwhile, says it has struck a Russian military target using its first domestically produced ballistic missile. But will the first ceasefire hold? A report by Eva van Dam.",
-     "link": "https://www.france24.com/en/ukraine-waves-of-russian-missiles-launches-hours-before-holiday-ceasefire",
-     "source": "France 24",
-     "weight": 2,
-     "published": "2026-12-23T09:39:50+00:00",
-     "image": "https://s.france24.com/media/display/76417df6-feb4-11f1-b419-93f4f5b28d02/w:1024/p:16x9/EN-20261223-100810-100949-CS.jpg",
-     "uid": "45bb2463faf4"
-    },
-    {
-     "title": "Deadly Russian strikes hit Ukraine ahead of Christmas ceasefire",
-     "summary": "Russia has unleashed deadly strikes on Kyiv and Zaporizhzhia, killing civilians, devastating residential areas",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/deadly-russian-strikes-hit-ukraine-ahead-of-christmas-ceasefire?traffic_source=rss",
-     "source": "Al Jazeera",
-     "weight": 2,
-     "published": "2026-12-23T09:22:23+00:00",
-     "image": "",
-     "uid": "0b117d48329f"
-    },
-    {
-     "title": "Kiev, raid russo su ponte nord, 330mila senza elettricità",
-     "summary": "Dieci morti in Ucraina in 48 ore alla vigilia della tregua",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/23/kiev-raid-russo-su-ponte-nord-330mila-senza-elettricita_4dd735d1-053c-4e17-b7d9-adabe75ef5c8.html",
-     "source": "ANSA",
-     "weight": 2,
-     "published": "2026-12-23T08:27:42+00:00",
-     "image": "",
-     "uid": "d2d0837f0b54"
-    }
-   ],
-   "topic": "Raid russi su Kiev e Zaporizhzhia alla vigilia della tregua di Natale",
-   "reason": "La storia è ripresa da molte testate autorevoli: secondo la BBC i raid hanno fatto almeno 10 morti, e a Kiev 330mila persone sono rimaste senza elettricità (ANSA), poche ore prima della prima delle tre tregue di Natale concordate, che inizia stasera.",
-   "message_id": 374,
-   "chat": "1286321102",
-   "created": "2026-12-23T11:30:44.162375+00:00"
-  },
   "180232631b": {
    "main": {
     "title": "Finland's military says the object it shot down over central region came from Russia",
