@@ -215,7 +215,8 @@
   "2026-12-23": [
    "07:30",
    "12:30",
-   "18:00"
+   "18:00",
+   "21:00"
   ]
  },
  "last_refresh": "",
@@ -266,6 +267,65 @@
    "message_id": 375,
    "chat": "1286321102",
    "created": "2026-12-23T17:02:32.474743+00:00"
+  },
+  "210129df84": {
+   "main": {
+    "title": "Legge sui chip, Trump avverte: c’è il rischio di una guerra commerciale globale",
+    "summary": "Dal nostro corrispondente NEW YORK - Donald Trump si scaglia contro la nuova legge approvata dal Congresso americano per fermare vendite e contrabbando di potenti microchip alla Cina e il...",
+    "link": "https://www.ilsole24ore.com/art/legge-chip-trump-avverte-c-e-rischio-una-guerra-commerciale-globale-AJspnkvC",
+    "source": "Il Sole 24 Ore",
+    "weight": 2,
+    "published": "2026-12-23T19:31:16+00:00",
+    "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/24/Immagini/Ritagli/trump-U26835350443xQp-1440x752@IlSole24Ore-Web.jpg",
+    "uid": "7ea73bc8e589"
+   },
+   "related": [
+    {
+     "title": "Trump leaves open whether he’ll sign AI chip export control bill",
+     "summary": "Trump said “we’ll see” when asked whether he would sign bipartisan legislation tightening U.S. export controls on advanced AI chips bound for China.",
+     "link": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
+     "source": "CNBC",
+     "weight": 2,
+     "published": "2026-12-23T16:04:16+00:00",
+     "image": "",
+     "uid": "92c60d0fb3d7"
+    },
+    {
+     "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
+     "summary": "ASML is pushing back against U.S. legislation that could restrict its ability to sell and service certain chipmaking machines in China.",
+     "link": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
+     "source": "CNBC",
+     "weight": 2,
+     "published": "2026-12-23T17:10:38+00:00",
+     "image": "",
+     "uid": "73954d672491"
+    },
+    {
+     "title": "U.S. Firms Fear Renewed Restrictions on Rare Earths From China",
+     "summary": "Manufacturers are bracing for stricter curbs from China on critical minerals, in retaliation for legislation to restrict exports of U.S. chips to China.",
+     "link": "https://www.nytimes.com/2026/12/23/business/us-manufacturers-rare-earths-china.html",
+     "source": "New York Times",
+     "weight": 3,
+     "published": "2026-12-23T19:00:42+00:00",
+     "image": "https://static01.nyt.com/images/2026/12/23/multimedia/00biz-rare-earths-01-jgbh/00biz-rare-earths-01-jgbh-mediumSquareAt3X.jpg",
+     "uid": "8065dece99e3"
+    },
+    {
+     "title": "Nvidia to keep ownership of AI chips in doubtful deals, Huang says",
+     "summary": "Nvidia's chief executive says the company will rent rather than sell its AI chips where it has doubts about a customer, as Washington moves to tighten export controls.",
+     "link": "https://www.euronews.com/2026/12/23/nvidia-to-keep-ownership-of-ai-chips-in-doubtful-deals-huang-says",
+     "source": "Euronews",
+     "weight": 2,
+     "published": "2026-12-23T19:55:27+00:00",
+     "image": "",
+     "uid": "3896893a22d5"
+    }
+   ],
+   "topic": "Legge USA sui chip verso la Cina, Trump avverte del rischio di guerra commerciale globale",
+   "reason": "Ne parlano più testate. In ballo ci sono le terre rare (si teme una ritorsione della Cina), l'europea ASML e le catene di fornitura globali. Le ricadute toccano anche l'Europa.",
+   "message_id": 376,
+   "chat": "1286321102",
+   "created": "2026-12-23T20:01:29.817069+00:00"
   }
  }
 }
