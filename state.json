@@ -224,45 +224,6 @@
  ],
  "awaiting_fix": {},
  "proposals": {
-  "180232631b": {
-   "main": {
-    "title": "Finland's military says the object it shot down over central region came from Russia",
-    "summary": "Finland said earlier this month that it was acquiring a counter-drone system on its border with Russia and the coastline amid increased drone activity linked to the Russian full-scale invasion of Ukraine.",
-    "link": "https://www.euronews.com/2026/12/23/finlands-air-force-says-it-shot-down-suspected-drone-over-central-region",
-    "source": "Euronews",
-    "weight": 2,
-    "published": "2026-12-23T12:52:54+00:00",
-    "image": "",
-    "uid": "6d3cbbc0065a"
-   },
-   "related": [
-    {
-     "title": "Capo aeronautica finlandese, 'velivolo abbattuto veniva dalla Russia'",
-     "summary": "'Era un oggetto senza pilota, non confermo se drone o missile'",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/23/capo-aeronautica-finlandese-velivolo-abbattuto-veniva-dalla-russia_639127aa-d117-44e5-8dad-980dc6d352c2.html",
-     "source": "ANSA",
-     "weight": 2,
-     "published": "2026-12-23T15:18:22+00:00",
-     "image": "",
-     "uid": "5331c724c195"
-    },
-    {
-     "title": "Stubb, 'la guerra si combatte vicino ai nostri confini'",
-     "summary": "Presidente finlandese dopo l'abbattimento di un velivolo sospetto, 'in corso un'indagine'",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/23/stubb-la-guerra-si-combatte-vicino-ai-nostri-confini_1923f7ec-45b1-49d9-9831-7a052565b9f0.html",
-     "source": "ANSA",
-     "weight": 2,
-     "published": "2026-12-23T15:32:15+00:00",
-     "image": "",
-     "uid": "c0e2899f8abe"
-    }
-   ],
-   "topic": "Finland's military says the object it shot down over central region came from Russia",
-   "reason": "",
-   "message_id": 375,
-   "chat": "1286321102",
-   "created": "2026-12-23T17:02:32.474743+00:00"
-  },
   "210129df84": {
    "main": {
     "title": "Legge sui chip, Trump avverte: c’è il rischio di una guerra commerciale globale",
