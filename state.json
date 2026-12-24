@@ -213,7 +213,8 @@
    "21:00"
   ],
   "2026-12-24": [
-   "07:30"
+   "07:30",
+   "12:30"
   ]
  },
  "last_refresh": "",
@@ -284,6 +285,65 @@
    "message_id": 377,
    "chat": "1286321102",
    "created": "2026-12-24T06:31:01.812040+00:00"
+  },
+  "12302279d3": {
+   "main": {
+    "title": "US and China agree 6-month extension to trade truce",
+    "summary": "Treasury secretary Scott Bessent says two nations agree to move Busan Agreement expiration to July",
+    "link": "https://www.ft.com/content/07d20f82-4e8e-45da-98a8-cd3a722f23c5?syn-25a6b1a6=1",
+    "source": "Financial Times",
+    "weight": 3,
+    "published": "2026-12-24T05:28:15+00:00",
+    "image": "",
+    "uid": "63f24a2f59a6"
+   },
+   "related": [
+    {
+     "title": "U.S. and China Extend Trade Truce to July",
+     "summary": "Both countries agreed to add six months, easing fears of potential Chinese retaliation against new U.S. curbs on chips.",
+     "link": "https://www.nytimes.com/2026/12/23/business/economy/us-china-trade-truce-extended.html",
+     "source": "New York Times",
+     "weight": 3,
+     "published": "2026-12-24T06:37:53+00:00",
+     "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23dc-trade-gbht/23dc-trade-gbht-mediumSquareAt3X.jpg",
+     "uid": "d7b4d4d1d647"
+    },
+    {
+     "title": "EM Stocks, Currencies Gain as US-China Trade Truce Extended",
+     "summary": "Emerging-market stocks and currencies advanced as the US and China agreed to extend their trade truce by six months, easing concerns over global trade and lifting investor appetite for riskier assets.",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-24/em-stocks-currencies-gain-as-us-china-trade-truce-extended",
+     "source": "Bloomberg",
+     "weight": 3,
+     "published": "2026-12-24T10:31:09+00:00",
+     "image": "",
+     "uid": "ad24698e5c5b"
+    },
+    {
+     "title": "US and China Extend Trade Truce, UAE Exits Trump-Linked Crypto Investment",
+     "summary": "Horizons Middle East & Africa is your daily spotlight on one of the world's fastest-growing regions. Live from Dubai, we bring you the latest global markets and analysis, plus news-making interviews, with a special focus on MEA. All that and more, as you head to the office in the Gulf, pause for lunch in Hong Kong, or start your day in London or Johannesburg. (Source: Bloomberg)",
+     "link": "https://www.bloomberg.com/news/videos/2026-12-24/horizons-middle-east-africa-12-24-2026-video",
+     "source": "Bloomberg",
+     "weight": 3,
+     "published": "2026-12-24T07:05:37+00:00",
+     "image": "",
+     "uid": "abd696e6e22c"
+    },
+    {
+     "title": "US and China Play Truce or Dare With Chips and Rare Earths",
+     "summary": "Insight with Haslinda Amin, a daily news program featuring in-depth, high-profile interviews and analysis to give viewers the complete picture on the stories that matter. The show features prominent leaders spanning the worlds of business, finance, politics and culture. (Source: Bloomberg)",
+     "link": "https://www.bloomberg.com/news/videos/2026-12-24/insight-with-haslinda-amin-12-24-2026-video",
+     "source": "Bloomberg",
+     "weight": 3,
+     "published": "2026-12-24T07:10:58+00:00",
+     "image": "",
+     "uid": "c32485702fca"
+    }
+   ],
+   "topic": "USA-Cina prorogano di 6 mesi la tregua commerciale (fino a luglio)",
+   "reason": "Decisione tra le due prime economie al mondo, ripresa da FT, NYT e Bloomberg, che allenta i timori sul commercio globale, sui chip e sulle terre rare, con effetti immediati sui mercati e sull'export europeo.",
+   "message_id": 378,
+   "chat": "1286321102",
+   "created": "2026-12-24T11:30:22.951687+00:00"
   }
  }
 }
