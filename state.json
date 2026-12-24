@@ -227,65 +227,6 @@
  ],
  "awaiting_fix": {},
  "proposals": {
-  "073100b904": {
-   "main": {
-    "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
-    "summary": "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.",
-    "link": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "weight": 3,
-    "published": "2026-12-24T05:21:40+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/df9c/live/76a57e50-fee1-11f1-9964-5fae67907ab3.jpg",
-    "uid": "17c04131e9b2"
-   },
-   "related": [
-    {
-     "title": "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes",
-     "summary": "Trump calls the 48-hour truce a step towards peace and urges both sides to 'fully honor their commitments'.",
-     "link": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes?traffic_source=rss",
-     "source": "Al Jazeera",
-     "weight": 2,
-     "published": "2026-12-24T05:45:04+00:00",
-     "image": "",
-     "uid": "b5f70d54a24d"
-    },
-    {
-     "title": "Fragile Christmas truce begins in Ukraine after deadly Russian strikes",
-     "summary": "A 48-hour Christmas ceasefire between Russia and Ukraine took effect late Wednesday, following a wave of Russian missile and drone attacks that killed at least 12 people across the country. Both sides have threatened immediate retaliation if the truce is breached.",
-     "link": "https://www.france24.com/en/europe/20261223-fragile-christmas-truce-begins-in-ukraine-after-deadly-russian-strikes",
-     "source": "France 24",
-     "weight": 2,
-     "published": "2026-12-23T23:38:15+00:00",
-     "image": "https://s.france24.com/media/display/c3becd58-fed8-11f1-8135-93f4f5b28d02/w:1024/p:16x9/2026-12-23T123929Z-792971432-RC2ODPA325ZO-RTRMADP-3-UKRAINE-CRISIS-ATTACK-KYIV.jpg",
-     "uid": "fd2d4fd5232e"
-    },
-    {
-     "title": "Ukraine: Firefighters battle blaze at ICRC offices in Kyiv after Russian attack",
-     "summary": "Russian strikes killed at least 17 people across Ukraine and left more than 330,000 without power in Kyiv on Wednesday, hours before a US-brokered Christmas ceasefire. A Russian drone also struck the Red Cross offices in the capital, sparking a fire and slightly injuring one employee.",
-     "link": "https://www.euronews.com/video/2026/12/23/ukraine-firefighters-battle-blaze-at-icrc-offices-in-kyiv-after-russian-attack",
-     "source": "Euronews",
-     "weight": 2,
-     "published": "2026-12-23T22:23:27+00:00",
-     "image": "",
-     "uid": "f8fad41f2668"
-    },
-    {
-     "title": "Zelenskyy condemns Russian strikes ahead of Christmas ceasefire",
-     "summary": "Ukrainian President Volodymyr Zelenskyy condemned Russian missile and drone strikes ahead of the agreed upon ceasefire.",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/zelenskyy-condemns-russian-strikes-ahead-of-christmas-ceasefire?traffic_source=rss",
-     "source": "Al Jazeera",
-     "weight": 2,
-     "published": "2026-12-23T23:23:27+00:00",
-     "image": "",
-     "uid": "3e3abf730e78"
-    }
-   ],
-   "topic": "Tregua di Natale di 48 ore tra Russia e Ucraina dopo raid mortali",
-   "reason": "È la prima tregua su tutto il territorio ucraino dalla primavera, mediata dagli USA ed entrata in vigore alla vigilia di Natale dopo raid russi che hanno ucciso decine di persone e colpito anche la Croce Rossa a Kiev. Ne parlano molte testate autorevoli.",
-   "message_id": 377,
-   "chat": "1286321102",
-   "created": "2026-12-24T06:31:01.812040+00:00"
-  },
   "12302279d3": {
    "main": {
     "title": "US and China agree 6-month extension to trade truce",
