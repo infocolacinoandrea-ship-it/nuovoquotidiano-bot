@@ -215,7 +215,8 @@
   "2026-12-24": [
    "07:30",
    "12:30",
-   "18:00"
+   "18:00",
+   "21:00"
   ]
  },
  "last_refresh": "",
@@ -286,6 +287,35 @@
    "message_id": 379,
    "chat": "1286321102",
    "created": "2026-12-24T17:01:26.421712+00:00"
+  },
+  "210239cd83": {
+   "main": {
+    "title": "Trump firma il Farm Bill. Sgarbo all’agroalimentare italiano e sfida sulla candidatura Fao",
+    "summary": "Il presidente degli Stati Uniti, Donald Trump , ha firmato il Farm Bill , una legge quinquennale sull’agricoltura, la prima dal 2018. Il provvedimento, approvato con un ampio sostegno bipartisan sia alla...",
+    "link": "https://www.ilsole24ore.com/art/trump-firma-farm-bill-sgarbo-all-agroalimentare-italiano-e-sfida-candidatura-fao-AJKKFUwC",
+    "source": "Il Sole 24 Ore",
+    "weight": 2,
+    "published": "2026-12-24T17:39:09+00:00",
+    "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/25/Immagini/Ritagli/LP_25052430-U12057011464Tky-1440x752@IlSole24Ore-Web.jpg",
+    "uid": "f76a16935de4"
+   },
+   "related": [
+    {
+     "title": "USA-made 'Brie'?: European producers slam US law targeting flagship food names",
+     "summary": "European food producers on Thursday denounced a provision in a US farm law, signed by President Donald Trump on Wednesday, that seeks to let American producers sell goods abroad under names such as “Camembert” and “prosciutto”, arguing it will undermine protected European specialities.",
+     "link": "https://www.france24.com/en/europe/20261224-usa-made-brie-european-producers-slam-us-law-targeting-flagship-food-names",
+     "source": "France 24",
+     "weight": 2,
+     "published": "2026-12-24T17:03:38+00:00",
+     "image": "https://s.france24.com/media/display/e1cfbe6e-ffc4-11f1-b4fa-c96e65c7c051/w:1024/p:16x9/AFP-20231218-HL-NGUYONNET-2242203-v1-HighRes-FranceDailyLifeSupermarketConsumpt.jpg",
+     "uid": "4eb1ac962b84"
+    }
+   ],
+   "topic": "Trump firma il Farm Bill: via libera a nomi europei come prosciutto e Camembert per i prodotti USA",
+   "reason": "La nuova legge USA permette ai produttori americani di vendere all'estero con nomi come prosciutto e Camembert. Colpisce in modo diretto l'export agroalimentare italiano e i produttori europei protestano già.",
+   "message_id": 380,
+   "chat": "1286321102",
+   "created": "2026-12-24T20:02:39.999165+00:00"
   }
  }
 }
