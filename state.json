@@ -214,7 +214,8 @@
   ],
   "2026-12-25": [
    "07:30",
-   "12:30"
+   "12:30",
+   "18:00"
   ]
  },
  "last_refresh": "",
@@ -255,6 +256,65 @@
    "message_id": 382,
    "chat": "1286321102",
    "created": "2026-12-25T11:32:15.068428+00:00"
+  },
+  "1800275189": {
+   "main": {
+    "title": "Trump says he will sign bill curbing China's access to US AI chips",
+    "summary": "The bill also stops US allies such as the Netherlands from selling advanced chipmaking equipment to China. Beijing has threatened countermeasures.",
+    "link": "https://www.euronews.com/2026/12/25/trump-says-he-will-sign-bill-curbing-chinas-access-to-us-ai-chips",
+    "source": "Euronews",
+    "weight": 2,
+    "published": "2026-12-25T15:56:09+00:00",
+    "image": "",
+    "uid": "4a2dfcf4595a"
+   },
+   "related": [
+    {
+     "title": "China warns of global economic chaos over US chip law",
+     "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+     "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "weight": 3,
+     "published": "2026-12-25T14:01:20+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg",
+     "uid": "6b2f25790700"
+    },
+    {
+     "title": "Tensione Usa-Cina sui chip: Pechino minaccia ritorsioni per la nuova legge americana",
+     "summary": "Pechino esorta gli Stati Uniti a fermare l’iter legislativo. «In caso contrario, risponderemo con decise contromisure»",
+     "link": "https://www.ilsole24ore.com/art/pechino-limiti-usa-chip-danneggeranno-nostre-relazioni-ma-trump-firmero-legge-AJhltnwC",
+     "source": "Il Sole 24 Ore",
+     "weight": 2,
+     "published": "2026-12-25T08:43:00+00:00",
+     "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/26/Immagini/Ritagli/AdobeStock_354681185-U01618555440UWL-1440x752@IlSole24Ore-Web.jpeg",
+     "uid": "5d317b90422b"
+    },
+    {
+     "title": "Supply chain ‘chaos’: China warns US against signing export bill",
+     "summary": "Beijing says the US export control bill risks creating chaos in international industrial and supply chains.",
+     "link": "https://www.aljazeera.com/economy/2026/12/25/supply-chain-chaos-china-warns-us-against-signing-export-bill?traffic_source=rss",
+     "source": "Al Jazeera",
+     "weight": 2,
+     "published": "2026-12-25T15:02:20+00:00",
+     "image": "",
+     "uid": "56be1ab1f420"
+    },
+    {
+     "title": "Trump set to sign bill seeking AI chip curbs on China: What we know",
+     "summary": "The US president says he will sign into law a sweeping overhaul of export controls prompted by the Nvidia scandal.",
+     "link": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know?traffic_source=rss",
+     "source": "Al Jazeera",
+     "weight": 2,
+     "published": "2026-12-25T08:54:51+00:00",
+     "image": "",
+     "uid": "7fa19527aa44"
+    }
+   ],
+   "topic": "Trump firma legge su chip AI contro la Cina, Pechino minaccia ritorsioni",
+   "reason": "È ripresa da cinque testate e tocca anche l'Europa: la legge vieta anche agli alleati come i Paesi Bassi di vendere macchinari per chip alla Cina, Pechino minaccia contromisure e Trump stesso ammette il rischio di una \"guerra commerciale su larga scala\".",
+   "message_id": 383,
+   "chat": "1286321102",
+   "created": "2026-12-25T17:00:27.840746+00:00"
   }
  }
 }
