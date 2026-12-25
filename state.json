@@ -224,65 +224,6 @@
  ],
  "awaiting_fix": {},
  "proposals": {
-  "180125cfd4": {
-   "main": {
-    "title": "Kremlin dismisses calls to extend 48-hour Ukraine truce",
-    "summary": "It follows calls by Ukrainian President Volodymyr Zelensky, backed by several European countries, for a longer ceasefire lasting until Orthodox Christmas in January.",
-    "link": "https://www.bbc.co.uk/news/videos/c6800l3d0jxeo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "weight": 3,
-    "published": "2026-12-24T13:22:27+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a98f/live/d6c8b400-ff9a-11f1-83aa-1be806eb3ef7.jpg",
-    "uid": "2d15d3ae8bd5"
-   },
-   "related": [
-    {
-     "title": "Putin, 'nessuno ci ha chiesto di prolungare il cessate il fuoco'",
-     "summary": "Dopo l'appello di Zelensky e dei Paesi Ue",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/24/putin-nessuno-ci-ha-chiesto-di-prolungare-il-cessate-il-fuoco_be9f1b53-cc6a-40b6-89cb-76b0f853dd4d.html",
-     "source": "ANSA",
-     "weight": 2,
-     "published": "2026-12-24T16:43:19+00:00",
-     "image": "",
-     "uid": "d3a4a86109b7"
-    },
-    {
-     "title": "Putin mette in dubbio la 'legittimità' di Zelensky per firmare la pace",
-     "summary": "'Il mandato dura cinque anni e non sono ammesse proroghe'",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/24/putin-mette-in-dubbio-la-legittimita-di-zelensky-per-firmare-la-pace_c825b34d-b4de-4e3e-a657-358ed19a7a0b.html",
-     "source": "ANSA",
-     "weight": 2,
-     "published": "2026-12-24T16:21:32+00:00",
-     "image": "",
-     "uid": "6af952710b52"
-    },
-    {
-     "title": "Russia and Ukraine largely observe holiday ceasefire",
-     "summary": "Conflict slows but both sides report violations of truce brokered by US President Donald Trump",
-     "link": "https://www.ft.com/content/354a790d-58e5-4005-a0dc-b43c4704367c?syn-25a6b1a6=1",
-     "source": "Financial Times",
-     "weight": 3,
-     "published": "2026-12-24T14:02:45+00:00",
-     "image": "",
-     "uid": "0d9707b630ca"
-    },
-    {
-     "title": "Ukraine and allies call on Russia to extend Christmas truce into January",
-     "summary": "Ukraine and Russia have agreed to three separate 48-hour ceasefires between 24 December and Orthodox Christmas on 6 January.",
-     "link": "https://www.euronews.com/2026/12/24/ukraine-and-allies-call-on-russia-to-extend-christmas-truce-into-january",
-     "source": "Euronews",
-     "weight": 2,
-     "published": "2026-12-24T12:47:15+00:00",
-     "image": "",
-     "uid": "798936bd08ed"
-    }
-   ],
-   "topic": "Tregua di Natale Russia-Ucraina, Putin respinge la proroga e mette in dubbio la legittimità di Zelensky",
-   "reason": "Prima tregua sul fronte ucraino ripresa da molte testate (BBC, FT, Euronews, ANSA): Kiev e Paesi UE chiedono di prolungarla fino a gennaio, il Cremlino dice no e Putin contesta la legittimità di Zelensky a firmare la pace, con conseguenze dirette sulla sicurezza europea.",
-   "message_id": 379,
-   "chat": "1286321102",
-   "created": "2026-12-24T17:01:26.421712+00:00"
-  },
   "210239cd83": {
    "main": {
     "title": "Trump firma il Farm Bill. Sgarbo all’agroalimentare italiano e sfida sulla candidatura Fao",
