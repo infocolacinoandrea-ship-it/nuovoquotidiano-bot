@@ -213,7 +213,8 @@
    "21:00"
   ],
   "2026-12-25": [
-   "07:30"
+   "07:30",
+   "12:30"
   ]
  },
  "last_refresh": "",
@@ -284,6 +285,35 @@
    "message_id": 381,
    "chat": "1286321102",
    "created": "2026-12-25T06:32:02.570523+00:00"
+  },
+  "123214106c": {
+   "main": {
+    "title": "Stubb, 'il drone abbattuto la notte del 23 dicembre era un missile russo'",
+    "summary": "Presidente: 'Per ora non riteniamo fosse un attacco mirato alla Finlandia'",
+    "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/25/stubb-il-drone-abbattuto-la-notte-del-23-dicembre-era-un-missile-russo_ea1dbc12-445c-4a59-8fcf-7fe7288209f2.html",
+    "source": "ANSA",
+    "weight": 2,
+    "published": "2026-12-25T11:21:45+00:00",
+    "image": "",
+    "uid": "a1f77fd30b56"
+   },
+   "related": [
+    {
+     "title": "Stubb Says Finland Shot Down a Likely Russian Missile This Week",
+     "summary": "Finland said the unmanned missile its airforce shot down in its airspace on Wednesday was “highly likely” Russian.",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-25/stubb-says-finland-shot-down-a-likely-russian-missile-this-week",
+     "source": "Bloomberg",
+     "weight": 3,
+     "published": "2026-12-25T10:58:42+00:00",
+     "image": "",
+     "uid": "43afb866fdc3"
+    }
+   ],
+   "topic": "Finlandia abbatte probabile missile russo nel suo spazio aereo",
+   "reason": "Un missile con ogni probabilità russo abbattuto nello spazio aereo di un Paese NATO e UE è un fatto nuovo e grave per la sicurezza europea, ripreso da ANSA e Bloomberg.",
+   "message_id": 382,
+   "chat": "1286321102",
+   "created": "2026-12-25T11:32:15.068428+00:00"
   }
  }
 }
