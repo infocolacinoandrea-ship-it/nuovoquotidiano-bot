@@ -227,65 +227,6 @@
  ],
  "awaiting_fix": {},
  "proposals": {
-  "0732029d4e": {
-   "main": {
-    "title": "Trump says weighing whether Cuba military action necessary",
-    "summary": "US President Donald Trump said Thursday he would decide in the \"next couple of weeks\" whether launching military operations against Cuba was necessary, dampening expectations of a year-end intervention.",
-    "link": "https://www.france24.com/en/americas/20261224-trump-says-weighing-whether-cuba-military-action-necessary",
-    "source": "France 24",
-    "weight": 2,
-    "published": "2026-12-24T21:29:40+00:00",
-    "image": "https://s.france24.com/media/display/20284246-ffe1-11f1-bbfa-c96e65c7c051/w:1024/p:16x9/4777a649ac562c5f21689abc9acbb9bc27ecd228.jpg",
-    "uid": "67eadb801ab6"
-   },
-   "related": [
-    {
-     "title": "Trump doesn't rule out US military action against Cuba",
-     "summary": "Cuban President Miguel Diaz-Canel warns of a fierce response to any attack, while Trump says he considers that Cuba cannot possess weapons that threaten US security.",
-     "link": "https://www.dw.com/en/trump-doesn-t-rule-out-us-military-action-against-cuba/a-80293716?maca=en-rss-en-all-1573-rdf",
-     "source": "Deutsche Welle",
-     "weight": 2,
-     "published": "2026-12-25T04:29:00+00:00",
-     "image": "",
-     "uid": "63496d66fabd"
-    },
-    {
-     "title": "Trump, 'Cuba non deve avere armi, nulla che possa minacciare minimamente gli Usa'",
-     "summary": "'E' una nazione debole e fallita, in 60 anni nessun presidente ha mai fatto nulla'",
-     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/25/trump-cuba-non-deve-avere-armi-nulla-che-possa-minacciare_3b2db7ac-aa42-45a1-9532-e8a1710f9a9c.html",
-     "source": "ANSA",
-     "weight": 2,
-     "published": "2026-12-25T04:20:44+00:00",
-     "image": "",
-     "uid": "fc36fab424b2"
-    },
-    {
-     "title": "Trump says Rubio talks to Cuba ‘a lot’, calls island a ‘failed nation’",
-     "summary": "US president does not rule out seeking regime change during remarks on Christmas Eve.",
-     "link": "https://www.aljazeera.com/news/2026/12/25/trump-says-rubio-talks-to-cuba-a-lot-calls-island-a-failed-nation?traffic_source=rss",
-     "source": "Al Jazeera",
-     "weight": 2,
-     "published": "2026-12-25T00:21:25+00:00",
-     "image": "",
-     "uid": "0bacf846a7b5"
-    },
-    {
-     "title": "L'Avana, 'Trump? Noi siamo pronti ad affrontarlo, nessuno pensa a scappare'",
-     "summary": "Ambasciatore Cuba all'Onu alla Cbs, 'dubito militari Usa sull'isola nel 2027'",
-     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/25/lavana-trump-noi-siamo-pronti-ad-affrontarlo-nessuno-pensa-a-scappare_29ebdf8e-9ddb-4ad7-b11b-42f6bf2e4206.html",
-     "source": "ANSA",
-     "weight": 2,
-     "published": "2026-12-25T00:28:25+00:00",
-     "image": "",
-     "uid": "6b1a2f49cf49"
-    }
-   ],
-   "topic": "Trump valuta azione militare contro Cuba",
-   "reason": "Trump non esclude un'azione militare né un cambio di regime a Cuba e dice che deciderà \"nelle prossime settimane\": è una nuova escalation geopolitica ripresa da più testate (France 24, DW, Al Jazeera, ANSA).",
-   "message_id": 381,
-   "chat": "1286321102",
-   "created": "2026-12-25T06:32:02.570523+00:00"
-  },
   "123214106c": {
    "main": {
     "title": "Stubb, 'il drone abbattuto la notte del 23 dicembre era un missile russo'",
