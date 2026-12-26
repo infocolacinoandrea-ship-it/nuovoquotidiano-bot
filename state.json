@@ -228,65 +228,6 @@
  ],
  "awaiting_fix": {},
  "proposals": {
-  "1232353d90": {
-   "main": {
-    "title": "US warship seen near Cuba after Trump’s latest threat: What we know so far",
-    "summary": "USS Hershel 'Woody' Williams seen near Cuban waters, days after reports of US military drills close to Guantanamo Bay.",
-    "link": "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far?traffic_source=rss",
-    "source": "Al Jazeera",
-    "weight": 2,
-    "published": "2026-12-26T09:35:41+00:00",
-    "image": "",
-    "uid": "a6610a9d498d"
-   },
-   "related": [
-    {
-     "title": "US warship spotted off the coast of Cuba amid mounting tensions",
-     "summary": "The US warship Hershel “Woody” Williams was spotted off the Cuban coast over the Christmas holidays by cruise ship passengers, as tensions between Washington and Havana continue to mount. The sighting comes after US President Donald Trump said on Thursday that he would decide “in the next couple of weeks” whether to launch military operations against the communist-run island.",
-     "link": "https://www.france24.com/en/americas/20261226-us-warship-spotted-off-the-coast-of-cuba-amid-mounting-tensions",
-     "source": "France 24",
-     "weight": 2,
-     "published": "2026-12-26T11:11:43+00:00",
-     "image": "https://s.france24.com/media/display/05f0416a-0119-11f2-bbca-93f4f5b28d02/w:1024/p:16x9/2026-12-26T055813Z-1807321151-RC2BFPACF8Z6-RTRMADP-3-USA-DEFENCE-CUBA.jpg",
-     "uid": "6f35993d520a"
-    },
-    {
-     "title": "Nave da guerra Usa al largo delle coste di Cuba. Il monito di Bannon",
-     "summary": "Un video girato il 24 dicembre mostra l’unità navale a 12 chilometri da Playa Covarrubias, a circa 10 ore di viaggio da L’Avana",
-     "link": "https://www.ilsole24ore.com/art/nave-guerra-usa-largo-coste-cuba-AJl17JxC",
-     "source": "Il Sole 24 Ore",
-     "weight": 2,
-     "published": "2026-12-26T06:49:00+00:00",
-     "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/27/Immagini/Ritagli/2026-12-26T055813Z_1807321151_RC2BFPACF8Z6_RTRMADP_5_USA-DEFENCE-CUBA-U32046731768Pgy-1440x752@IlSole24Ore-Web.JPG",
-     "uid": "a6aee92c7f54"
-    },
-    {
-     "title": "Díaz-Canel: \"Se qualcuno fa un passo falso con Cuba troverà l'inferno\"",
-     "summary": "La popolazione è invitata a \"restare in allerta\" anche durante le festività",
-     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/26/diaz-canel-se-qualcuno-fa-un-passo-falso-con-cuba-trovera-linferno_86946c23-2558-4265-93bf-5d09b39f887d.html",
-     "source": "ANSA",
-     "weight": 2,
-     "published": "2026-12-26T10:33:23+00:00",
-     "image": "",
-     "uid": "2b6e002be5fc"
-    },
-    {
-     "title": "China says US must ‘stop threatening Cuba’",
-     "summary": "China’s foreign ministry has condemned threats by the United States towards Cuba.",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/china-says-us-must-stop-threatening?traffic_source=rss",
-     "source": "Al Jazeera",
-     "weight": 2,
-     "published": "2026-12-26T10:24:52+00:00",
-     "image": "",
-     "uid": "04c88f00f5e2"
-    }
-   ],
-   "topic": "Nave da guerra USA al largo di Cuba, Díaz-Canel avverte, Cina condanna",
-   "reason": "È la notizia più ripresa dalle testate. Una nave militare USA davanti a Cuba fa temere un intervento, Díaz-Canel risponde con un avvertimento e la Cina chiede agli Stati Uniti di smettere di minacciare l'isola.",
-   "message_id": 386,
-   "chat": "1286321102",
-   "created": "2026-12-26T11:32:35.398661+00:00"
-  },
   "1800392ba0": {
    "main": {
     "title": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
