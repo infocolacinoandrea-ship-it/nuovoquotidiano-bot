@@ -212,7 +212,9 @@
    "18:00",
    "21:00"
   ],
-  "2026-12-26": []
+  "2026-12-26": [
+   "07:30"
+  ]
  },
  "last_refresh": "",
  "paused": false,
@@ -223,5 +225,65 @@
   "135194270"
  ],
  "awaiting_fix": {},
- "proposals": {}
+ "proposals": {
+  "0731386b4c": {
+   "main": {
+    "title": "Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor",
+    "summary": "At least 11 people were reported injured, and water supply cut to the entire eastern part of Ukraine's capital.",
+    "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "weight": 3,
+    "published": "2026-12-26T04:59:12+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3dc4/live/f3b90420-00c6-11f2-a7c2-7d9db0231cd7.jpg",
+    "uid": "d641aa3fbebd"
+   },
+   "related": [
+    {
+     "title": "Ukraine war live: Russian missiles hit Kyiv after Christmas truce ends",
+     "summary": "Russian ballistic missiles struck Kyiv about an hour after the 48-hour Christmas ceasefire expired on Friday night. Explosions rocked the Ukrainian capital and residents were urged to take shelter, Kyiv Mayor Vitali Klitschko said. Follow our liveblog for the latest developments.",
+     "link": "https://www.france24.com/en/europe/20261226-ukraine-war-live-russian-missiles-hit-kyiv-after-christmas-truce-ends",
+     "source": "France 24",
+     "weight": 2,
+     "published": "2026-12-26T06:05:34+00:00",
+     "image": "https://s.france24.com/media/display/eaf84820-00f1-11f2-843f-b345180e84f4/w:1024/p:16x9/2026-12-25T172521Z-1751222365-RC22FPAF9LCN-RTRMADP-3-UKRAINE-CRISIS-BLACKOUT-KYIV.jpg",
+     "uid": "bacffbe693f2"
+    },
+    {
+     "title": "Russia Hammers Kyiv Minutes After Cease-Fire Ends",
+     "summary": "The truce, negotiated by the Trump administration, was the first of three planned for the holiday season.",
+     "link": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
+     "source": "New York Times",
+     "weight": 3,
+     "published": "2026-12-26T02:52:16+00:00",
+     "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25int-ukraine-strike-hmlg/25int-ukraine-strike-hmlg-mediumSquareAt3X.jpg",
+     "uid": "af27f68db449"
+    },
+    {
+     "title": "Kyiv Comes Under Ballistic Missile Attack After Christmas Truce",
+     "summary": "Ukraine’s capital Kyiv came under ballistic missile attack hours after a two-day Christmas ceasefire brokered by US President Donald Trump ended.",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-26/kyiv-comes-under-ballistic-missile-attack-after-christmas-truce",
+     "source": "Bloomberg",
+     "weight": 3,
+     "published": "2026-12-26T01:32:40+00:00",
+     "image": "",
+     "uid": "76c95ae89dcf"
+    },
+    {
+     "title": "Finland says downed object was probably a Russian cruise missile",
+     "summary": "Incursions into Nato airspace come as Moscow marks end of Ukraine Christmas ceasefire with missile attack on Kyiv",
+     "link": "https://www.ft.com/content/3e8bd92e-b0ad-4744-8a82-c7a07e742dc6?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "weight": 3,
+     "published": "2026-12-25T23:29:11+00:00",
+     "image": "",
+     "uid": "a64f9e333fe7"
+    }
+   ],
+   "topic": "Russia colpisce Kyiv con missili subito dopo la fine della tregua di Natale",
+   "reason": "La tregua di Natale mediata da Trump è finita e subito dopo sono arrivati i missili su Kyiv, con feriti e mezza città senza acqua; la notizia è ripresa da tutte le principali testate e in più c'è il presunto missile russo abbattuto in Finlandia, nello spazio aereo NATO.",
+   "message_id": 385,
+   "chat": "1286321102",
+   "created": "2026-12-26T06:31:38.706326+00:00"
+  }
+ }
 }
