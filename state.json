@@ -214,7 +214,8 @@
   ],
   "2026-12-26": [
    "07:30",
-   "12:30"
+   "12:30",
+   "18:00"
   ]
  },
  "last_refresh": "",
@@ -285,6 +286,65 @@
    "message_id": 386,
    "chat": "1286321102",
    "created": "2026-12-26T11:32:35.398661+00:00"
+  },
+  "1800392ba0": {
+   "main": {
+    "title": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
+    "summary": "The truce, negotiated by the Trump administration, was the first of three planned for the holiday season.",
+    "link": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
+    "source": "New York Times",
+    "weight": 3,
+    "published": "2026-12-26T13:11:02+00:00",
+    "image": "https://static01.nyt.com/images/2026/01/25/multimedia/25int-ukraine-strike-kcvt/25int-ukraine-strike-kcvt-mediumSquareAt3X.jpg",
+    "uid": "af27f68db449"
+   },
+   "related": [
+    {
+     "title": "Russia launches missile strikes on Ukraine as ceasefire ends",
+     "summary": "At least one person killed and 13 injured as parts of Kyiv were left without power and water",
+     "link": "https://www.ft.com/content/5ae852fa-4c64-4db0-a5c4-2fde23e9162e",
+     "source": "Financial Times",
+     "weight": 3,
+     "published": "2026-12-26T13:23:33+00:00",
+     "image": "",
+     "uid": "3df213b55e96"
+    },
+    {
+     "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+     "summary": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
+     "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "weight": 3,
+     "published": "2026-12-26T13:05:14+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/059e/live/aa107fb0-010c-11f2-854d-b36a61839c45.jpg",
+     "uid": "d641aa3fbebd"
+    },
+    {
+     "title": "Ukraine: Russian missiles hit Kyiv as Christmas truce ends",
+     "summary": "Russia has launched renewed missile attacks on Kyiv after ignoring calls to extend a truce beyond Christmas. Two more ceasefires are planned in the next weeks. DW has more.",
+     "link": "https://www.dw.com/en/ukraine-russian-missiles-hit-kyiv-as-christmas-truce-ends/live-80297150?maca=en-rss-en-all-1573-rdf",
+     "source": "Deutsche Welle",
+     "weight": 2,
+     "published": "2026-12-26T07:40:00+00:00",
+     "image": "",
+     "uid": "abbf9a14208d"
+    },
+    {
+     "title": "Zelensky, 'oltre 3mila edifici a Kiev senza riscaldamento dopo i raid russi'",
+     "summary": "'Putin sta facendo deliberatamente di tutto per screditare gli sforzi diplomatici'",
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/26/zelensky-oltre-3mila-edifici-a-kiev-senza-riscaldamento-dopo-i-raid-russi_a60a74d6-64af-43cc-bbe9-066f15d28c8c.html",
+     "source": "ANSA",
+     "weight": 2,
+     "published": "2026-12-26T13:12:51+00:00",
+     "image": "",
+     "uid": "6338e99fda66"
+    }
+   ],
+   "topic": "Finita la tregua di Natale, la Russia torna a colpire Kiev",
+   "reason": "La prima delle tre tregue mediate dagli USA è finita con nuovi missili su Kiev. Ci sono morti e feriti e oltre 3mila edifici sono senza riscaldamento. La notizia è ripresa da molte testate autorevoli e pesa sui negoziati di pace in corso.",
+   "message_id": 387,
+   "chat": "1286321102",
+   "created": "2026-12-26T17:00:39.628042+00:00"
   }
  }
 }
