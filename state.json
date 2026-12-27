@@ -213,7 +213,8 @@
    "21:00"
   ],
   "2026-12-27": [
-   "07:30"
+   "07:30",
+   "12:30"
   ]
  },
  "last_refresh": "",
@@ -284,6 +285,65 @@
    "message_id": 389,
    "chat": "1286321102",
    "created": "2026-12-27T06:31:05.682996+00:00"
+  },
+  "123141148a": {
+   "main": {
+    "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+    "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+    "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "weight": 3,
+    "published": "2026-12-27T09:13:58+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bbca/live/6a21fa70-01a5-11f2-a80c-658aed1e6a74.jpg",
+    "uid": "84320a422a52"
+   },
+   "related": [
+    {
+     "title": "Israel kills Hizbollah commander as protests flare against Eisenkot’s government",
+     "summary": "Bilal Abu Issa targeted in air strike near Beirut while more than 120 are injured in clashes in Tel Aviv",
+     "link": "https://www.ft.com/content/9d0b3304-8b2e-4b7b-ba77-d8d7afdf9363",
+     "source": "Financial Times",
+     "weight": 3,
+     "published": "2026-12-27T10:27:15+00:00",
+     "image": "",
+     "uid": "cc8b0e2217c8"
+    },
+    {
+     "title": "Polizia Israele, 100 arrestati e 31 poliziotti feriti nelle rivolte antigovernative",
+     "summary": "Trasportate in ospedale 74 persone dopo i disordini di ieri sera",
+     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/27/polizia-israele-100-arrestati-e-31-poliziotti-feriti-nelle-rivolte-antigovernative_ec7bfc2f-6637-43de-b0db-0b80d76eddfe.html",
+     "source": "ANSA",
+     "weight": 2,
+     "published": "2026-12-27T10:23:52+00:00",
+     "image": "",
+     "uid": "1057939d28bf"
+    },
+    {
+     "title": "At least 31 police officers injured as anti-government protests continue in Israel",
+     "summary": "New Israeli Prime Minister Gadi Eisenkot said it was a \"duty of our leadership to draw a clear line between legitimate and appropriate protest and dangerous and false incitement.\"",
+     "link": "https://www.euronews.com/2026/12/27/at-least-31-police-officers-injured-as-anti-government-protests-continue-in-israel",
+     "source": "Euronews",
+     "weight": 2,
+     "published": "2026-12-27T09:39:34+00:00",
+     "image": "",
+     "uid": "461c42d248f5"
+    },
+    {
+     "title": "Clashes Erupt at Major Pro-Netanyahu Rally Against Israel’s New Government",
+     "summary": "Large crowds of right-wing protesters clashed with the police, with some chanting anti-Arab slogans. Benjamin Netanyahu, the former prime minister, has called on supporters to resist his rivals’ government.",
+     "link": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
+     "source": "New York Times",
+     "weight": 3,
+     "published": "2026-12-27T07:17:21+00:00",
+     "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26int-israel-protests-new-top-bqgc/26int-israel-protests-new-top-bqgc-mediumSquareAt3X.jpg",
+     "uid": "7945a447721d"
+    }
+   ],
+   "topic": "Israele, scontri pro-Netanyahu contro il governo Eisenkot",
+   "reason": "Dopo il cambio di governo, Israele vive i peggiori disordini interni: oltre 120 feriti, 100 arresti e Netanyahu che invita a resistere al nuovo esecutivo. La notizia è ripresa da molte testate autorevoli ed è uno sviluppo nuovo sulla crisi politica israeliana.",
+   "message_id": 390,
+   "chat": "1286321102",
+   "created": "2026-12-27T11:31:42.322132+00:00"
   }
  }
 }
