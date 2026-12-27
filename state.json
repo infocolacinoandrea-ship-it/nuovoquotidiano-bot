@@ -227,65 +227,6 @@
  ],
  "awaiting_fix": {},
  "proposals": {
-  "0731056ea4": {
-   "main": {
-    "title": "Hezbollah's top military commander killed in Israeli air strike",
-    "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-    "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "weight": 3,
-    "published": "2026-12-27T05:17:18+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a6cf/live/ce43c980-01a4-11f2-83aa-1be806eb3ef7.jpg",
-    "uid": "e0673e17422f"
-   },
-   "related": [
-    {
-     "title": "Israel kills Hezbollah chief of staff in strike south of Beirut",
-     "summary": "In the first such strike under Prime Minister Gadi Eisenkot, Israel struck Hezbollah's Abu Issa in the south of Beirut. Hezbollah confirmed his death early Sunday.",
-     "link": "https://www.dw.com/en/israel-kills-hezbollah-chief-of-staff-in-strike-south-of-beirut/a-80299524?maca=en-rss-en-all-1573-rdf",
-     "source": "Deutsche Welle",
-     "weight": 2,
-     "published": "2026-12-27T06:17:00+00:00",
-     "image": "",
-     "uid": "5e55617b8f1b"
-    },
-    {
-     "title": "Live: Hezbollah confirms senior commander killed in Israeli strike near Beirut",
-     "summary": "A senior Hezbollah military commander, Mohammad Ali Sharaf also known as 'Hajj Abu Issa', was killed in an Israeli strike south of Beirut, the group confirmed on Sunday. Saturday's strike in the Mount ​Lebanon area ‌was the closest to the capital, Beirut since Israel and Lebanon agreed to a US-brokered ceasefire ⁠in June. Follow our liveblog for the latest updates.",
-     "link": "https://www.france24.com/en/middle-east/20261227-live-hezbollah-confirms-senior-commander-killed-in-israeli-strike-near-beirut",
-     "source": "France 24",
-     "weight": 2,
-     "published": "2026-12-27T06:03:18+00:00",
-     "image": "https://s.france24.com/media/display/54e253ac-01ba-11f2-b4a0-dda51d11c6f2/w:1024/p:16x9/AP26360749655859.jpg",
-     "uid": "9e9ed10ada8a"
-    },
-    {
-     "title": "Targeted Israeli strike kills Hezbollah’s chief of staff near Beirut",
-     "summary": "The attack on Bilal Abu Issa was 'to remove an immediate threat', Israel's military says.",
-     "link": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut?traffic_source=rss",
-     "source": "Al Jazeera",
-     "weight": 2,
-     "published": "2026-12-27T03:11:59+00:00",
-     "image": "",
-     "uid": "ff7ec1195252"
-    },
-    {
-     "title": "Israeli strike targeting Hezbollah commander threatens “fragile” truce",
-     "summary": "An Israeli strike targeting Hezbollah commander Bilal Abu Issa threatens to break Lebanon’s fragile truce.",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israeli-strike-targeting-hezbollah-commander-threatens-fragile-truce-2?traffic_source=rss",
-     "source": "Al Jazeera",
-     "weight": 2,
-     "published": "2026-12-27T03:21:40+00:00",
-     "image": "",
-     "uid": "71d7fcb60a8d"
-    }
-   ],
-   "topic": "Israele uccide il capo di stato maggiore di Hezbollah vicino a Beirut",
-   "reason": "È il primo grande attacco di Israele contro Hezbollah sotto il nuovo premier Eisenkot. Ne parlano molte testate autorevoli e mette a rischio la fragile tregua in Libano, nel pieno della guerra con l'Iran (attenzione: le fonti riportano il nome in modi diversi, Bilal Abu Issa e Mohammad Ali Sharaf 'Hajj Abu Issa').",
-   "message_id": 389,
-   "chat": "1286321102",
-   "created": "2026-12-27T06:31:05.682996+00:00"
-  },
   "123141148a": {
    "main": {
     "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
