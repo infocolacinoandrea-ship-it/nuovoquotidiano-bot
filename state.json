@@ -215,7 +215,8 @@
   "2026-12-27": [
    "07:30",
    "12:30",
-   "18:00"
+   "18:00",
+   "21:00"
   ]
  },
  "last_refresh": "",
@@ -286,6 +287,65 @@
    "message_id": 391,
    "chat": "1286321102",
    "created": "2026-12-27T17:02:17.880792+00:00"
+  },
+  "21002055ee": {
+   "main": {
+    "title": "US builds up military presence near Cuba as speculation of strike mounts",
+    "summary": "Trump administration escalates rhetoric against island’s communist regime but says deployments are for training exercises",
+    "link": "https://www.ft.com/content/8f813d2c-bb30-4ab0-8cae-f117cefe6dbb?syn-25a6b1a6=1",
+    "source": "Financial Times",
+    "weight": 3,
+    "published": "2026-12-27T18:13:58+00:00",
+    "image": "",
+    "uid": "d7cd5ad82c46"
+   },
+   "related": [
+    {
+     "title": "Il Congresso mette in guardia Trump, 'Cuba non è una minaccia imminente'",
+     "summary": "'Niente operazioni se non autorizzate'. I repubblicani temono per la corsa del 2028",
+     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/27/il-congresso-mette-in-guardia-trump-cuba-non-e-una-minaccia-imminente_86946c23-2558-4265-93bf-5d09b39f887d.html",
+     "source": "ANSA",
+     "weight": 2,
+     "published": "2026-12-27T19:43:02+00:00",
+     "image": "",
+     "uid": "e2a633f5b771"
+    },
+    {
+     "title": "Díaz-Canel says Cuba will not surrender to possible US military aggression",
+     "summary": "The Cuban leader has responded to mounting pressure from Washington and reports of possible military intervention. The arrival of 22 tanker aircraft in Florida and recent US manoeuvres are further heightening tensions between the two countries.",
+     "link": "https://www.euronews.com/2026/12/27/diaz-canel-says-cuba-will-not-surrender-to-possible-us-military-aggression",
+     "source": "Euronews",
+     "weight": 2,
+     "published": "2026-12-27T15:10:04+00:00",
+     "image": "",
+     "uid": "7105c2d4e92b"
+    },
+    {
+     "title": "CARICOM offers to mediate between Cuba and the US amid rising tensions",
+     "summary": "Caribbean leaders join other governments in calling for restraint as Trump weighs military action against the island.",
+     "link": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions?traffic_source=rss",
+     "source": "Al Jazeera",
+     "weight": 2,
+     "published": "2026-12-27T19:20:39+00:00",
+     "image": "",
+     "uid": "bd916d41f1d4"
+    },
+    {
+     "title": "US warship spotted off Cuba, Cuban president promises he will not surrender",
+     "summary": "Cuban President Miguel Díaz-Canel says his country will not surrender in the face of US aggression, amid growing speculation over a possible American military intervention on the island. Speaking to state-run newspaper Granma, Díaz-Canel said Havana was “fully aware of the challenges” it faces. Tensions have escalated in recent weeks as the US military conducts amphibious and maritime training exercises in the Caribbean Sea. Jack Pownall has more.",
+     "link": "https://www.france24.com/en/us-warship-spotted-off-cuba-cuban-president-promeses-he-will-not-surrender",
+     "source": "France 24",
+     "weight": 2,
+     "published": "2026-12-27T13:15:52+00:00",
+     "image": "https://s.france24.com/media/display/6eff4786-01f6-11f2-9519-93f4f5b28d02/w:1024/p:16x9/EN-20261227-121040-121248-CS.jpg",
+     "uid": "9d5ab581d837"
+    }
+   ],
+   "topic": "USA-Cuba, rinforzi militari e ipotesi di attacco, il Congresso avverte Trump",
+   "reason": "Molte testate autorevoli parlano di possibili azioni militari USA contro Cuba: rinforzi, una nave da guerra al largo dell'isola, l'avvertimento del Congresso, la risposta di Díaz-Canel e l'offerta di mediazione dei Caraibi. È una nuova crisi che non abbiamo ancora trattato e che si spiega bene in un carosello.",
+   "message_id": 392,
+   "chat": "1286321102",
+   "created": "2026-12-27T20:00:20.734485+00:00"
   }
  }
 }
