@@ -214,7 +214,8 @@
   ],
   "2026-12-27": [
    "07:30",
-   "12:30"
+   "12:30",
+   "18:00"
   ]
  },
  "last_refresh": "",
@@ -285,6 +286,65 @@
    "message_id": 390,
    "chat": "1286321102",
    "created": "2026-12-27T11:31:42.322132+00:00"
+  },
+  "180217dc86": {
+   "main": {
+    "title": "Hezbollah commander killed near Beirut",
+    "summary": "The Israeli military says it has killed Hezbollah’s top military commander in an air strike south of Beirut. The IDF said it targeted Bilal Abu Issa, the Iran-backed group’s chief of staff, at a hideout in the Mount Lebanon area, describing him as an immediate threat. Hezbollah confirmed the death of its senior commander, condemning what it called a “treacherous Israeli attack”, and said a funeral procession would take place in the Lebanese capital later on Sunday.",
+    "link": "https://www.france24.com/en/hezbollah-commander-killed-near-beirut",
+    "source": "France 24",
+    "weight": 2,
+    "published": "2026-12-27T13:36:18+00:00",
+    "image": "https://s.france24.com/media/display/45e9fc3c-01f7-11f2-a229-c96e65c7c051/w:1024/p:16x9/EN-20261227-140149-140321-CS.jpg",
+    "uid": "7a259e8067f8"
+   },
+   "related": [
+    {
+     "title": "Funeral taking place for Hezbollah commander killed in Israeli strike",
+     "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+     "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "weight": 3,
+     "published": "2026-12-27T16:28:24+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2488/live/fe05b970-01f5-11f2-aefa-21b6bf996b48.jpg",
+     "uid": "e0673e17422f"
+    },
+    {
+     "title": "Israel pounds Lebanon’s Bekaa after killing top Hezbollah commander",
+     "summary": "President Joseph Aoun condemns attacks as a 'dangerous escalation and a flagrant violation of Lebanon's sovereignty'.",
+     "link": "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander?traffic_source=rss",
+     "source": "Al Jazeera",
+     "weight": 2,
+     "published": "2026-12-27T11:24:35+00:00",
+     "image": "",
+     "uid": "fa4dbe2f8765"
+    },
+    {
+     "title": "Israel hits east Lebanon after strike kills Hezbollah leader",
+     "summary": "Israel has carried out airstrikes in Lebanon's eastern Bekaa Valley after telling residents to evacuate. The attacks come a day after an Israeli strike killed a senior Hezbollah commander near Beirut.",
+     "link": "https://www.dw.com/en/israel-hits-east-lebanon-after-strike-kills-hezbollah-leader/a-80300556?maca=en-rss-en-all-1573-rdf",
+     "source": "Deutsche Welle",
+     "weight": 2,
+     "published": "2026-12-27T10:53:00+00:00",
+     "image": "",
+     "uid": "a5ffe8a7274a"
+    },
+    {
+     "title": "Hezbollah confirms death of chief of staff in Israeli strike",
+     "summary": "The Israeli military says it has killed Hezbollah’s top military commander in an air strike south of Beirut. The IDF said it targeted Bilal Abu Issa, the Iran-backed group’s chief of staff, at a hideout in the Mount Lebanon area, describing him as an immediate threat. Hezbollah confirmed the death of its senior commander, condemning what it called a “treacherous Israeli attack”, and said a funeral procession would take place in the Lebanese capital later on Sunday.",
+     "link": "https://www.france24.com/en/hezbollah-confirms-death-of-chief-of-staff-in-israeli-strike",
+     "source": "France 24",
+     "weight": 2,
+     "published": "2026-12-27T09:31:58+00:00",
+     "image": "https://s.france24.com/media/display/732be554-01d7-11f2-bf28-b345180e84f4/w:1024/p:16x9/EN-20261227-100150-100308-CS.jpg",
+     "uid": "584fed7518af"
+    }
+   ],
+   "topic": "Israele uccide il capo militare di Hezbollah Abu Issa, raid nella Bekaa",
+   "reason": "È l'attacco israeliano più importante contro Hezbollah da quando Eisenkot è premier. Seguono raid nella Bekaa e la condanna di Aoun: è una nuova escalation in Libano, ripresa da tutte le testate principali.",
+   "message_id": 391,
+   "chat": "1286321102",
+   "created": "2026-12-27T17:02:17.880792+00:00"
   }
  }
 }
