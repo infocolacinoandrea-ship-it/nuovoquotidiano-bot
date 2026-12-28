@@ -214,7 +214,8 @@
   ],
   "2026-12-28": [
    "07:30",
-   "12:30"
+   "12:30",
+   "18:00"
   ]
  },
  "last_refresh": "",
@@ -285,6 +286,65 @@
    "message_id": 394,
    "chat": "1286321102",
    "created": "2026-12-28T11:30:27.516163+00:00"
+  },
+  "18021403a4": {
+   "main": {
+    "title": "Trump says he will let export control bill become law without his signature",
+    "summary": "If Trump neither signs the chip export bill nor vetoes it within 10 days of receiving the legislation, the bill automatically becomes law.",
+    "link": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+    "source": "CNBC",
+    "weight": 2,
+    "published": "2026-12-28T14:21:13+00:00",
+    "image": "",
+    "uid": "10510f02a618"
+   },
+   "related": [
+    {
+     "title": "China warns of countermeasures over proposed US AI chip restrictions",
+     "summary": "China has warned of ‘resolute countermeasures’ if the US implements proposed restrictions on AI chip exports.",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/china-warns-of-countermeasures-over-proposed-us-ai-chip-restrictions?traffic_source=rss",
+     "source": "Al Jazeera",
+     "weight": 2,
+     "published": "2026-12-28T13:11:35+00:00",
+     "image": "",
+     "uid": "445d4716e617"
+    },
+    {
+     "title": "Soybeans, Grains Tumble as US Chip Curbs Risk China Retaliation",
+     "summary": "Crop futures tumbled as the prospect of new restrictions on China’s ability to access artificial intelligence chips raised concerns over American exports, and as US strikes on Cuba risked retaliation from other trade partners.",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-28/soybeans-grains-tumble-as-us-chip-curbs-risk-china-retaliation",
+     "source": "Bloomberg",
+     "weight": 3,
+     "published": "2026-12-28T16:47:16+00:00",
+     "image": "",
+     "uid": "5d2e4b42e649"
+    },
+    {
+     "title": "Defense Stocks Move on Cuba Strike; Nvidia Falls on Chip Curb News | Stock Movers",
+     "summary": "On this episode of Stock Movers: - Lockheed Martin (LMT) is higher this morning along with other defense stocks amid the US precision strike on Cuba. - Nvidia (NDVA) shares are falling after President Trump signaled that he will allow proposed curbs on Chinese access to chips to become law. - Coinbase (COIN) is falling amid other crypto stocks dip after hackers attacked Coinbase. The stock dropped in premarket trading after a “small amount” of corporate cash was taken in the hack reported on Dec",
+     "link": "https://www.bloomberg.com/news/videos/2026-12-28/defense-stocks-move-on-cuba-strike-nvidia-falls-video",
+     "source": "Bloomberg",
+     "weight": 3,
+     "published": "2026-12-28T14:28:30+00:00",
+     "image": "",
+     "uid": "a2aec49a7435"
+    },
+    {
+     "title": "Wall Street slips and dollar rises after US strikes on Cuba",
+     "summary": "Cruise operators and airlines came under pressure following the US strikes on Cuba, while chipmakers extended losses amid concerns over tighter US restrictions on semiconductor exports to China.",
+     "link": "https://www.euronews.com/2026/12/28/wall-street-slips-and-dollar-rises-after-us-strikes-on-cuba",
+     "source": "Euronews",
+     "weight": 2,
+     "published": "2026-12-28T14:45:40+00:00",
+     "image": "",
+     "uid": "d57439bc5562"
+    }
+   ],
+   "topic": "USA, legge sull'export di chip AI verso la Cina: Pechino minaccia contromisure",
+   "reason": "Trump lascerà entrare in vigore la legge sull'export di chip, la Cina minaccia \"contromisure risolute\" e già si vedono effetti su Nvidia, titoli dei chip e materie prime agricole: è un nuovo fronte della guerra commerciale tra USA e Cina, mentre il raid su Cuba è stato già proposto.",
+   "message_id": 395,
+   "chat": "1286321102",
+   "created": "2026-12-28T17:02:15.019134+00:00"
   }
  }
 }
