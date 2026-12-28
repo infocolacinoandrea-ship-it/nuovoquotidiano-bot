@@ -227,65 +227,6 @@
  ],
  "awaiting_fix": {},
  "proposals": {
-  "073239a840": {
-   "main": {
-    "title": "Trump says China export controls bill will become law without his signature",
-    "summary": "President reverses pledge to sign legislation on the grounds that it is ‘bad and dangerous’ for the US",
-    "link": "https://www.ft.com/content/120bf049-ffde-40fb-bb4c-41c19b6a989d?syn-25a6b1a6=1",
-    "source": "Financial Times",
-    "weight": 3,
-    "published": "2026-12-27T23:35:47+00:00",
-    "image": "",
-    "uid": "7ed397adcc38"
-   },
-   "related": [
-    {
-     "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-     "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
-     "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "weight": 3,
-     "published": "2026-12-28T04:52:41+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg",
-     "uid": "93e9c341a761"
-    },
-    {
-     "title": "Trump says he will let export-control bill become law without his signature",
-     "summary": "If Trump neither signs the chip export bill nor vetoes it within 10 days of receiving the legislation, the bill automatically becomes law.",
-     "link": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
-     "source": "CNBC",
-     "weight": 2,
-     "published": "2026-12-27T22:58:31+00:00",
-     "image": "",
-     "uid": "10510f02a618"
-    },
-    {
-     "title": "Trump says he will not sign bill tightening AI chip export restrictions",
-     "summary": "US President Donald Trump said on Sunday he would allow legislation tightening chip export controls to become law without his signature, citing national security concerns and risks to relations with China. Congress overwhelmingly passed the bill earlier this month, drawing condemnation from Beijing, which threatened countermeasures and warned of deteriorating ties.",
-     "link": "https://www.france24.com/en/technology/20261227-trump-bill-ai-chip-export-restrictions",
-     "source": "France 24",
-     "weight": 2,
-     "published": "2026-12-27T22:38:00+00:00",
-     "image": "https://s.france24.com/media/display/c8015418-0242-11f2-9a79-93f4f5b28d02/w:1024/p:16x9/2c04728c5e92c19d9c46e118f0e7c4ff60d0c0cc.jpg",
-     "uid": "4414fc85eee6"
-    },
-    {
-     "title": "Stocks Decline on Chip Concerns, Treasuries Gain: Markets Wrap",
-     "summary": "Asian shares slipped alongside US equity-index futures as concerns over chip-export restrictions damped sentiment at the start of the year’s final trading week. Treasuries rose on haven demand.",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-27/asian-stocks-set-for-cautious-start-bitcoin-gains-markets-wrap",
-     "source": "Bloomberg",
-     "weight": 3,
-     "published": "2026-12-27T22:04:48+00:00",
-     "image": "",
-     "uid": "c20741431472"
-    }
-   ],
-   "topic": "Trump non firma la legge sui controlli all'export di chip AI verso la Cina, ma la lascia diventare legge",
-   "reason": "La riprendono quasi tutte le testate principali. Riguarda la sfida tecnologica e commerciale tra USA e Cina e ha già fatto scendere le Borse asiatiche e l'oro.",
-   "message_id": 393,
-   "chat": "1286321102",
-   "created": "2026-12-28T06:32:40.270657+00:00"
-  },
   "1230277a86": {
    "main": {
     "title": "Live Updates: Trump Says U.S. Has Launched Military Strike on Cuba",
