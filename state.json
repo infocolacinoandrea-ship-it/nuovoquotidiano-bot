@@ -228,65 +228,6 @@
  ],
  "awaiting_fix": {},
  "proposals": {
-  "1230277a86": {
-   "main": {
-    "title": "Live Updates: Trump Says U.S. Has Launched Military Strike on Cuba",
-    "summary": "The president said the attack targeted Cuba’s drone and missile program and warned of further strikes if Cuba retaliated. Mr. Trump told The New York Times that ground troops were not involved in the operation.",
-    "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
-    "source": "New York Times",
-    "weight": 3,
-    "published": "2026-12-28T11:20:24+00:00",
-    "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28cuba-live-header-port-cbwh-promo/28cuba-live-header-port-cbwh-mediumSquareAt3X.jpg",
-    "uid": "00b3e1b238e3"
-   },
-   "related": [
-    {
-     "title": "Tajani, l'Italia chiede agli Usa di fermare attacchi su Cuba",
-     "summary": "'Ho parlato con Meloni, non abbiamo bisogno di un'altra guerra'",
-     "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/28/tajani-litalia-chiede-agli-usa-di-fermare-attacchi-su-cuba_91b1ef52-4038-42eb-9718-2e5ca508c539.html",
-     "source": "ANSA",
-     "weight": 2,
-     "published": "2026-12-28T10:16:22+00:00",
-     "image": "",
-     "uid": "bc014b4fc191"
-    },
-    {
-     "title": "Petrolio in rialzo e scatto del gas dopo l'attacco Usa a Cuba",
-     "summary": "Il greggio Wti super gli 81dollari, il gas guadagna il 2,8% ad Amsterdam",
-     "link": "https://www.ansa.it/sito/notizie/economia/2026/12/28/petrolio-in-rialzo-e-scatto-del-gas-dopo-lattacco-usa-a-cuba_3b937d25-2a4a-4ad6-8db9-f31c227a40db.html",
-     "source": "ANSA",
-     "weight": 2,
-     "published": "2026-12-28T09:41:37+00:00",
-     "image": "",
-     "uid": "35558b43cde4"
-    },
-    {
-     "title": "Trump says US has launched ‘precision strike’ on Cuba",
-     "summary": "Cuban government says attack ‘violates international law’",
-     "link": "https://www.ft.com/content/ea06101e-e5c6-45a7-847b-5936f5a9525e?syn-25a6b1a6=1",
-     "source": "Financial Times",
-     "weight": 3,
-     "published": "2026-12-28T10:57:38+00:00",
-     "image": "",
-     "uid": "292925f4ebed"
-    },
-    {
-     "title": "Kremlin condemns US strike on Cuba, calling it ‘unprovoked’",
-     "summary": "Kremlin aide Yuri Ushakov has called the US strikes on Cuba ‘unprecedented’.",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/kremlin-condemns-us-strike-on-cuba-calling-it?traffic_source=rss",
-     "source": "Al Jazeera",
-     "weight": 2,
-     "published": "2026-12-28T11:00:17+00:00",
-     "image": "",
-     "uid": "ce0f0b80b00e"
-    }
-   ],
-   "topic": "USA attaccano Cuba, raid di precisione sull'Avana",
-   "reason": "Attacco militare USA a Cuba ripreso da tutte le testate: ci sono le condanne di Russia e Iran, la richiesta dell'Italia di fermare gli attacchi, circa 600 italiani sull'isola, e petrolio e gas in rialzo.",
-   "message_id": 394,
-   "chat": "1286321102",
-   "created": "2026-12-28T11:30:27.516163+00:00"
-  },
   "18021403a4": {
    "main": {
     "title": "Trump says he will let export control bill become law without his signature",
