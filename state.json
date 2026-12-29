@@ -228,35 +228,6 @@
  ],
  "awaiting_fix": {},
  "proposals": {
-  "12313325bd": {
-   "main": {
-    "title": "Putin admits 'responsibility' for missile entering Finland",
-    "summary": "President Vladimir Putin took responsibility on Monday for a Russian cruise missile violating Finnish airspace last week, blaming a \"technical malfunction\" for the incident, which had alarmed Helsinki's NATO and EU partners. Putin, whose comments to a group of journalists were aired by the state channel Russia 24, spoke earlier by telephone with his Finnish counterpart Alexander Stubb about the incursion, which occurred December 23.",
-    "link": "https://www.france24.com/en/video/20261229-putin-admits-responsibility-for-missile-entering-finland",
-    "source": "France 24",
-    "weight": 2,
-    "published": "2026-12-29T11:28:48+00:00",
-    "image": "https://s.france24.com/media/display/f03e0d66-0375-11f2-afe3-b345180e84f4/w:1024/p:16x9/EN-20261229-111102-111243-CS.jpg",
-    "uid": "210f2c33ac16"
-   },
-   "related": [
-    {
-     "title": "Finland to buy €80mn anti-drone radar after Russian missile strays across border",
-     "summary": "Finland shares a 1,340-kilometre border with Russia and ended decades of neutrality by joining the NATO military alliance in 2023.",
-     "link": "https://www.euronews.com/2026/12/29/finland-to-buy-80mn-anti-drone-radar-after-russian-missile-strays-across-border",
-     "source": "Euronews",
-     "weight": 2,
-     "published": "2026-12-29T09:19:22+00:00",
-     "image": "",
-     "uid": "e375ba83559d"
-    }
-   ],
-   "topic": "Putin si assume la responsabilità del missile russo entrato in Finlandia",
-   "reason": "Putin ammette che un missile russo ha violato lo spazio aereo di un Paese NATO e UE, e la Finlandia risponde comprando un radar anti-drone: è un fatto nuovo per la sicurezza europea, mentre su Cuba non ci sono sviluppi sostanziali rispetto a quanto già pubblicato.",
-   "message_id": 398,
-   "chat": "1286321102",
-   "created": "2026-12-29T11:31:33.786348+00:00"
-  },
   "1802326085": {
    "main": {
     "title": "UN chief Guterres says US strikes on Cuba violated international law",
