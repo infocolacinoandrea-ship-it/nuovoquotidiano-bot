@@ -227,65 +227,6 @@
  ],
  "awaiting_fix": {},
  "proposals": {
-  "073053ae65": {
-   "main": {
-    "title": "What to Know About the U.S. Military Strikes on Cuba",
-    "summary": "The attack drastically escalated the Trump administration’s campaign to topple Cuba’s Communist government.",
-    "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-strikes.html",
-    "source": "New York Times",
-    "weight": 3,
-    "published": "2026-12-28T23:45:02+00:00",
-    "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28cuba-live-wtk-0001/28cuba-live-wtk-0001-mediumSquareAt3X.jpg",
-    "uid": "8a24f0f76c06"
-   },
-   "related": [
-    {
-     "title": "Why has the US struck Cuba and what do we know so far?",
-     "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
-     "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "weight": 3,
-     "published": "2026-12-29T05:18:53+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de1f/live/50b622b0-02d5-11f2-abcf-c1c05d62fe1b.jpg",
-     "uid": "9aec9796a8e0"
-    },
-    {
-     "title": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
-     "summary": "Trump called the strike on Cuba a \"complete success,\" but suggested that further U.S. military action was still on the table.",
-     "link": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
-     "source": "CNBC",
-     "weight": 2,
-     "published": "2026-12-29T02:47:37+00:00",
-     "image": "",
-     "uid": "978f6012d2be"
-    },
-    {
-     "title": "Here’s What World Leaders Are Saying About the U.S. Strike on Cuba",
-     "summary": "Allies and adversaries largely condemned the attack and urged restraint, with some saying that the strikes violated international law.",
-     "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-strike-trump-world-reaction.html",
-     "source": "New York Times",
-     "weight": 3,
-     "published": "2026-12-29T05:47:02+00:00",
-     "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28int-cuba-live-global-reax-sub-qlgh/28int-cuba-live-global-reax-sub-qlgh-mediumSquareAt3X.jpg",
-     "uid": "32f1cdbe20cc"
-    },
-    {
-     "title": "Trump set for showdown with Congress over Cuba strikes",
-     "summary": "Democrats promise motion to curtail military force, setting up clash over president’s powers",
-     "link": "https://www.ft.com/content/bc6be68d-48d0-4ad6-973d-47a06588ab17?syn-25a6b1a6=1",
-     "source": "Financial Times",
-     "weight": 3,
-     "published": "2026-12-29T00:52:44+00:00",
-     "image": "",
-     "uid": "2cef1a4175f3"
-    }
-   ],
-   "topic": "Raid USA su Cuba, condanna internazionale e scontro Trump-Congresso",
-   "reason": "Attacco militare USA a Cuba, notizia dominante su tutte le testate: escalation geopolitica con condanne globali, UE divisa, Consiglio di Sicurezza ONU d'urgenza e ricadute sui mercati.",
-   "message_id": 397,
-   "chat": "1286321102",
-   "created": "2026-12-29T06:30:54.272206+00:00"
-  },
   "12313325bd": {
    "main": {
     "title": "Putin admits 'responsibility' for missile entering Finland",
