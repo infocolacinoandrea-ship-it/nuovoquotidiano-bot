@@ -224,65 +224,6 @@
  ],
  "awaiting_fix": {},
  "proposals": {
-  "1802326085": {
-   "main": {
-    "title": "UN chief Guterres says US strikes on Cuba violated international law",
-    "summary": "The attack on Havana sparked widespread condemnation from the international community and led to protests in a number of major European cities, including Paris, Berlin and Madrid.",
-    "link": "https://www.euronews.com/2026/12/29/un-chief-guterres-says-us-strikes-on-cuba-violated-international-law",
-    "source": "Euronews",
-    "weight": 2,
-    "published": "2026-12-29T16:07:07+00:00",
-    "image": "",
-    "uid": "e028ecb6588f"
-   },
-   "related": [
-    {
-     "title": "Live Updates: World Leaders Question U.S. Rationale in Cuba Attack",
-     "summary": "Britain’s prime minister said his nation “can’t support” the strikes but did not directly criticize the United States. The U.N. Security Council was holding an emergency session to discuss the U.S. attack in Havana.",
-     "link": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
-     "source": "New York Times",
-     "weight": 3,
-     "published": "2026-12-29T16:52:54+00:00",
-     "image": "https://static01.nyt.com/images/2026/12/28/multimedia/29int-cuba-live-promolaunch/28vid-cuba-reax-cov2-qbpj-mediumSquareAt3X.jpg",
-     "uid": "869dbddf8736"
-    },
-    {
-     "title": "Putin joins world leaders in condemning US strikes on Cuba",
-     "summary": "British Prime Minister Andy Burnham says London ‘can’t support’ attack",
-     "link": "https://www.ft.com/content/7443e82f-cae5-4f8d-ab7a-cc03ed3fe6cd?syn-25a6b1a6=1",
-     "source": "Financial Times",
-     "weight": 3,
-     "published": "2026-12-29T16:47:23+00:00",
-     "image": "",
-     "uid": "100f86dcad85"
-    },
-    {
-     "title": "Cuba posed ‘direct threat to our homeland’, says Trump after U.S. attacks island",
-     "summary": "Trump called the strike on Cuba a \"complete success,\" but suggested that further U.S. military action was still on the table.",
-     "link": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
-     "source": "CNBC",
-     "weight": 2,
-     "published": "2026-12-29T13:11:50+00:00",
-     "image": "",
-     "uid": "978f6012d2be"
-    },
-    {
-     "title": "US strikes Cuba: The most significant military escalation since the 1960s?",
-     "summary": "Monday’s US airstrikes on a naval shipyard in Havana marked the most dramatic rupture in US-Cuba relations in decades. The strikes, the most significant known US military action against Cuba since the 1961 Bay of Pigs invasion, followed months of threats from Washington. For more on this historic escalation, FRANCE 24’s Sharon Gaffney spoke to Lilian Guerra, professor of Cuban and Caribbean history at the University of Florida.",
-     "link": "https://www.france24.com/en/video/20261229-us-strikes-cuba-the-most-significant-military-escalation-since-the-1960s",
-     "source": "France 24",
-     "weight": 2,
-     "published": "2026-12-29T12:18:02+00:00",
-     "image": "https://s.france24.com/media/display/994af1ee-0380-11f2-8181-595a5dbdf734/w:1024/p:16x9/EN-20261228-221130-222116-CS.jpg",
-     "uid": "9e5d006acca9"
-    }
-   ],
-   "topic": "Attacco USA a Cuba: condanne internazionali e Consiglio di Sicurezza ONU",
-   "reason": "È la notizia del giorno, ripresa da tutte le principali testate. Secondo France 24 è la più grave azione militare USA contro Cuba dalla Baia dei Porci. Guterres parla di violazione del diritto internazionale, l'ONU è riunita d'urgenza, Putin e Londra prendono le distanze e Trump non esclude nuovi attacchi.",
-   "message_id": 399,
-   "chat": "1286321102",
-   "created": "2026-12-29T17:02:32.707109+00:00"
-  },
   "210243e3cb": {
    "main": {
     "title": "Putin Apologized For Missile Over Finland. Here’s What We Know",
