@@ -212,7 +212,9 @@
    "18:00",
    "21:00"
   ],
-  "2026-12-30": []
+  "2026-12-30": [
+   "07:30"
+  ]
  },
  "last_refresh": "",
  "paused": false,
@@ -223,5 +225,65 @@
   "135194270"
  ],
  "awaiting_fix": {},
- "proposals": {}
+ "proposals": {
+  "0730517118": {
+   "main": {
+    "title": "Trump suggests Iran could have supplied weaponry to Cuba after US faces criticism at UN",
+    "summary": "The US president has sought to justify Monday's strike on Cuba, which the UN chief says violated international law.",
+    "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "weight": 3,
+    "published": "2026-12-30T06:20:15+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d445/live/d4d50450-040e-11f2-83aa-1be806eb3ef7.jpg",
+    "uid": "519e518a2229"
+   },
+   "related": [
+    {
+     "title": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes",
+     "summary": "\"We want to see a free Cuba, and I think it's going to happen. Hopefully, quickly. If it's not quickly, doesn't matter. It's going to happen,\" Trump said.",
+     "link": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
+     "source": "CNBC",
+     "weight": 2,
+     "published": "2026-12-30T06:07:04+00:00",
+     "image": "",
+     "uid": "7fe35834fc6c"
+    },
+    {
+     "title": "Trump says US in ‘extremely good talks’ with Cuba",
+     "summary": "President gathers Latin American allies in a show of defiance against global criticism of air strikes",
+     "link": "https://www.ft.com/content/028b0142-28f4-4926-862e-090b3958622e?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "weight": 3,
+     "published": "2026-12-30T02:07:42+00:00",
+     "image": "",
+     "uid": "f719b5e5fb8f"
+    },
+    {
+     "title": "World Leaders Condemn U.S. Strike on Cuba but Show Little Will to Stop Trump",
+     "summary": "The Trump administration accused Havana of amassing offensive weapons, while Cuba said it posed no threat. Much of the world criticized the attack, but offered Cuba little beyond words.",
+     "link": "https://www.nytimes.com/2026/12/29/world/americas/us-trump-cuba-strikes-un-security-council.html",
+     "source": "New York Times",
+     "weight": 3,
+     "published": "2026-12-30T02:59:05+00:00",
+     "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-cuba-leadall-01-phgc/29int-cuba-leadall-01-phgc-mediumSquareAt3X.jpg",
+     "uid": "bf12c15f7536"
+    },
+    {
+     "title": "US strikes Cuba live: Trump says Rubio holding talks with Cuban leaders",
+     "summary": "Cuba denies holding talks with the US and rejects Trump's claims that it has been developing offensive weapons.",
+     "link": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders?traffic_source=rss",
+     "source": "Al Jazeera",
+     "weight": 2,
+     "published": "2026-12-30T05:30:00+00:00",
+     "image": "",
+     "uid": "1ab5ac10b693"
+    }
+   ],
+   "topic": "Raid USA su Cuba: Trump tra trattative e minaccia di nuovi attacchi, ONU condanna",
+   "reason": "È la notizia che più testate autorevoli stanno seguendo: un attacco militare USA all'Avana condannato dall'ONU, con Trump che rivendica trattative e minaccia nuovi raid e con gli alleati europei che si allontanano da Washington.",
+   "message_id": 401,
+   "chat": "1286321102",
+   "created": "2026-12-30T06:30:51.426519+00:00"
+  }
+ }
 }
