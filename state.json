@@ -228,55 +228,6 @@
  ],
  "awaiting_fix": {},
  "proposals": {
-  "123200e87e": {
-   "main": {
-    "title": "Turkey removes Russian S-400s in major step towards ending US dispute",
-    "summary": "In a major step to mend diplomatic relations with the US, Turkey on Wednesday confirmed it had removed the Russian-made S-400 missile defence system from the country. Ankara has long sought to offload the Russian-made weapons, whose 2017 purchase infuriated Washington.",
-    "link": "https://www.france24.com/en/europe/20261230-turkey-removes-russian-s-400s-in-major-step-towards-ending-us-dispute",
-    "source": "France 24",
-    "weight": 2,
-    "published": "2026-12-30T10:57:47+00:00",
-    "image": "https://s.france24.com/media/display/c32c6906-043a-11f2-b396-59ec80bf33d0/w:1024/p:16x9/AP26364303778597.jpg",
-    "uid": "278f90c7bcc6"
-   },
-   "related": [
-    {
-     "title": "Turkey says all Russian S-400s have left the country, clearing key hurdle for F-35 jets",
-     "summary": "US President Donald Trump has repeatedly signalled his willingness to allow Turkey back into its fighter jet programme should it manage to offload the S-400s.",
-     "link": "https://www.euronews.com/2026/12/30/turkey-says-all-russian-s-400s-have-left-the-country-clearing-key-hurdle-for-f-35-jets",
-     "source": "Euronews",
-     "weight": 2,
-     "published": "2026-12-30T09:57:02+00:00",
-     "image": "",
-     "uid": "d4e74cdf8fac"
-    },
-    {
-     "title": "Turkey's Russian S-400s out of country, clearing way for US F-35 deal",
-     "summary": "Ankara did not specify the Russian weapons systems' new whereabouts. The move could be pave the way for Turkey to buy US-made F-35 fighter jets.",
-     "link": "https://www.dw.com/en/turkey-s-russian-s-400s-out-of-country-clearing-way-for-us-f-35-deal/a-80318841?maca=en-rss-en-all-1573-rdf",
-     "source": "Deutsche Welle",
-     "weight": 2,
-     "published": "2026-12-30T09:01:00+00:00",
-     "image": "",
-     "uid": "a274ab0cf52b"
-    },
-    {
-     "title": "Turkiye says Russian-made S-400 missile systems have left the country",
-     "summary": "Ankara is transferring ownership of Russian S-400 defence systems as it plans to buy F-35 fighter jets from the US.",
-     "link": "https://www.aljazeera.com/news/2026/12/30/turkiye-says-russian-made-s-400-missile-systems-leave-the-country?traffic_source=rss",
-     "source": "Al Jazeera",
-     "weight": 2,
-     "published": "2026-12-30T08:06:36+00:00",
-     "image": "",
-     "uid": "722e182416a3"
-    }
-   ],
-   "topic": "Turchia rimuove gli S-400 russi, via libera agli F-35 USA",
-   "reason": "Svolta geopolitica dentro la NATO, ripresa da quattro testate: Ankara chiude la disputa con Washington sugli S-400 russi e apre la strada al ritorno nel programma F-35.",
-   "message_id": 402,
-   "chat": "1286321102",
-   "created": "2026-12-30T11:32:00.806186+00:00"
-  },
   "180154767f": {
    "main": {
     "title": "Díaz-Canel vows Cuba will never surrender despite US pressure and military intervention",
