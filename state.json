@@ -214,7 +214,8 @@
   ],
   "2026-12-30": [
    "07:30",
-   "12:30"
+   "12:30",
+   "18:00"
   ]
  },
  "last_refresh": "",
@@ -275,6 +276,65 @@
    "message_id": 402,
    "chat": "1286321102",
    "created": "2026-12-30T11:32:00.806186+00:00"
+  },
+  "180154767f": {
+   "main": {
+    "title": "Díaz-Canel vows Cuba will never surrender despite US pressure and military intervention",
+    "summary": "Three days after the US bombed the naval shipyard in Havana, President Díaz-Canel says Cuba will \"never\" bow to US pressure, while Trump says both sides have had \"extremely good\" talks.",
+    "link": "https://www.euronews.com/2026/12/30/diaz-canel-vows-cuba-will-never-surrender-despite-us-pressure-and-military-intervention",
+    "source": "Euronews",
+    "weight": 2,
+    "published": "2026-12-30T16:44:48+00:00",
+    "image": "",
+    "uid": "11952b83eb63"
+   },
+   "related": [
+    {
+     "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
+     "summary": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
+     "link": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "weight": 3,
+     "published": "2026-12-30T16:12:12+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f90/live/0e086dd0-0468-11f2-bf77-69cfcc2b6d8b.jpg",
+     "uid": "5de84ffff17f"
+    },
+    {
+     "title": "World Leaders Condemn U.S. Strike on Cuba but Show Little Will to Stop Trump",
+     "summary": "The Trump administration accused Havana of amassing offensive weapons, while Cuba said it posed no threat. Much of the world criticized the attack but offered Cuba little beyond words.",
+     "link": "https://www.nytimes.com/2026/12/29/world/americas/us-trump-cuba-strikes-un-security-council.html",
+     "source": "New York Times",
+     "weight": 3,
+     "published": "2026-12-30T13:05:19+00:00",
+     "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-cuba-leadall-01-phgc/29int-cuba-leadall-01-phgc-mediumSquareAt3X.jpg",
+     "uid": "bf12c15f7536"
+    },
+    {
+     "title": "Germany questions legality of US strikes on Cuba",
+     "summary": "Germany has said the US strikes on Cuba have no basis in international law.",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/germany-questions-legality-of-us-strikes-on-cuba?traffic_source=rss",
+     "source": "Al Jazeera",
+     "weight": 2,
+     "published": "2026-12-30T15:02:12+00:00",
+     "image": "",
+     "uid": "8499e2fbc34d"
+    },
+    {
+     "title": "Cremlino, Putin ha parlato con Trump di 'possibili soluzioni' a Cuba",
+     "summary": "Ieri il presidente russo aveva parlato con quello cubano Diaz- Canel",
+     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/30/cremlino-putin-ha-parlato-con-trump-di-possibili-soluzioni-a-cuba_dd6749d0-e1e2-45a9-8470-a7e5aa2d0ad0.html",
+     "source": "ANSA",
+     "weight": 2,
+     "published": "2026-12-30T15:43:24+00:00",
+     "image": "",
+     "uid": "81b24144f9b5"
+    }
+   ],
+   "topic": "Attacco USA a Cuba: Díaz-Canel non cede, condanne internazionali",
+   "reason": "Il bombardamento USA sul cantiere navale dell'Avana apre un nuovo fronte, collegato all'Iran. Lo riprendono quasi tutte le testate. Ci sono sviluppi di oggi: Díaz-Canel non cede, la Germania contesta la legalità dell'attacco e Putin ne ha parlato con Trump.",
+   "message_id": 403,
+   "chat": "1286321102",
+   "created": "2026-12-30T17:01:57.173431+00:00"
   }
  }
 }
