@@ -214,7 +214,8 @@
   ],
   "2026-12-31": [
    "07:30",
-   "12:30"
+   "12:30",
+   "18:00"
   ]
  },
  "last_refresh": "",
@@ -285,6 +286,65 @@
    "message_id": 406,
    "chat": "1286321102",
    "created": "2026-12-31T11:30:32.937224+00:00"
+  },
+  "1801306ec9": {
+   "main": {
+    "title": "L'ambasciata Usa ai connazionali, 'valutate di lasciare Cuba'",
+    "summary": "Piattaforma pubblica segnala attività di velivoli militari a est dell'isola",
+    "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/31/lambasciata-usa-ai-connazionali-valutate-di-lasciare-cuba_481e16c5-6110-4209-9ac7-aeed5df98927.html",
+    "source": "ANSA",
+    "weight": 2,
+    "published": "2026-12-31T15:45:06+00:00",
+    "image": "",
+    "uid": "f3e29a616334"
+   },
+   "related": [
+    {
+     "title": "Trump parla di 'ottime conversazioni con Cuba' ma L'Avana smentisce: 'Nessun negoziato né dialogo'",
+     "summary": "Lo afferma su X il viceministro degli Esteri cubano de Cossío",
+     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/31/cuba-al-momento-nessun-negoziato-ne-dialogo-con-gli-usa_1846689f-4ff6-4796-8c5f-03fd625bd38d.html",
+     "source": "ANSA",
+     "weight": 2,
+     "published": "2026-12-31T14:56:43+00:00",
+     "image": "",
+     "uid": "3534b897ea4f"
+    },
+    {
+     "title": "US strikes on Cuba: Trump sets his sights on regime change",
+     "summary": "Havana has severed diplomatic ties with Washington following Monday’s US military strikes. But Trump says his Secretary of State, Marco Rubio, is in talks with the Cuban government. The Trump administration is seeking a new leadership in Havana that would be more receptive to US demands, as it has done in Venezuela following the seizure of President Nicolás Maduro. But that may prove far harder in Cuba, where the Castro family has long held a tight grip on power.",
+     "link": "https://www.france24.com/en/video/20261231-us-strikes-on-cuba-trump-sets-his-sights-on-regime-change",
+     "source": "France 24",
+     "weight": 2,
+     "published": "2026-12-31T12:30:54+00:00",
+     "image": "https://s.france24.com/media/display/51228b0a-0512-11f2-8d03-595a5dbdf734/w:1024/p:16x9/EN-20261231-120327-120506-CS.jpg",
+     "uid": "5565a493b7fd"
+    },
+    {
+     "title": "US intelligence contradicts Trump's justification for Cuba strikes",
+     "summary": "US intelligence assessments appear to contradict President Donald Trump's justification for the strikes on Cuba. Speaking to reporters on Monday, following early-morning strikes on military sites in Havana, Trump said he had ordered the operation to destroy what he described as a covert programme developing missiles and unmanned underwater attack systems” that threatened the United States. However, US intelligence agencies have not concluded that Cuba has a missile development programme intended",
+     "link": "https://www.france24.com/en/video/20261231-us-intelligence-contradicts-trump-s-justification-for-cuba-strikes",
+     "source": "France 24",
+     "weight": 2,
+     "published": "2026-12-31T14:52:45+00:00",
+     "image": "https://s.france24.com/media/display/380f438a-0529-11f2-ab5c-dda51d11c6f2/w:1024/p:16x9/EN-20261229-180238-181403-CS.jpg",
+     "uid": "735919334880"
+    },
+    {
+     "title": "After US airstrikes, an uneasy calm in Havana",
+     "summary": "The markets are open, cafes are busy, and Havana appears calm. But after US airstrikes, fear hangs over Cuba's capital. Will Trump strike again, or can diplomacy prevent further escalation?",
+     "link": "https://www.dw.com/en/after-us-airstrikes-an-uneasy-calm-in-havana/a-80325266?maca=en-rss-en-all-1573-rdf",
+     "source": "Deutsche Welle",
+     "weight": 2,
+     "published": "2026-12-31T15:46:00+00:00",
+     "image": "",
+     "uid": "f0170fc734de"
+    }
+   ],
+   "topic": "USA-Cuba dopo i raid: ambasciata invita a lasciare l'isola",
+   "reason": "",
+   "message_id": 407,
+   "chat": "1286321102",
+   "created": "2026-12-31T17:01:30.910345+00:00"
   }
  }
 }
