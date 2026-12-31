@@ -213,7 +213,8 @@
    "21:00"
   ],
   "2026-12-31": [
-   "07:30"
+   "07:30",
+   "12:30"
   ]
  },
  "last_refresh": "",
@@ -254,6 +255,65 @@
    "message_id": 405,
    "chat": "1286321102",
    "created": "2026-12-31T06:30:43.470653+00:00"
+  },
+  "1230324692": {
+   "main": {
+    "title": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
+    "summary": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran.",
+    "link": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+    "source": "CNBC",
+    "weight": 2,
+    "published": "2026-12-31T10:34:24+00:00",
+    "image": "",
+    "uid": "3bb5155a866f"
+   },
+   "related": [
+    {
+     "title": "Il petrolio corre, +5% a 88 dollari al barile con le nuove tensioni sull'Iran",
+     "summary": "Il Wti supera quota 80 dollari",
+     "link": "https://www.ansa.it/sito/notizie/economia/2026/12/31/il-petrolio-corre-del-5-a-80-dollari-al-barile-con-le-nuove-tensioni-sulliran_f043c44a-cab3-4d80-bb46-93be91e4d47f.html",
+     "source": "ANSA",
+     "weight": 2,
+     "published": "2026-12-31T11:12:01+00:00",
+     "image": "",
+     "uid": "8baa5e296f04"
+    },
+    {
+     "title": "Oil rises as Trump considers new strikes on Iran",
+     "summary": "US president is weighing major military strikes but has yet to make a final decision",
+     "link": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893",
+     "source": "Financial Times",
+     "weight": 3,
+     "published": "2026-12-31T11:04:37+00:00",
+     "image": "",
+     "uid": "19f65ede703a"
+    },
+    {
+     "title": "Trump reportedly considering fresh wave of military strikes on Iran, US media say",
+     "summary": "While major combat operations against Iran have been paused for several months, multiple recent incidents have been recorded in the region, including a tanker docked at a Saudi refinery being struck by two drones.",
+     "link": "https://www.euronews.com/2026/12/31/trump-reportedly-considering-fresh-wave-of-military-strikes-on-iran-us-media-say",
+     "source": "Euronews",
+     "weight": 2,
+     "published": "2026-12-31T09:38:04+00:00",
+     "image": "",
+     "uid": "2df6d56ee2a5"
+    },
+    {
+     "title": "Araghchi, 'l'Iran è più pronto che mai alla guerra'",
+     "summary": "Il ministro degli Esteri ha messo in guardia gli Usa: 'Non ci arrenderemo'",
+     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/31/araghchi-liran-e-piu-pronto-che-mai-alla-guerra_78db977e-a828-4baf-9e96-c48964aae0ad.html",
+     "source": "ANSA",
+     "weight": 2,
+     "published": "2026-12-31T10:47:51+00:00",
+     "image": "",
+     "uid": "85e8fd77a501"
+    }
+   ],
+   "topic": "Trump valuta nuovi attacchi all'Iran, petrolio +6% a fine 2026",
+   "reason": "",
+   "message_id": 406,
+   "chat": "1286321102",
+   "created": "2026-12-31T11:30:32.937224+00:00"
   }
  }
 }
