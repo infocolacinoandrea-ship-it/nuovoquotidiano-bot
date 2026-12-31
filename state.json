@@ -212,7 +212,9 @@
    "18:00",
    "21:00"
   ],
-  "2026-12-31": []
+  "2026-12-31": [
+   "07:30"
+  ]
  },
  "last_refresh": "",
  "paused": false,
@@ -223,5 +225,35 @@
   "135194270"
  ],
  "awaiting_fix": {},
- "proposals": {}
+ "proposals": {
+  "0730426b07": {
+   "main": {
+    "title": "Trump Signs Bill Banning Chinese Cars From the U.S. for Next 15 Years",
+    "summary": "The measure locks China, the world’s largest auto exporter, out of the U.S. market until at least 2042.",
+    "link": "https://www.nytimes.com/2026/12/31/us/politics/trump-us-chinese-cars-ban.html",
+    "source": "New York Times",
+    "weight": 3,
+    "published": "2026-12-31T06:23:13+00:00",
+    "image": "https://static01.nyt.com/images/2026/01/30/multimedia/30xp-chinesecars-zpwk/30xp-chinesecars-zpwk-mediumSquareAt3X.jpg",
+    "uid": "084ae598270d"
+   },
+   "related": [
+    {
+     "title": "Trump signs legislation to ban Chinese cars from US market",
+     "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+     "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "weight": 3,
+     "published": "2026-12-31T05:26:06+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/99bf/live/746fb2e0-04d1-11f2-955a-b9e0d271b841.jpg",
+     "uid": "ac0bc466c3b7"
+    }
+   ],
+   "topic": "Trump firma legge: auto cinesi bandite dagli USA per 15 anni",
+   "reason": "È una delle più grandi misure di Washington sull'auto da decenni: esclude dal mercato USA fino almeno al 2042 la Cina, primo esportatore mondiale di auto, con possibili effetti sui flussi verso l'Europa.",
+   "message_id": 405,
+   "chat": "1286321102",
+   "created": "2026-12-31T06:30:43.470653+00:00"
+  }
+ }
 }
