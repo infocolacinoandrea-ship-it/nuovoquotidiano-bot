@@ -215,7 +215,8 @@
   "2026-12-31": [
    "07:30",
    "12:30",
-   "18:00"
+   "18:00",
+   "21:00"
   ]
  },
  "last_refresh": "",
@@ -286,6 +287,65 @@
    "message_id": 407,
    "chat": "1286321102",
    "created": "2026-12-31T17:01:30.910345+00:00"
+  },
+  "2100307995": {
+   "main": {
+    "title": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
+    "summary": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran.",
+    "link": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+    "source": "CNBC",
+    "weight": 2,
+    "published": "2026-12-31T16:52:54+00:00",
+    "image": "",
+    "uid": "3bb5155a866f"
+   },
+   "related": [
+    {
+     "title": "Oil and Treasury yields jump as Trump weighs new strikes on Iran",
+     "summary": "Wall Street stocks slide as traders fret over spectre of fresh flare-up of hostilities in the Middle East",
+     "link": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "weight": 3,
+     "published": "2026-12-31T19:38:25+00:00",
+     "image": "",
+     "uid": "19f65ede703a"
+    },
+    {
+     "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+     "summary": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
+     "link": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "weight": 3,
+     "published": "2026-12-31T12:33:17+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b11e/live/8c8a9b50-053b-11f2-b462-6bbda1ac84cb.jpg",
+     "uid": "9619b3356de8"
+    },
+    {
+     "title": "Jump in Oil Prices Serves as Reminder of Iran War’s Economic Toll",
+     "summary": "Reports that President Trump is considering a resumption of attacks have jolted oil traders.",
+     "link": "https://www.nytimes.com/2026/12/31/business/oil-prices-iran-war.html",
+     "source": "New York Times",
+     "weight": 3,
+     "published": "2026-12-31T18:41:12+00:00",
+     "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31Biz-oil-01-lhck/31Biz-oil-01-lhck-mediumSquareAt3X.jpg",
+     "uid": "03a5f6effd2e"
+    },
+    {
+     "title": "Mideast War Risk Spikes on Speculation Over New Iran Strikes",
+     "summary": "The Middle East is facing the risk of renewed war, with the US reported to be weighing fresh strikes on Iran, Israel convening its top security officials and Tehran vowing to retaliate against any new attack. Israeli Prime Minister Gadi Eisenkot chaired a security cabinet meeting on Thursday following the return of his National Security Council chief Nitzan Alon from the US, an Israeli official familiar with the matter said, asking not to be identified due to the sensitivity of the situation. Al",
+     "link": "https://www.bloomberg.com/news/videos/2026-12-31/mideast-war-risk-spikes-video",
+     "source": "Bloomberg",
+     "weight": 3,
+     "published": "2026-12-31T17:52:32+00:00",
+     "image": "",
+     "uid": "04397d8afda5"
+    }
+   ],
+   "topic": "Trump valuta nuovi raid sull'Iran: petrolio +6%, rendimenti e mercati scossi a fine anno",
+   "reason": "Sviluppo nuovo ripreso da molte testate autorevoli: con l'ipotesi di nuovi attacchi all'Iran il petrolio balza del 6% e i rendimenti salgono, con effetti diretti su energia, inflazione e mutui anche in Italia.",
+   "message_id": 408,
+   "chat": "1286321102",
+   "created": "2026-12-31T20:00:30.803816+00:00"
   }
  }
 }
