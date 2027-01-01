@@ -213,7 +213,8 @@
    "21:00"
   ],
   "2027-01-01": [
-   "07:30"
+   "07:30",
+   "12:30"
   ]
  },
  "last_refresh": "",
@@ -284,6 +285,65 @@
    "message_id": 409,
    "chat": "1286321102",
    "created": "2027-01-01T06:30:24.175604+00:00"
+  },
+  "123041720c": {
+   "main": {
+    "title": "Trump, rialzo dazi su import automotive dal Canada. Bando auto cinesi, Pechino reagisce",
+    "summary": "In vigore da oggi anche nuovi dazi del 15% sulle importazioni di rame raffinato, che arriveranno al 30% nel 2028",
+    "link": "https://www.ilsole24ore.com/art/trump-rialzo-dazi-import-automotive-canada-bando-auto-cinesi-pechino-reagisce-AJoNc81C",
+    "source": "Il Sole 24 Ore",
+    "weight": 2,
+    "published": "2027-01-01T09:01:07+00:00",
+    "image": "https://i2.res.24o.it/images2010/S24/Documenti/2027/01/02/Immagini/Ritagli/c9534cc4fdff71c6b706bfa6dea552a6-U43842407775ZMC-1440x752@IlSole24Ore-Web.jpg",
+    "uid": "c44327ef00b5"
+   },
+   "related": [
+    {
+     "title": "Trump to hit Canadian cars with 35% tariff in escalation of trade war",
+     "summary": "US president’s decision draws rebuke from Mark Carney and threatens to inflame affordability crisis",
+     "link": "https://www.ft.com/content/84a0eb67-c37c-427c-9ffa-6889de124063?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "weight": 3,
+     "published": "2027-01-01T03:19:36+00:00",
+     "image": "",
+     "uid": "f5be97df83c6"
+    },
+    {
+     "title": "Beijing vows 'countermeasures' after Trump announces 15-year ban on Chinese car sales",
+     "summary": "China on Friday vowed to implement countermeasures after US President Donald Trump announded a 15-year ban on the sale of Chinese vehicles in the US domestic market. Beijing said the new US legislation was \"extremely vile in nature\" and violated the principles of the World Trade Organization.",
+     "link": "https://www.france24.com/en/asia-pacific/20270101-beijing-vows-countermeasures-after-trump-announces-15-year-ban-on-chinese-car-sales",
+     "source": "France 24",
+     "weight": 2,
+     "published": "2027-01-01T05:44:02+00:00",
+     "image": "https://s.france24.com/media/display/5876529e-05a6-11f2-accd-59ec80bf33d0/w:1024/p:16x9/3dbb3713428a998efb659a91f14c563b062a7601.jpg",
+     "uid": "35d8b08a8281"
+    },
+    {
+     "title": "US raises tariffs on Canadian vehicles, auto parts",
+     "summary": "Canada's Prime Minister Mark Carney slammed US President Donald Trump's move, saying the tariff hike violates a trade agreement.",
+     "link": "https://www.dw.com/en/us-raises-tariffs-on-canadian-vehicles-auto-parts/a-80329986?maca=en-rss-en-all-1573-rdf",
+     "source": "Deutsche Welle",
+     "weight": 2,
+     "published": "2027-01-01T08:37:00+00:00",
+     "image": "",
+     "uid": "c64f39ae136e"
+    },
+    {
+     "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+     "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+     "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "weight": 3,
+     "published": "2027-01-01T04:10:27+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg",
+     "uid": "24809cbc963c"
+    }
+   ],
+   "topic": "Trump alza i dazi sulle auto canadesi, vieta le auto cinesi, dazi sul rame: Pechino annuncia contromisure",
+   "reason": "La guerra commerciale si allarga su tre fronti in un giorno solo (Canada, Cina, rame). La riprendono cinque testate autorevoli e ci sono ricadute concrete sui mercati globali e sull'industria dell'auto.",
+   "message_id": 410,
+   "chat": "1286321102",
+   "created": "2027-01-01T11:30:42.286071+00:00"
   }
  }
 }
