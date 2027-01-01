@@ -212,7 +212,9 @@
    "18:00",
    "21:00"
   ],
-  "2027-01-01": []
+  "2027-01-01": [
+   "07:30"
+  ]
  },
  "last_refresh": "",
  "paused": false,
@@ -223,5 +225,65 @@
   "135194270"
  ],
  "awaiting_fix": {},
- "proposals": {}
+ "proposals": {
+  "0730238807": {
+   "main": {
+    "title": "Trump: 'Mi aspetto che i Castro lascino Cuba'",
+    "summary": "'Lavoriamo all'evacuazione degli americani'. Avvistati veicoli militari armati e soldati a L'Avana",
+    "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/31/trump-lavoriamo-allevacuazione-degli-americani-da-cuba-_1846689f-4ff6-4796-8c5f-03fd625bd38d.html",
+    "source": "ANSA",
+    "weight": 2,
+    "published": "2027-01-01T06:27:33+00:00",
+    "image": "",
+    "uid": "c09a1a6f9a8c"
+   },
+   "related": [
+    {
+     "title": "Trump, 'la famiglia Castro? Immagino che lascerà Cuba'",
+     "summary": "'Tutte le opzioni sono sul tavolo', anche l'isola liberata senza armi",
+     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2027/01/01/trump-la-famiglia-castro-immagino-che-lascera-cuba_20494711-32b2-47e4-8b69-94e1dcbf0c95.html",
+     "source": "ANSA",
+     "weight": 2,
+     "published": "2027-01-01T02:55:13+00:00",
+     "image": "",
+     "uid": "4b9afa6415b2"
+    },
+    {
+     "title": "Trump says US working to get stranded Americans out of Cuba",
+     "summary": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
+     "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "weight": 3,
+     "published": "2026-12-31T21:46:27+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ad9a/live/dbf4e3e0-0562-11f2-a92c-210c80b6c0cc.jpg",
+     "uid": "51e7d945427a"
+    },
+    {
+     "title": "Trump rekindles a decades-old dream for Miami’s Cuban exiles",
+     "summary": "Air strikes on Havana revive hopes that the island’s communist government can be overthrown",
+     "link": "https://www.ft.com/content/bb1cc352-1e00-4351-9a54-f9c8a5e05555?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "weight": 3,
+     "published": "2027-01-01T05:00:19+00:00",
+     "image": "",
+     "uid": "e9fcae670031"
+    },
+    {
+     "title": "The cheap parts behind Cuba’s ‘very crude’ drone programme",
+     "summary": "Experts question the scale of the threat cited by Donald Trump to justify US strikes on Havana",
+     "link": "https://www.ft.com/content/8d3a855b-b053-4413-8759-54abc226d652?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "weight": 3,
+     "published": "2027-01-01T05:00:19+00:00",
+     "image": "",
+     "uid": "0683424ac76d"
+    }
+   ],
+   "topic": "Raid USA su Cuba, Trump: 'i Castro lasceranno l'isola'",
+   "reason": "Dopo i raid aerei su L'Avana, Trump parla dell'uscita di scena dei Castro e di un'evacuazione degli americani, con soldati per le strade: è la crisi geopolitica nuova più seguita, ripresa da molte testate autorevoli.",
+   "message_id": 409,
+   "chat": "1286321102",
+   "created": "2027-01-01T06:30:24.175604+00:00"
+  }
+ }
 }
