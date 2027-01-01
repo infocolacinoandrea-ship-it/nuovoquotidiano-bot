@@ -214,7 +214,8 @@
   ],
   "2027-01-01": [
    "07:30",
-   "12:30"
+   "12:30",
+   "18:00"
   ]
  },
  "last_refresh": "",
@@ -285,6 +286,65 @@
    "message_id": 410,
    "chat": "1286321102",
    "created": "2027-01-01T11:30:42.286071+00:00"
+  },
+  "180019abf2": {
+   "main": {
+    "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
+    "summary": "President Trump says he expects the Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
+    "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "weight": 3,
+    "published": "2027-01-01T10:41:37+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/be1a/live/02394fe0-05fa-11f2-9482-1fe8b740ebf2.jpg",
+    "uid": "51e7d945427a"
+   },
+   "related": [
+    {
+     "title": "Cuba’s Castro makes first address since US attack",
+     "summary": "Castro stepped down as Communist Party leader in 2021 but remains influential in Cuba's political sphere.",
+     "link": "https://www.aljazeera.com/news/2027/1/1/cubas-castro-makes-first-address-since-us-attack?traffic_source=rss",
+     "source": "Al Jazeera",
+     "weight": 2,
+     "published": "2027-01-01T15:30:23+00:00",
+     "image": "",
+     "uid": "1358c34f9f2b"
+    },
+    {
+     "title": "Trump raises Castro family on Cuba",
+     "summary": "US President Donald Trump addressed tensions with Cuba as he arrived at his Mar-a-Lago estate in Florida to host a New Year's Eve gala. Earlier this week, the US military launched a strike in Cuba which Trump said targeted drones and missiles posing a threat to the United States. Asked about what comes next, the president said all options remained on the table and made further remarks about the Castro family, which has dominated Cuba's communist leadership since Fidel Castro led the 1959 revolut",
+     "link": "https://www.france24.com/en/trump-raises-castro-family-on-cuba",
+     "source": "France 24",
+     "weight": 2,
+     "published": "2027-01-01T13:03:19+00:00",
+     "image": "https://s.france24.com/media/display/13b0c88c-05e3-11f2-b81c-59ec80bf33d0/w:1024/p:16x9/EN-20270101-131402-132148-CS.jpg",
+     "uid": "36c44b40d1e9"
+    },
+    {
+     "title": "Axios, vertici 007 Usa avevano avvisato su crescenti capacità di Cuba nei droni",
+     "summary": "Declassificata lettera al Capitol, 'l'Avana rafforza legami con avversari Stati Uniti'",
+     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2027/01/01/axios-vertici-007-usa-avevano-avvisato-su-crescenti-capacita-di-cuba-nei_f3f75093-8233-4500-af6d-a9609b3de39d.html",
+     "source": "ANSA",
+     "weight": 2,
+     "published": "2027-01-01T16:58:50+00:00",
+     "image": "",
+     "uid": "973e6dc76eb5"
+    },
+    {
+     "title": "Ufficiale cubano, 'droni nel sito bombardato dagli Usa erano solo a scopo difensivo'",
+     "summary": "'Non poteva in alcun modo essere offensiva'",
+     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2027/01/01/ufficiale-cubano-droni-nel-sito-bombardato-dagli-usa-erano-solo_32a208e1-5df5-44e6-b6e4-f9249d7ee015.html",
+     "source": "ANSA",
+     "weight": 2,
+     "published": "2027-01-01T16:57:31+00:00",
+     "image": "",
+     "uid": "37a95d7541cd"
+    }
+   ],
+   "topic": "Cuba dopo il raid USA: Raúl Castro parla, Trump 'i Castro lasceranno il Paese'",
+   "reason": "Dopo il raid militare USA su Cuba la crisi si aggrava: Trump dice di aspettarsi che i Castro lascino l'isola e che 'tutte le opzioni' restano sul tavolo, Raúl Castro risponde. La notizia è ripresa da molte testate autorevoli ed è un fronte geopolitico nuovo, non ancora trattato.",
+   "message_id": 411,
+   "chat": "1286321102",
+   "created": "2027-01-01T17:00:20.507374+00:00"
   }
  }
 }
