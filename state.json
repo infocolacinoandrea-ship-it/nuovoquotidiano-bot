@@ -215,7 +215,8 @@
   "2027-01-01": [
    "07:30",
    "12:30",
-   "18:00"
+   "18:00",
+   "21:00"
   ]
  },
  "last_refresh": "",
@@ -286,6 +287,55 @@
    "message_id": 411,
    "chat": "1286321102",
    "created": "2027-01-01T17:00:20.507374+00:00"
+  },
+  "210232dca4": {
+   "main": {
+    "title": "Nuovo affondo di Trump, blocca le auto cinesi e porta al 35% i dazi al Canada",
+    "summary": "Colpo di coda del tycoon. Carney: 'Accordi violati'. Il Dragone: 'Dure contromisure'",
+    "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2027/01/01/nuovo-affondo-di-trump-blocca-le-auto-cinesi-e-porta-al-35-i-dazi-al-canada_26df1950-6102-4c2f-a684-e5ad494797e0.html",
+    "source": "ANSA",
+    "weight": 2,
+    "published": "2027-01-01T18:35:57+00:00",
+    "image": "",
+    "uid": "8f0bce442c0b"
+   },
+   "related": [
+    {
+     "title": "Carney Weighs Pushing Back, as Trump Escalates Trade War With Canada",
+     "summary": "The decision by the White House to boost tariffs on Canadian autos comes as many Canadians say they would rather stand fast than give in to coercion.",
+     "link": "https://www.nytimes.com/2027/01/01/world/americas/carney-trump-canada-tariffs.html",
+     "source": "New York Times",
+     "weight": 3,
+     "published": "2027-01-01T19:19:33+00:00",
+     "image": "https://static01.nyt.com/images/2027/02/01/multimedia/01int-canada-carney-tariffs-lvtk/01int-canada-carney-tariffs-lvtk-mediumSquareAt3X.jpg",
+     "uid": "26ac326437d3"
+    },
+    {
+     "title": "Trump escalates trade war with Canada over vehicle tariffs",
+     "summary": "The US and Canada are ringing in the New Year with a fresh escalation in their ongoing trade war. President Donald Trump has ordered a new round of duties on Canadian vehicles, and Prime Minister Mark Carney is firing back. Caitlin Brown reports.",
+     "link": "https://www.france24.com/en/trump-escalates-trade-war-with-canada-over-vehicle-tariffs",
+     "source": "France 24",
+     "weight": 2,
+     "published": "2027-01-01T15:07:29+00:00",
+     "image": "https://s.france24.com/media/display/1bae2468-05e7-11f2-8efc-59ec80bf33d0/w:1024/p:16x9/EN-20270101-140822-141001-CS.jpg",
+     "uid": "9244f34d02f9"
+    },
+    {
+     "title": "Trump raises Canada car tariffs: Why it’s a major escalation of trade war",
+     "summary": "Parts once shielded by a trade deal will now be taxed, adding to the strain on Canada's struggling car plants.",
+     "link": "https://www.aljazeera.com/news/2027/1/1/trump-raises-canada-car-tariffs-why-its-a-major-escalation-of-trade-war?traffic_source=rss",
+     "source": "Al Jazeera",
+     "weight": 2,
+     "published": "2027-01-01T14:16:47+00:00",
+     "image": "",
+     "uid": "80ee89294072"
+    }
+   ],
+   "topic": "Trump blocca le auto cinesi e alza al 35% i dazi sulle auto canadesi",
+   "reason": "Nuova escalation commerciale degli USA contro Canada e Cina, con la risposta di Carney e la minaccia di dure contromisure da Pechino: è ripresa da più testate e ha effetti concreti su mercati ed export.",
+   "message_id": 412,
+   "chat": "1286321102",
+   "created": "2027-01-01T20:02:33.580852+00:00"
   }
  }
 }
