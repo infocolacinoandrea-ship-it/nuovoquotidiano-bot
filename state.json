@@ -189,7 +189,7 @@
   "20261128-2146488214": "18026243216938269",
   "20261129-134313a98a": "18117300995334883"
  },
- "tg_offset": 146859031,
+ "tg_offset": 146859032,
  "daily": {
   "2026-11-16": 6,
   "2026-11-17": 6,
@@ -272,6 +272,65 @@
    "message_id": 412,
    "chat": "1286321102",
    "created": "2027-01-01T20:02:33.580852+00:00"
+  },
+  "035101bbb3": {
+   "main": {
+    "title": "US and Israel launch strikes on Iran, Tehran responds with missiles",
+    "summary": "The US and Israel launched a major new wave of joint strikes on Iran on Friday, reigniting a conflict that threatens to spiral across the Middle East. Tehran has vowed to retaliate, as explosions are reported across the region and fears mount of a wider escalation.",
+    "link": "https://www.france24.com/en/middle-east/20270102-us-and-israel-launch-strikes-on-iran-tehran-responds-with-missiles",
+    "source": "France 24",
+    "weight": 2,
+    "published": "2027-01-02T02:04:40+00:00",
+    "image": "https://s.france24.com/media/display/ccca6762-0645-11f2-83e7-b345180e84f4/w:1024/p:16x9/AP27002024196837.jpg",
+    "uid": "4f0cbd8da143"
+   },
+   "related": [
+    {
+     "title": "US and Israel Reignite Iran Conflict",
+     "summary": "The US and Israel launched fresh airstrikes across Iran, reigniting a conflict that had thrust the region into turmoil but failed to force the government in Tehran to capitulate after nearly a year. (Source: Bloomberg)",
+     "link": "https://www.bloomberg.com/news/videos/2027-01-02/us-and-israel-reignite-iran-conflict-video",
+     "source": "Bloomberg",
+     "weight": 3,
+     "published": "2027-01-02T02:18:57+00:00",
+     "image": "",
+     "uid": "5e6062b5245f"
+    },
+    {
+     "title": "US and Israel launch new strikes on Iran as Middle East war reignites",
+     "summary": "Iranian Supreme Leader Mojtaba Khamenei was targeted in attacks that plunged the region into turmoil",
+     "link": "https://www.ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b",
+     "source": "Financial Times",
+     "weight": 3,
+     "published": "2027-01-01T23:14:46+00:00",
+     "image": "",
+     "uid": "e9fc06b78884"
+    },
+    {
+     "title": "US and Israel launch new major combat operations against Iran with massive wave of airstrikes",
+     "summary": "Iran reports massive explosions across the country as US and Israel launch Operation True Alliance, also targeting senior Iranian leadership. Iran fires missiles at Israel, while Kuwait, Jordan and Iraq report Iranian attacks. Air raid alerts issued in Dubai, UAE, as booms heard above city.",
+     "link": "https://www.euronews.com/2027/01/02/us-and-israel-launch-massive-strikes-across-iran-trump-warns-tehran-against-retaliation",
+     "source": "Euronews",
+     "weight": 2,
+     "published": "2027-01-01T23:43:42+00:00",
+     "image": "",
+     "uid": "9c9401897c8f"
+    },
+    {
+     "title": "Airstrikes on Iran Target Area Where Mojtaba Khamenei Was Believed to Be",
+     "summary": "Iran’s supreme leader, Mojtaba Khamenei, was believed to be sheltering with several other senior leaders in an area of Mashhad, Iran’s second-largest city, that was targeted by the strikes.",
+     "link": "https://www.nytimes.com/2027/01/01/world/middleeast/airstrikes-target-iran-top-leaders.html",
+     "source": "New York Times",
+     "weight": 3,
+     "published": "2027-01-02T01:10:45+00:00",
+     "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01iran-blog-khameni-targeted1-fgbm/01iran-blog-khameni-targeted1-fgbm-mediumSquareAt3X.jpg",
+     "uid": "c1d1d09fd446"
+    }
+   ],
+   "topic": "USA e Israele riaprono la guerra con l'Iran, raid e risposta missilistica di Teheran (gennaio 2027)",
+   "reason": "USA e Israele hanno riaperto la guerra con l'Iran: colpita anche la zona di Mashhad dove si pensava fosse nascosto Khamenei. Teheran ha risposto con missili su Israele e sui Paesi del Golfo. Il petrolio sale già e ci sono rischi per energia e sicurezza. È la notizia ripresa da tutte le principali testate.",
+   "message_id": 417,
+   "chat": "1286321102",
+   "created": "2027-01-02T02:51:02.301833+00:00"
   }
  }
 }
