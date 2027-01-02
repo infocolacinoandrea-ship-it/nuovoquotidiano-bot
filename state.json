@@ -82,7 +82,12 @@
   "96fd8331d715",
   "4650087d834b",
   "b90554438315",
-  "4fca3b66a276"
+  "4fca3b66a276",
+  "4f0cbd8da143",
+  "5e6062b5245f",
+  "e9fc06b78884",
+  "9c9401897c8f",
+  "c1d1d09fd446"
  ],
  "topics": [
   {
@@ -176,9 +181,134 @@
   {
    "topic": "Israele, colloqui Netanyahu-Eisenkot su governo di unità",
    "date": "2026-11-29T13:43+01:00"
+  },
+  {
+   "topic": "USA e Israele riaprono la guerra con l'Iran, raid e risposta missilistica di Teheran (gennaio 2027)",
+   "date": "2027-01-02T03:51+01:00"
   }
  ],
- "pending": {},
+ "pending": {
+  "20270102-035137c2b1": {
+   "message_id": 427,
+   "caption": "Stati Uniti e Israele lanciano una nuova ondata di attacchi sull'Iran, l'Iran risponde con missili.\n\nSecondo Euronews, l'operazione congiunta \"True Alliance\" ha colpito Teheran e altre città e puntava anche ai vertici iraniani. Il New York Times riferisce che i raid hanno colpito un'area di Mashhad dove si riteneva si trovasse la Guida Suprema Mojtaba Khamenei: il suo destino non è confermato. Teheran ha lanciato missili verso Israele, Kuwait e Giordania dichiarano di aver intercettato missili iraniani e secondo Netblocks la connettività internet in Iran è scesa all'8%.\n\nSecondo voi il conflitto resterà limitato o si estenderà a tutto il Golfo?\n\nFonti: France 24, Bloomberg, Financial Times, Euronews, New York Times.\nFoto: copertina New York Times (foto dell'articolo); slide 2 Ninara from Helsinki, Finland / wikimedia, CC BY-SA 3.0.\n\nSegui @nuovoquotidiano per scoprire il mondo in un minuto.\n\n#iran #israele #geopolitica #esteri #nuovoquotidiano",
+   "n": 8,
+   "uids": [
+    "4f0cbd8da143",
+    "5e6062b5245f",
+    "e9fc06b78884",
+    "9c9401897c8f",
+    "c1d1d09fd446"
+   ],
+   "topic": "USA e Israele riaprono la guerra con l'Iran, raid e risposta missilistica di Teheran (gennaio 2027)",
+   "draft": {
+    "c": {
+     "categoria": "GUERRA",
+     "titolo_copertina": "Stati Uniti e Israele colpiscono l'Iran, nel mirino anche la Guida Suprema Khamenei",
+     "parole_evidenziate": [
+      "colpiscono",
+      "Khamenei"
+     ],
+     "slide": [
+      {
+       "layout": "foto",
+       "occhiello": "COSA È SUCCESSO",
+       "titolo": "Nuova ondata di attacchi congiunti sull'Iran",
+       "testo": "Stati Uniti e Israele hanno ripreso le operazioni militari contro l'Iran. Esplosioni segnalate a Teheran e in altre città. L'esercito israeliano ha chiamato l'operazione \"True Alliance\". France 24 colloca l'attacco venerdì, Euronews all'alba di sabato.",
+       "foto_ricerca": "Tehran skyline",
+       "foto_tipo": "soggetto"
+      },
+      {
+       "layout": "testo",
+       "occhiello": "IL BERSAGLIO",
+       "titolo": "Colpita la zona dove si trovava Khamenei",
+       "testo": "Secondo il New York Times, Mojtaba Khamenei si sarebbe rifugiato con altri alti dirigenti in un'area di Mashhad colpita dai raid. Nel mirino anche il capo dei Pasdaran Ahmad Vahidi. Le sorti dei leader non sono confermate."
+      },
+      {
+       "layout": "citazione",
+       "occhiello": "PARLA TRUMP",
+       "titolo": "L'annuncio sui social",
+       "testo": "Stasera gli Stati Uniti hanno colpito la Repubblica Islamica dell'Iran con un attacco missilistico, aereo e con droni raramente visto nell'era militare moderna.",
+       "autore": "Donald Trump, presidente degli Stati Uniti"
+      },
+      {
+       "layout": "foto",
+       "occhiello": "LA RISPOSTA",
+       "titolo": "Missili iraniani, la guerra si allarga",
+       "testo": "I Pasdaran hanno lanciato l'operazione \"Fath al-Mobin\". Sirene in tutto Israele. Kuwait e Giordania intercettano missili iraniani, esplosioni in Iraq. A Dubai boati e allarmi antiaerei sui telefoni, poi il cessato allarme.",
+       "foto_ricerca": "Dubai skyline night",
+       "foto_tipo": "soggetto"
+      },
+      {
+       "layout": "dato",
+       "occhiello": "IRAN AL BUIO",
+       "titolo": "Internet quasi spento nel Paese",
+       "testo": "Secondo Netblocks, la connettività è crollata da circa il 100% all'8% durante la notte. La popolazione è rimasta quasi senza accesso alle notizie.",
+       "numero": "8% di connettività"
+      },
+      {
+       "layout": "testo",
+       "occhiello": "COSA SUCCEDE ORA",
+       "titolo": "Un'operazione che potrebbe durare a lungo",
+       "testo": "Il premier israeliano Gadi Eisenkot parla di uno sforzo \"che potrebbe essere prolungato\". Trump minaccia di distruggere le infrastrutture iraniane se Teheran colpirà l'energia della regione. Il Regno Unito ha ritirato il personale diplomatico dall'Iran."
+      }
+     ],
+     "perche_ti_riguarda": "Il conflitto tocca il Golfo, area chiave per l'energia. Trump ha già minacciato rappresaglie se l'Iran colpirà l'energia della regione. Le fonti non riportano ancora effetti sui mercati, ma un allargamento della guerra riguarda da vicino l'Europa.",
+     "caption": "Stati Uniti e Israele lanciano una nuova ondata di attacchi sull'Iran, l'Iran risponde con missili.\n\nSecondo Euronews, l'operazione congiunta \"True Alliance\" ha colpito Teheran e altre città e puntava anche ai vertici iraniani. Il New York Times riferisce che i raid hanno colpito un'area di Mashhad dove si riteneva si trovasse la Guida Suprema Mojtaba Khamenei: il suo destino non è confermato. Teheran ha lanciato missili verso Israele, Kuwait e Giordania dichiarano di aver intercettato missili iraniani e secondo Netblocks la connettività internet in Iran è scesa all'8%.\n\nSecondo voi il conflitto resterà limitato o si estenderà a tutto il Golfo?",
+     "hashtag": [
+      "iran",
+      "israele",
+      "geopolitica",
+      "esteri"
+     ]
+    },
+    "sources": [
+     {
+      "source": "France 24",
+      "title": "US and Israel launch strikes on Iran, Tehran responds with missiles",
+      "link": "https://www.france24.com/en/middle-east/20270102-us-and-israel-launch-strikes-on-iran-tehran-responds-with-missiles",
+      "text": "US and Israel launch strikes on Iran, Tehran responds with missiles. The US and Israel launched a major new wave of joint strikes on Iran on Friday, reigniting a conflict that threatens to spiral across the Middle East. Tehran has vowed to retaliate, as explosions are reported across the region and fears mount of a wider escalation. You don't have permission to access the page you requested. What is this page? The website you are visiting is protected. For security reasons this page cannot be displayed."
+     },
+     {
+      "source": "Bloomberg",
+      "title": "US and Israel Reignite Iran Conflict",
+      "link": "https://www.bloomberg.com/news/videos/2027-01-02/us-and-israel-reignite-iran-conflict-video",
+      "text": "To continue, please click the box below to let us know you're not a robot.\nPlease make sure your browser supports JavaScript and cookies and that you are not blocking them from loading. For more information you can review our Terms of Service and Cookie Policy.\nFor inquiries related to this message please contact our support team and provide the reference ID below.\nGet the most important global markets news at your fingertips with a Bloomberg.com subscription.\nSUBSCRIBE NOW"
+     },
+     {
+      "source": "Financial Times",
+      "title": "US and Israel launch new strikes on Iran as Middle East war reignites",
+      "link": "https://www.ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b",
+      "text": "US and Israel launch new strikes on Iran as Middle East war reignites. Iranian Supreme Leader Mojtaba Khamenei was targeted in attacks that plunged the region into turmoil Security verification\nReviewing the security of your connection\nFor help please visit help.ft.com. We apologise for any inconvenience.\nThe following information can help our support team to resolve this issue.\n- Error code\n  CG000 / 403\n- Request ID\n  a73675d5fe8c3354"
+     },
+     {
+      "source": "Euronews",
+      "title": "US and Israel launch new major combat operations against Iran with massive wave of airstrikes",
+      "link": "https://www.euronews.com/2027/01/02/us-and-israel-launch-massive-strikes-across-iran-trump-warns-tehran-against-retaliation",
+      "text": "Iran reports massive explosions across the country as US and Israel launch Operation True Alliance, also targeting senior Iranian leadership. Iran fires missiles at Israel, while Kuwait, Jordan and Iraq report Iranian attacks. Air raid alerts issued in Dubai, UAE, as booms heard above city.\nThe United States and Israel resumed major combat operations against Iran by launching waves of massive strikes across the country early Saturday, with widespread explosions being reported in Tehran and several other cities, reportedly targeting Iran's Supreme Leader Mojtaba Khamenei and other top figures of the Iranian leadership.\nShortly after the strikes began, US president Donald Trump announced on his social media that \"this evening, the United States struck the Islamic Republic of Iran in a missile, aerial, and drone attack, the likes of which has rarely been seen in the Modern Day Military Era.\"\nIran’s joint military command confirmed in a statement that Iran is responding to the attacks, stating that Iran would launch a “crushing and decisive response to this aggression” and that the US and Israel would “face severe consequences.”\n“Iran did not seek war but was prepared for this moment,” Iran’s Supreme National Security Council said in a statement. The Iranian military, intelligence and security forces would “impose a cross-border war on Iran’s enemies,” the council added.\nThe Israeli military said Iran had fired missiles toward Israel and residents sheltered amid incoming Iranian strikes, with sirens sounded across the country. Iran’s state-run broadcaster said Iran's military it had fired “the first wave” of missiles toward Israel.\nEuronews reporters in Dubai, UAE reported the sound of booms above the city and air raid alerts rang out on mobile phones, urging the public to seek shelter, followed by an all-clear message.\nExplosions were reported in Iraq, while Jordan and Kuwait announced they were engaging Iranian missiles in their airspaces as the war appeared to spread rapidly across the region.\nThe New York Times, citing two senior Iranian officials and a member of the IRGC, said that the airstrikes targeted Iran's Supreme Leader Mojtaba Khamenei, the IRGC commander in chief Ahmad Vahidi, First Vice President Mohammad Reza Aref, Parliament speaker Mohammad Bagher Ghalibaf, chief of Judiciary Gholamhossein Mohseni-Ejei, Interior minister Eskandar Momeni and Justice minister Amin-Hossein Rahimi.\nLocal Iranians reported a series of explosions at a hotel in Iran’s second-largest city of Mashhad, in the northeast of the country, with speculations circulating on social media that the strikes targeted senior Iranian leadership figures, especially Supreme Leader Mojtaba Khamenei.\n\"A few minutes ago, the sound of three explosions was heard in Mashhad,\" Iran's state news agency IRNA reported.\nIranian state television also reported an explosion in Isfahan, the capital of a province that houses some of Iran's major nuclear facilities, AFP said.\nTrump warned that \"if Iran, in any way, shape, or form, attack regional energy, their energy, and other elements of the Iranian infrastructure and economy, will be simultaneously obliterated!,\" adding that Iran’s Revolutionary Guard is a \"cancer\" and \"must be eradicated.\"\n\"After decades of Iranian murder, terror, and extortion, the long wait is over. Most importantly, Iran will never have a nuclear weapon,\" Trump concluded.\nIsrael's Defence Force (IDF) confirmed the name of the joint US-Israeli military operation as \"Operation True Alliance,\" stating that \"the operation aims to degrade Iran’s nuclear program, disrupt efforts to rebuild it and further weaken the Iranian terror regime, as it continues to pursue its goal of destroying Israel.\"\nIsrael's Prime Minister Gadi Eisenkot said the \"joint, massive, and focused operation\" is aimed at Iran's nuclear and military capabilities and that it \"may be a prolonged effort,\" according to the Israeli Prime Minister's Office.\nIran's Revolutionary Guards Corps (IRGC) announced that it launched its military operation against the US and Israel, calling it \"Fath al-Mobin\" (The Manifest Victory) and that it is \"executing heavy and crushing missile and drone fire against American and Zionist enemy targets in the first wave of\" of its operation.\nEbrahim Azizi, chairman of the National Security and Foreign Policy Commission of the Iranian parliament, warned the US and Israel that \"all your assets will burn\" and that \"you have lit a fire whose flames have no geographical limit.\"\nInternet tracking company Netblocks reported that Iran was in a near-total internet blackout as internet connectivity stopped shortly after the strikes began, cutting residents off from news updates. Network connectivity, which measures the ability of devices to connect to the internet, plunged from around 100% to 8% overnight as the strikes ramped up.\nEarlier Friday, the United Kingdom said it temporarily withdrew its diplomatic staff from Iran as a precaution."
+     },
+     {
+      "source": "New York Times",
+      "title": "Airstrikes on Iran Target Area Where Mojtaba Khamenei Was Believed to Be",
+      "link": "https://www.nytimes.com/2027/01/01/world/middleeast/airstrikes-target-iran-top-leaders.html",
+      "text": "Airstrikes on Iran Target Area Where Mojtaba Khamenei Was Believed to Be. Iran’s supreme leader, Mojtaba Khamenei, was believed to be sheltering with several other senior leaders in an area of Mashhad, Iran’s second-largest city, that was targeted by the strikes. Please enable JS and disable any ad blocker"
+     }
+    ],
+    "cover": {
+     "url": "https://static01.nyt.com/images/2027/01/01/multimedia/01iran-blog-khameni-targeted1-fgbm/01iran-blog-khameni-targeted1-fgbm-mediumSquareAt3X.jpg",
+     "credit": "New York Times (foto dell'articolo)"
+    },
+    "photos": {
+     "0": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/North_of_Tehran_Skyline_view.jpg",
+      "credit": "Ninara from Helsinki, Finland / wikimedia, CC BY-SA 3.0",
+      "query": "Tehran skyline"
+     }
+    }
+   },
+   "chat": "1286321102",
+   "created": "2027-01-02T02:51:53.163025+00:00"
+  }
+ },
  "published": {
   "20261116-144455": "18110135360227059",
   "20261116-172755": "17990605335084874",
@@ -189,7 +319,7 @@
   "20261128-2146488214": "18026243216938269",
   "20261129-134313a98a": "18117300995334883"
  },
- "tg_offset": 146859032,
+ "tg_offset": 146859033,
  "daily": {
   "2026-11-16": 6,
   "2026-11-17": 6,
@@ -197,7 +327,8 @@
   "2026-11-19": 2,
   "2026-11-20": 1,
   "2026-11-28": 1,
-  "2026-11-29": 1
+  "2026-11-29": 1,
+  "2027-01-02": 1
  },
  "slots_done": {
   "2026-12-31": [
@@ -272,65 +403,6 @@
    "message_id": 412,
    "chat": "1286321102",
    "created": "2027-01-01T20:02:33.580852+00:00"
-  },
-  "035101bbb3": {
-   "main": {
-    "title": "US and Israel launch strikes on Iran, Tehran responds with missiles",
-    "summary": "The US and Israel launched a major new wave of joint strikes on Iran on Friday, reigniting a conflict that threatens to spiral across the Middle East. Tehran has vowed to retaliate, as explosions are reported across the region and fears mount of a wider escalation.",
-    "link": "https://www.france24.com/en/middle-east/20270102-us-and-israel-launch-strikes-on-iran-tehran-responds-with-missiles",
-    "source": "France 24",
-    "weight": 2,
-    "published": "2027-01-02T02:04:40+00:00",
-    "image": "https://s.france24.com/media/display/ccca6762-0645-11f2-83e7-b345180e84f4/w:1024/p:16x9/AP27002024196837.jpg",
-    "uid": "4f0cbd8da143"
-   },
-   "related": [
-    {
-     "title": "US and Israel Reignite Iran Conflict",
-     "summary": "The US and Israel launched fresh airstrikes across Iran, reigniting a conflict that had thrust the region into turmoil but failed to force the government in Tehran to capitulate after nearly a year. (Source: Bloomberg)",
-     "link": "https://www.bloomberg.com/news/videos/2027-01-02/us-and-israel-reignite-iran-conflict-video",
-     "source": "Bloomberg",
-     "weight": 3,
-     "published": "2027-01-02T02:18:57+00:00",
-     "image": "",
-     "uid": "5e6062b5245f"
-    },
-    {
-     "title": "US and Israel launch new strikes on Iran as Middle East war reignites",
-     "summary": "Iranian Supreme Leader Mojtaba Khamenei was targeted in attacks that plunged the region into turmoil",
-     "link": "https://www.ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b",
-     "source": "Financial Times",
-     "weight": 3,
-     "published": "2027-01-01T23:14:46+00:00",
-     "image": "",
-     "uid": "e9fc06b78884"
-    },
-    {
-     "title": "US and Israel launch new major combat operations against Iran with massive wave of airstrikes",
-     "summary": "Iran reports massive explosions across the country as US and Israel launch Operation True Alliance, also targeting senior Iranian leadership. Iran fires missiles at Israel, while Kuwait, Jordan and Iraq report Iranian attacks. Air raid alerts issued in Dubai, UAE, as booms heard above city.",
-     "link": "https://www.euronews.com/2027/01/02/us-and-israel-launch-massive-strikes-across-iran-trump-warns-tehran-against-retaliation",
-     "source": "Euronews",
-     "weight": 2,
-     "published": "2027-01-01T23:43:42+00:00",
-     "image": "",
-     "uid": "9c9401897c8f"
-    },
-    {
-     "title": "Airstrikes on Iran Target Area Where Mojtaba Khamenei Was Believed to Be",
-     "summary": "Iran’s supreme leader, Mojtaba Khamenei, was believed to be sheltering with several other senior leaders in an area of Mashhad, Iran’s second-largest city, that was targeted by the strikes.",
-     "link": "https://www.nytimes.com/2027/01/01/world/middleeast/airstrikes-target-iran-top-leaders.html",
-     "source": "New York Times",
-     "weight": 3,
-     "published": "2027-01-02T01:10:45+00:00",
-     "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01iran-blog-khameni-targeted1-fgbm/01iran-blog-khameni-targeted1-fgbm-mediumSquareAt3X.jpg",
-     "uid": "c1d1d09fd446"
-    }
-   ],
-   "topic": "USA e Israele riaprono la guerra con l'Iran, raid e risposta missilistica di Teheran (gennaio 2027)",
-   "reason": "USA e Israele hanno riaperto la guerra con l'Iran: colpita anche la zona di Mashhad dove si pensava fosse nascosto Khamenei. Teheran ha risposto con missili su Israele e sui Paesi del Golfo. Il petrolio sale già e ci sono rischi per energia e sicurezza. È la notizia ripresa da tutte le principali testate.",
-   "message_id": 417,
-   "chat": "1286321102",
-   "created": "2027-01-02T02:51:02.301833+00:00"
   }
  }
 }
