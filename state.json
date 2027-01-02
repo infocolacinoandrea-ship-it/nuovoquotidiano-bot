@@ -224,7 +224,8 @@
    "21:00"
   ],
   "2027-01-02": [
-   "07:30"
+   "07:30",
+   "12:30"
   ]
  },
  "last_refresh": "",
@@ -295,6 +296,65 @@
    "message_id": 429,
    "chat": "1286321102",
    "created": "2027-01-02T06:30:57.502551+00:00"
+  },
+  "123119fe77": {
+   "main": {
+    "title": "QatarEnergy Suspends Port Operations After Iranian Threat",
+    "summary": "QatarEnergy said it has suspended operations at its ports in the Persian Gulf because of the “direct threat” to infrastructure during the latest escalation in the Iran war, raising the risk of supply disruptions as the region plunges back into crisis.",
+    "link": "https://www.bloomberg.com/news/articles/2027-01-02/qatarenergy-suspends-port-operations-after-iranian-threat",
+    "source": "Bloomberg",
+    "weight": 3,
+    "published": "2027-01-02T09:06:58+00:00",
+    "image": "",
+    "uid": "070506a3fc69"
+   },
+   "related": [
+    {
+     "title": "Impennata dei futures del petrolio dopo gli attacchi Usa-Israele contro l'Iran",
+     "summary": "QatarEnergy sospende le operazioni nei propri porti nel Golfo Persico e ordina a tutte le petroliere e le navi per il trasporto di gas di lasciare i porti di Ras Laffan e Mesaieed",
+     "link": "https://www.ansa.it/sito/notizie/economia/2027/01/02/impennata-dei-futures-del-petrolio-sulla-piattaforma-crypto-hyperliquid_a30d491a-03bb-41b4-a7da-e42bc8a1f17c.html",
+     "source": "ANSA",
+     "weight": 2,
+     "published": "2027-01-02T10:34:04+00:00",
+     "image": "",
+     "uid": "c8d31493b081"
+    },
+    {
+     "title": "Hormuz Shipping Halts Again as Attacks on Iran Reignite Risk",
+     "summary": "Shipping through the Strait of Hormuz appeared to be freezing up and several key ports halted loadings of oil and gas as a fresh wave of US and Israeli attacks on Iran reignited maritime risk in and around the Persian Gulf.",
+     "link": "https://www.bloomberg.com/news/articles/2027-01-02/us-suspends-hormuz-transit-support-as-iran-conflict-reignites",
+     "source": "Bloomberg",
+     "weight": 3,
+     "published": "2027-01-02T07:44:37+00:00",
+     "image": "",
+     "uid": "b9354bc6c8ef"
+    },
+    {
+     "title": "QuatarEnergy sospende operazioni nei propri porti e allontana le petroliere",
+     "summary": "Ordine a tutte le imbarcazioni di lasciare le aree il Golfo Persico",
+     "link": "https://www.ansa.it/sito/notizie/economia/2027/01/02/quatarenergy-sospende-operazioni-nei-propri-porti-e-allontana-le-petroliere_1357d4a4-78e7-4304-a09a-34a4f5a63570.html",
+     "source": "ANSA",
+     "weight": 2,
+     "published": "2027-01-02T10:08:20+00:00",
+     "image": "",
+     "uid": "da76600b3830"
+    },
+    {
+     "title": "Oil prices could top $100 again, analysts say, amid fresh U.S. strikes on Iran",
+     "summary": "Oil prices jumped on Thursday, after The New York Times reported President Donald Trump was considering a fresh wave of major strikes on Iran.",
+     "link": "https://www.cnbc.com/2027/01/02/oil-prices-could-top-100-analysts-say-amid-new-us-strikes-on-iran.html",
+     "source": "CNBC",
+     "weight": 2,
+     "published": "2027-01-02T10:28:23+00:00",
+     "image": "",
+     "uid": "322849bea5f1"
+    }
+   ],
+   "topic": "QatarEnergy ferma i porti, Hormuz bloccato, petrolio in salita: rischio energia per l'Europa",
+   "reason": "È lo sviluppo nuovo e concreto della guerra: se si ferma il gas del Qatar e si blocca Hormuz, per l'Italia salgono prezzi dell'energia, bollette e mutui.",
+   "message_id": 430,
+   "chat": "1286321102",
+   "created": "2027-01-02T11:31:19.601610+00:00"
   }
  }
 }
