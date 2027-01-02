@@ -223,7 +223,9 @@
    "18:00",
    "21:00"
   ],
-  "2027-01-02": []
+  "2027-01-02": [
+   "07:30"
+  ]
  },
  "last_refresh": "",
  "paused": false,
@@ -234,5 +236,65 @@
   "135194270"
  ],
  "awaiting_fix": {},
- "proposals": {}
+ "proposals": {
+  "0730561650": {
+   "main": {
+    "title": "Iran Threatens Gulf Oil Ports After Renewed US-Israel Attack",
+    "summary": "Iran said it was banning oil tankers from loading in and around the Persian Gulf and would target ports that violate the directive, escalating the risk for shipping in the region following fresh airstrikes that plunged the region back into crisis.",
+    "link": "https://www.bloomberg.com/news/articles/2027-01-02/iran-says-will-target-gulf-oil-terminals-if-ship-dock-after-5pm",
+    "source": "Bloomberg",
+    "weight": 3,
+    "published": "2027-01-02T05:25:12+00:00",
+    "image": "",
+    "uid": "3f7900e3fffe"
+   },
+   "related": [
+    {
+     "title": "Pasdaran, 'bersaglio legittimo ogni petroliera che si rifornisce nel Golfo'",
+     "summary": "'La misura a partire da questo pomeriggio, vale anche per il Mare d'Oman'",
+     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2027/01/02/pasdaran-bersaglio-legittimo-ogni-petroliera-che-si-rifornisce-nel-golfo_9805a4ae-1a69-4cdd-bb50-937c20d9416f.html",
+     "source": "ANSA",
+     "weight": 2,
+     "published": "2027-01-02T06:02:54+00:00",
+     "image": "",
+     "uid": "862bd9c646fe"
+    },
+    {
+     "title": "Iran Has Upended How Oil Is Shipped With Attacks on Tankers",
+     "summary": "The war initially stopped exports through the Strait of Hormuz. While crude is flowing again, the region’s energy trade has changed drastically.",
+     "link": "https://www.nytimes.com/2027/01/02/business/iran-war-strait-of-hormuz.html",
+     "source": "New York Times",
+     "weight": 3,
+     "published": "2027-01-02T06:30:02+00:00",
+     "image": "https://static01.nyt.com/images/2027/01/02/multimedia/02biz-iran-shipping-oil-qvhz/02biz-iran-shipping-oil-qvhz-mediumSquareAt3X.jpg",
+     "uid": "68cd46abbdf2"
+    },
+    {
+     "title": "Trump says the U.S. has launched airstrikes against Iran",
+     "summary": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
+     "link": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+     "source": "CNBC",
+     "weight": 2,
+     "published": "2027-01-02T01:47:44+00:00",
+     "image": "",
+     "uid": "710fbaf8fb6a"
+    },
+    {
+     "title": "Asian Stocks to Face Pressure, Dollar May Gain on Iran: Analysts",
+     "summary": "Asian stocks are expected to face a selloff when they open on Monday after the latest US-Israel attack on Iran, and the impact of the strike on the oil market is likely to determine the duration and intensity of the retreat, according to analysts.",
+     "link": "https://www.bloomberg.com/news/articles/2027-01-02/asian-stocks-to-face-pressure-dollar-may-gain-on-iran-analysts",
+     "source": "Bloomberg",
+     "weight": 3,
+     "published": "2027-01-02T04:07:10+00:00",
+     "image": "",
+     "uid": "8c16662357a9"
+    }
+   ],
+   "topic": "Iran vieta carichi di petrolio nel Golfo: petroliere e porti bersaglio",
+   "reason": "È lo sviluppo nuovo e concreto del conflitto già trattato: i Pasdaran minacciano petroliere e porti petroliferi del Golfo e del Mare d'Oman, con effetti diretti su prezzo del petrolio, mercati e bollette italiane.",
+   "message_id": 429,
+   "chat": "1286321102",
+   "created": "2027-01-02T06:30:57.502551+00:00"
+  }
+ }
 }
